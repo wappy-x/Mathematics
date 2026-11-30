@@ -1,6 +1,6 @@
-# Agent brief
+# Card standard
 
-Instructions for an AI agent that writes or checks cards for this library. People can read it too: it is the standard every card meets.
+The standard every card in this library meets. It is written as instructions for an AI agent that writes or checks cards, and people can read it too.
 
 Read the whole file before touching anything. Then do exactly one job, **write a card** or **check a card**, as your prompt says.
 
@@ -218,7 +218,7 @@ The rules:
 
 ## Job 1: write a card
 
-1. Read the spec, this brief, the three model cards, and the cards listed in `needs_first`.
+1. Read the spec, this standard, the three model cards, and the cards listed in `needs_first`.
 2. Write the card in the format above, using the spec's title, job and example throughout.
 3. Write both checks and run them. Paste the real outputs under the provenance lines, and copy the code onto the card byte for byte.
 4. Measure the card against its tier's limits.

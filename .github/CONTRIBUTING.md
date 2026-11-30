@@ -22,18 +22,18 @@ If you're confident of the fix, send a pull request instead.
 
 Typos, unclear sentences, a better example, a sharper check: send a pull request that changes one card. If the maths changes, change the card's Python and Rust checks too, and its Lean proof if it has one. Before you send it:
 
-- keep the card's shape, with the same sections in the same order (the [agent brief](AGENTS.md#the-card-format) spells it out);
+- keep the card's shape, with the same sections in the same order (the [card standard](CARD_STANDARD.md#the-card-format) spells it out);
 - if any number changes, update both checks, run them, and paste the new output under the card's two "Ran …" lines with today's date and your platform.
 
 ## Build new cards
 
-2,351 cards are planned and 2,351 are written. The [syllabus](../SYLLABUS.md) leads to each wing's page, which lists every card on every shelf; a title without a link is a card still to write. Building a shelf is the biggest help there is, and an AI agent can do most of the work if you give it the [agent brief](AGENTS.md). It's the same brief the library is built with.
+2,351 cards are planned and 2,351 are written. The [syllabus](../SYLLABUS.md) leads to each wing's page, which lists every card on every shelf; a title without a link is a card still to write. Building a shelf is the biggest help there is, and an AI agent can do most of the work if you give it the [card standard](CARD_STANDARD.md). It's the same standard the library is built with.
 
 ### 1. Claim a shelf
 
 Open an issue titled, for example, **Claim: wing 13, shelf 04**. The maintainers reply with that shelf's card specs: each card's file name, title, job, worked example, links to earlier and later cards, and the notation it may use. Wait for the reply before you start. That way two people never build the same shelf, and every card slots into the plan.
 
-Shelves are built in order inside a wing, because later cards lean on earlier ones. The [agent brief](AGENTS.md#example-the-next-shelf) shows the next shelf and its first spec.
+Shelves are built in order inside a wing, because later cards lean on earlier ones. The [card standard](CARD_STANDARD.md#example-the-next-shelf) shows the next shelf and its first spec.
 
 ### 2. Set up
 
@@ -57,11 +57,11 @@ Every card is built in two passes by two separate agent sessions, and the second
 
 **Write.** Start a fresh agent session in the repository folder and tell it:
 
-> Read `.github/AGENTS.md`, then do Job 1: write the card described by this spec. *(paste the card's spec)*
+> Read `.github/CARD_STANDARD.md`, then do Job 1: write the card described by this spec. *(paste the card's spec)*
 
 **Check.** Start a *new* session, so it reads the card cold, and tell it:
 
-> Read `.github/AGENTS.md`, then do Job 2: check and fix `Cards/…/01-….md` against this spec. *(paste the same spec)*
+> Read `.github/CARD_STANDARD.md`, then do Job 2: check and fix `Cards/…/01-….md` against this spec. *(paste the same spec)*
 
 **Read it yourself.** Run both checks (below), then read the card once as a newcomer would and fix anything that makes you stall.
 
@@ -84,7 +84,7 @@ lake exe cache get
 lake env lean ../checks/<slug>_check.lean
 ```
 
-Every theorem must rest only on `propext`, `Classical.choice` and `Quot.sound`. The [agent brief](AGENTS.md#the-lean-section) has the rules.
+Every theorem must rest only on `propext`, `Classical.choice` and `Quot.sound`. The [card standard](CARD_STANDARD.md#the-lean-section) has the rules.
 
 ### 5. Send it
 
