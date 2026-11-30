@@ -174,7 +174,7 @@ Seven items sit at the top level:
 - [`SYLLABUS.md`](SYLLABUS.md): the table of contents. All 25 wings in reading order, each linked to its own page.
 - `README.md`: this page.
 - [`LICENSE`](LICENSE): the terms for reusing the writing (CC BY 4.0). The terms for the code are in [`checks/LICENSE`](checks/LICENSE).
-- [`.github/`](.github): files that GitHub looks for under this fixed name. It holds the [contributing guide](.github/CONTRIBUTING.md), the [agent brief](.github/AGENTS.md) (the standard every card meets), the checklist for proposed changes, and the banner at the top of this page.
+- [`.github/`](.github): files that GitHub looks for under this fixed name. It holds the [contributing guide](.github/CONTRIBUTING.md), the [card standard](.github/CARD_STANDARD.md) (the rules every card meets, written for the agents that build them), the checklist for proposed changes, and the banner at the top of this page.
 
 Inside the folders:
 
@@ -185,7 +185,7 @@ Inside the folders:
 
 ## How it is made
 
-AI agents write the cards, following the [agent brief](.github/AGENTS.md). It is the standard every card meets. A second agent that did not write the card then reviews it, and the automated checks above run on every card.
+AI agents write the cards, following the [card standard](.github/CARD_STANDARD.md). A second agent that did not write the card then reviews it, and the automated checks above run on every card.
 
 ## Contributing
 
@@ -197,7 +197,7 @@ Help is welcome, from a one-word fix to a new shelf.
 To build an open shelf:
 
 1. Claim the shelf on GitHub.
-2. Give your AI agent the [agent brief](.github/AGENTS.md).
+2. Give your AI agent the [card standard](.github/CARD_STANDARD.md).
 3. Submit the cards in a pull request.
 
 See the [contributing guide](.github/CONTRIBUTING.md) for a step-by-step example using the next shelf.
