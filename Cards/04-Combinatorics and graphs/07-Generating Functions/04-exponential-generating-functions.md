@@ -609,6 +609,7 @@ example : Nat.factorial 4 / (Nat.factorial 2 * Nat.factorial 2) + Nat.factorial 
 
 - [The Catalan generating function](05-catalan-generating-function.md): a series that never stops, handled by a closed form instead of a finite multiplication.
 - [The exponential formula](06-exponential-formula.md): if the connected pieces have generating function C(x), the structures built from sets of them have generating function e^C(x).
+- [Action groupoids](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/02-action-groupoids-and-groupoid-cardinality.md): counting things up to symmetry, where each thing counts as 1 over its number of symmetries.
 
 Every factor here stops because a tile runs out. Next on the shelf, the Catalan card handles an endless series by turning a recursive split into one equation. Right after it, the exponential formula extends this card's labelled product to sets of pieces of any size.
 

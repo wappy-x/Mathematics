@@ -510,6 +510,7 @@ example : 42 * Nat.factorial 5 * Nat.factorial 5 = 604800 := by decide
 - [Catalan everywhere](04-catalan-bijections.md): the same 42 counted as trees, triangulated shapes and handshakes.
 - [Counting coin-flip paths](05-random-walk-path-counts.md): the same steps read as coin flips.
 - [The Catalan generating function](../07-Generating%20Functions/05-catalan-generating-function.md): turns the first-return recurrence into $`C = 1 + x\,C^2`$ and solves it for the generating function.
+- [Operads](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/07-operads.md): operations with many inputs, plugged into one another, and the algebras they describe.
 
 Here those 42 counts came from one ticket queue and its bracket strings. Why binary trees, cut polygons and non-crossing handshakes land on the exact same numbers is what [Catalan everywhere](04-catalan-bijections.md) shows next.
 

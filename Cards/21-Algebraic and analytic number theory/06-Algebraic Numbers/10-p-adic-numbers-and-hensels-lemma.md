@@ -835,6 +835,7 @@ See also [Splitting and ramification](08-splitting-and-ramification.md), earlier
 - [Local fields](../09-Local%20Fields%20and%20Class%20Field%20Theory/03-local-fields-and-the-different.md): completing a number field at one prime, and the different that measures ramification.
 - [Adeles and ideles](../09-Local%20Fields%20and%20Class%20Field%20Theory/06-adeles-and-ideles.md): every completion of Q at once, and class field theory in a single group.
 - [The Hilbert-Smith conjecture](../../25-Frontier/04-Geometry%20and%20Combinatorics/14-hilbert-smith-conjecture.md): can the p-adic integers act faithfully on a manifold.
+- [Exact functors](../../22-Algebraic%20geometry/10-Derived%20Functors%20and%20Derived%20Categories/02-exact-functors-limits-and-the-embedding-theorem.md): which constructions keep exact sequences, why left adjoints keep cokernels, and the embedding that licenses diagram chases.
 
 The lemma lifts a root once it exists mod $`p`$, but it leaves open which $`p`$ give a starting root, a question about primes that the splitting laws answer.
 

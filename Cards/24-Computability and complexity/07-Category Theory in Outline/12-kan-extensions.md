@@ -914,6 +914,9 @@ example : ∀ x : Fin 61, ∀ y : Fin 61,
 - [Equivalence of categories](10-equivalence-of-categories.md): extending along an equivalence changes nothing essential (Step 4), the case where filling gaps loses and adds no information.
 
 ## Where this goes next
+- [Grothendieck toposes](../09-Toposes%20and%20Higher%20Categories/05-grothendieck-toposes-and-geometric-morphisms.md): categories of sheaves on a site, and maps between them as adjoint pairs.
+- [Homotopy pushouts](../09-Toposes%20and%20Higher%20Categories/10-homotopy-colimits-and-quillen-adjunctions.md): why gluing two points along a circle should give a sphere, and Quillen adjunctions that carry such answers across.
+
 
 The question this card leaves open: when does a functor keep a Kan extension, so that extending first and applying it after gives the same answer as the other way round?
 

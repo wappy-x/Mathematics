@@ -172,7 +172,7 @@ So $`\mathrm{SAT}_H`$ is in NP, outside P, and not NP-complete. This is a theore
 
 The padding lengths make the idea concrete. Padding any NP-complete problem works the same way, so take sudoku. The 4 by 4 sudoku of [Time and space classes](01-time-and-space-classes.md) is m = 48 bits. Its tail of $`m^H`$ bits is 48 bits for H = 1, 2,304 for H = 2, 110,592 for H = 3 and 5,308,416 for H = 4. The puzzle is the same; only its length changes. Since a class measures cost against input length, the longer the padding, the easier the same puzzle looks.
 
-Which natural problems are NP-intermediate, if P ≠ NP? Nobody knows for certain. The usual candidates are graph isomorphism (are two networks the same up to renaming?) and factoring large numbers. Graph isomorphism (planned) gets its own card.
+Which natural problems are NP-intermediate, if P ≠ NP? Nobody knows for certain. The usual candidates are graph isomorphism (are two networks the same up to renaming?) and factoring large numbers. [Graph isomorphism](../../25-Frontier/06-Algebra%2C%20Logic%20and%20Computation/04-graph-isomorphism.md) gets its own card.
 
 ---
 

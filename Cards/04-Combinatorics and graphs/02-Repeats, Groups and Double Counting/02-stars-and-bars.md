@@ -530,6 +530,7 @@ example : (5 + 4 - 1).choose (4 - 1) = 56 ∧ (6 + 3 - 1).choose (3 - 1) = 28 :=
 - [Counting by multiplying series](../07-Generating%20Functions/02-counting-with-generating-functions.md): the same count read off a product, one factor per box, which is what makes capped boxes tractable.
 - [Integer partitions](../08-Partitions/01-integer-partitions.md): the labels torn off the boxes, where 21 tubs become 5 shapes.
 - [The twelvefold way](../08-Partitions/06-twelvefold-way.md): the grid of twelve counting problems, of which this card is two.
+- [Simplicial sets](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/07-simplicial-sets-and-nerves.md): shapes built from ordered triangles, and the nerve that turns a category into one.
 
 Here the items were identical and the box counts varied freely. When the items are distinct and the group sizes are fixed in advance, [Splitting into groups](03-splitting-into-groups.md) takes over. Capped boxes wait for [Counting by multiplying series](../07-Generating%20Functions/02-counting-with-generating-functions.md).
 

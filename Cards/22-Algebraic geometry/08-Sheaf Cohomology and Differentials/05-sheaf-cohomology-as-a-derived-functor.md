@@ -846,8 +846,11 @@ example : (1 : ℤ) - 3 = 4 * 0 - 2 := by norm_num
 
 - [Serre duality](06-serre-duality-and-riemann-roch.md): pairs $`H^1(\mathcal{O}_C(n))`$ with sections of the canonical bundle $`\mathcal{O}_C(d - 3)`$ twisted by −n, so the quartic's $`h^1(\mathcal{O}_C(1)) = 1`$ becomes one section, explains why $`h^1(\mathcal{O}_C(n))`$ is 0 from n = d − 2 on, and proves Riemann–Roch.
 - [The Weil conjectures](07-weil-conjectures-and-etale-cohomology.md): a cohomology theory for curves over finite fields, whose $`H^1`$ has dimension 2g and controls the point count.
+- [Injective envelopes](../10-Derived%20Functors%20and%20Derived%20Categories/03-injective-envelopes-and-enough-injectives.md): the smallest injective module around a given one, and why sheaves always have injective resolutions.
+- [Derived functors](../10-Derived%20Functors%20and%20Derived%20Categories/06-derived-functors-and-delta-functors.md): one recipe behind Ext, Tor and sheaf cohomology, and what makes the answer unique.
+- [The Grothendieck spectral sequence](../10-Derived%20Functors%20and%20Derived%20Categories/14-grothendieck-spectral-sequence-and-lyndon-hochschild-serre.md): derived functors of a composite, with the Lyndon-Hochschild-Serre sequence for a normal subgroup as the main case.
 
-This card computes cohomology on projective space and on curves inside it; how cohomology behaves along a map between varieties, and how it changes in a family of curves, is the question it leaves open.
+This card computes cohomology on projective space and on curves inside it; how cohomology behaves along a map between varieties, and how it changes in a family of curves, is the question it leaves open. For the first part, [the Grothendieck spectral sequence](../10-Derived%20Functors%20and%20Derived%20Categories/14-grothendieck-spectral-sequence-and-lyndon-hochschild-serre.md) states the Leray spectral sequence.
 
 ---
 

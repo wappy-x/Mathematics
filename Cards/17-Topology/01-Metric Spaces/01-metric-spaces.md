@@ -784,6 +784,7 @@ example : (3 : ℤ) - 7 = -4 := by decide
 
 - [The distance menu](02-distances-on-vectors-and-functions.md): walking, straight-line and worst-case distance side by side, the distance between whole shapes, and when two metrics count as the same.
 - [Open balls, open sets and closed sets](03-open-and-closed-sets.md): with a metric in hand, "all points within 3 blocks" becomes a ball, and balls build the vocabulary of nearness.
+- [Enriched categories](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/08-enriched-categories.md): arrows replaced by objects of a monoidal category, so that a metric space is a category.
 
 The question this card leaves open: walking and straight-line distance give different numbers, so do they ever disagree about which points are near each other?
 

@@ -720,6 +720,8 @@ example : (1 : ℤ) - 1 + 1 - 1 = 0 ∧ (1 : ℤ) - 0 + 0 - 1 = 0 ∧ (1 - 0 + 1
 ## Where this goes next
 
 - [Cohomology of projective space](../../22-Algebraic%20geometry/05-Cohomology%20and%20the%20Hodge%20Conjecture/03-cohomology-of-projective-space.md): the same even-degree pattern for $`\mathbb{CP}^n`$, built from cells, with the cup product as powers of one class.
+- [The spectral sequence of a double complex](../../22-Algebraic%20geometry/10-Derived%20Functors%20and%20Derived%20Categories/08-spectral-sequence-of-a-double-complex.md): compute homology row by row or column by column, and why Tor is the same from either side.
+- [The Grothendieck spectral sequence](../../22-Algebraic%20geometry/10-Derived%20Functors%20and%20Derived%20Categories/14-grothendieck-spectral-sequence-and-lyndon-hochschild-serre.md): derived functors of a composite, with the Lyndon-Hochschild-Serre sequence for a normal subgroup as the main case.
 
 This card leaves open how far the pages reach: running them up a tower of Eilenberg–MacLane fibres computes homotopy groups of spheres, but no one knows all of them.
 

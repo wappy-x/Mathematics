@@ -919,6 +919,7 @@ example : 2 * (3 / 5 : ℂ) * conj (4 / 5 * I) = -(24 / 25) * I ∧
 
 - [Hurewicz and Whitehead](03-hurewicz-and-whitehead-theorems.md): the first non-zero homotopy group equals the first non-zero homology group, matching $`\pi_n(S^n) = H_n(S^n) = \mathbb{Z}`$; and a map that matches all homotopy groups is a homotopy equivalence.
 - [Spectral sequences in outline](04-spectral-sequences-and-eilenberg-maclane-spaces-in-outline.md): the bookkeeping that computes homology of a fibration's total space from its fibre and base, and the spaces with a single non-zero homotopy group.
+- [Kan complexes](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/08-kan-complexes-and-geometric-realisation.md): simplicial sets in which every horn can be filled, the combinatorial model of a space.
 
 The exact row computes $`\pi_3(S^2)`$ but not $`\pi_4(S^2) = \mathbb{Z}_2`$: why the homotopy groups of spheres, simple below the diagonal, become so irregular above it is the question this card leaves open.
 

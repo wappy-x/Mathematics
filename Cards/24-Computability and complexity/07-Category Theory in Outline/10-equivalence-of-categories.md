@@ -793,6 +793,11 @@ example : Fintype.card (Fin 2 → Fin 3) = 9 := by
 
 - [Cartesian closed categories](11-cartesian-closed-categories-and-curry-howard.md): categories with functions as objects, where a structure is again defined only up to isomorphism.
 - [Kan extensions](12-kan-extensions.md): extending a functor along another; extending along an equivalence changes nothing essential.
+- [Groupoids](../08-Categories%20in%20Depth/01-groupoids-and-the-fundamental-groupoid.md): categories where every arrow can be undone, and van Kampen for a circle whose two arcs overlap in two pieces.
+- [Action groupoids](../08-Categories%20in%20Depth/02-action-groupoids-and-groupoid-cardinality.md): counting things up to symmetry, where each thing counts as 1 over its number of symmetries.
+- [Algebras for a monad](../08-Categories%20in%20Depth/03-algebras-for-a-monad-and-monadicity.md): a monoid is exactly a way to flatten lists, and a test for which structures arise this way.
+- [2-categories](../08-Categories%20in%20Depth/09-two-categories-and-bicategories.md): arrows between arrows, with two ways to compose them that must agree.
+- [Quasi-categories](../09-Toposes%20and%20Higher%20Categories/11-quasi-categories.md): composition defined only up to a contractible choice, the working model of an infinity-category.
 
 This card says when two categories hold the same information; it leaves open how to tell, for two categories that look different, whether any equivalence between them exists at all.
 

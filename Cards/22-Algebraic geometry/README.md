@@ -6,7 +6,7 @@
 
 Compute with polynomial systems: choose a term order, run Buchberger's algorithm, eliminate variables, and count the solutions of a finite system. Read a variety in affine and projective space, work with a plane curve and its singularities, do arithmetic on an elliptic curve up to the statements of Mordell-Weil and Birch-Swinnerton-Dyer, and state the Hodge conjecture precisely.
 
-9 shelves · **83 of 83 cards ready to read**
+10 shelves · **97 of 97 cards ready to read**
 
 Click a shelf to jump to its cards, then click a card's title to read it.
 
@@ -21,6 +21,7 @@ Click a shelf to jump to its cards, then click a card's title to read it.
 | [07 · Exact Sequences, Ext and Tor](#s07) | 6 |
 | [08 · Sheaf Cohomology and Differentials](#s08) | 7 |
 | [09 · Intersection Theory and Surfaces](#s09) | 4 |
+| [10 · Derived Functors and Derived Categories](#s10) | 14 |
 
 <a name="s01"></a>
 
@@ -183,6 +184,29 @@ Click a shelf to jump to its cards, then click a card's title to read it.
 2. [Chern classes and Hirzebruch-Riemann-Roch: the Euler characteristic of a bundle from its classes](09-Intersection%20Theory%20and%20Surfaces/02-chern-classes-and-hirzebruch-riemann-roch.md)
 3. [Intersection numbers on a surface: blowing up a point makes a curve of self-intersection -1](09-Intersection%20Theory%20and%20Surfaces/03-intersection-numbers-on-surfaces-and-blow-ups.md)
 4. [The 27 lines on a cubic surface: the plane blown up at six points, with every line accounted for](09-Intersection%20Theory%20and%20Surfaces/04-twenty-seven-lines-on-a-cubic-surface.md)
+
+[↑ Back to the shelves](#top)
+
+<a name="s10"></a>
+
+## 10 · Derived Functors and Derived Categories · 14 cards
+
+*abelian categories and exact functors, injective envelopes and Serre quotients, derived functors and spectral sequences, derived and triangulated categories, and the cohomology of groups*
+
+1. [Abelian categories: where every arrow has a kernel and a cokernel, and the image computed both ways agrees](10-Derived%20Functors%20and%20Derived%20Categories/01-abelian-categories.md)
+2. [Exact functors: which constructions keep exact sequences, why left adjoints keep cokernels, and the embedding that licenses diagram chases](10-Derived%20Functors%20and%20Derived%20Categories/02-exact-functors-limits-and-the-embedding-theorem.md)
+3. [Injective envelopes: the smallest injective module around a given one, and why sheaves always have injective resolutions](10-Derived%20Functors%20and%20Derived%20Categories/03-injective-envelopes-and-enough-injectives.md)
+4. [Serre quotients: declare a class of objects to be zero, and graded modules become sheaves on projective space](10-Derived%20Functors%20and%20Derived%20Categories/04-serre-subcategories-and-quotient-categories.md)
+5. [Complexes in an abelian category: chain homotopy, the mapping cone, and quasi-isomorphisms](10-Derived%20Functors%20and%20Derived%20Categories/05-complexes-chain-homotopy-and-mapping-cones.md)
+6. [Derived functors: one recipe behind Ext, Tor and sheaf cohomology, and what makes the answer unique](10-Derived%20Functors%20and%20Derived%20Categories/06-derived-functors-and-delta-functors.md)
+7. [Yoneda Ext: higher Ext groups as long exact sequences, added by Baer sum and multiplied by splicing](10-Derived%20Functors%20and%20Derived%20Categories/07-yoneda-ext-and-the-yoneda-product.md)
+8. [The spectral sequence of a double complex: compute homology row by row or column by column, and why Tor is the same from either side](10-Derived%20Functors%20and%20Derived%20Categories/08-spectral-sequence-of-a-double-complex.md)
+9. [Derived categories: complexes with quasi-isomorphisms made invertible, where Ext becomes an ordinary Hom](10-Derived%20Functors%20and%20Derived%20Categories/09-derived-categories.md)
+10. [Triangulated categories: the structure a derived category keeps, with cones that exist but are not unique](10-Derived%20Functors%20and%20Derived%20Categories/10-triangulated-categories.md)
+11. [Group cohomology: Ext over the group ring, computed by the bar resolution, and periodic for a finite cyclic group](10-Derived%20Functors%20and%20Derived%20Categories/11-group-cohomology-and-the-bar-resolution.md)
+12. [Group extensions: when the normal subgroup is abelian, the ways to build a group from it and a quotient are counted by H^2](10-Derived%20Functors%20and%20Derived%20Categories/12-group-extensions-and-second-cohomology.md)
+13. [Group homology and the Schur multiplier: H_1 is the abelianisation, and H_2 is computed from a presentation by Hopf's formula](10-Derived%20Functors%20and%20Derived%20Categories/13-group-homology-and-the-schur-multiplier.md)
+14. [The Grothendieck spectral sequence: derived functors of a composite, with the Lyndon-Hochschild-Serre sequence for a normal subgroup as the main case](10-Derived%20Functors%20and%20Derived%20Categories/14-grothendieck-spectral-sequence-and-lyndon-hochschild-serre.md)
 
 [↑ Back to the shelves](#top)
 

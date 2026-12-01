@@ -826,10 +826,13 @@ example : ((Finset.univ : Finset (Fin 3 × Fin 3 × Fin 3)).filter (fun v =>
 ## Where this goes next
 
 - [Kan extensions](12-kan-extensions.md): the next card. It builds new functors as best approximations, the same "one arrow that always exists" reasoning that defines the exponential.
+- [Duals in a monoidal category](../08-Categories%20in%20Depth/06-duals-and-traces-in-monoidal-categories.md): wires that bend back, and the trace and dimension they define.
+- [Presheaf categories](../09-Toposes%20and%20Higher%20Categories/01-presheaf-toposes-and-the-subobject-classifier.md): graphs and other set-valued functors, with an object of truth values that classifies every subobject.
+- [Elementary toposes](../09-Toposes%20and%20Higher%20Categories/02-elementary-toposes-and-intuitionistic-logic.md): universes of sets in which the law of excluded middle can fail.
 
 Two cards seen earlier on this shelf read differently after this one. [Monoidal categories](09-monoidal-categories-and-string-diagrams.md) put any side-by-side structure in place of the product; a closed monoidal category has an exponential for it, and linear logic is its logic. [Equivalence of categories](10-equivalence-of-categories.md) gives Lambek's theorem its exact form: typed lambda calculi and cartesian closed categories form equivalent categories (Lambek and Scott, Part I).
 
-This card leaves open what logic matches richer types: "or" and "false" need sums, and types that depend on values, such as "lists of length n", need more than a cartesian closed category.
+This card leaves open what logic matches richer types: "or" and "false" need sums, and types that depend on values, such as "lists of length n", need more than a cartesian closed category. [Elementary toposes](../09-Toposes%20and%20Higher%20Categories/02-elementary-toposes-and-intuitionistic-logic.md) answer the first part: their logic has "or" and "false", but not always excluded middle.
 
 ---
 

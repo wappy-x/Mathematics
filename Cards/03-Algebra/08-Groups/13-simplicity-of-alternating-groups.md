@@ -499,6 +499,7 @@ example : let σ : Perm (Fin 4) := c[0, 1] * c[2, 3]; let τ : Perm (Fin 4) := c
 - [Why there is no quintic formula](../10-For%20the%20Curious/02-why-no-quintic-formula.md): the chain of collapses for five roots, where this card's group blocks the way.
 - [Solvable by radicals](../../21-Algebraic%20and%20analytic%20number%20theory/05-Fields%20and%20Galois%20Theory/07-solvability-by-radicals-and-the-quintic.md): the bridge from polynomial equations to their groups of root shuffles, showing when a formula in roots exists.
 - [NC and P-completeness](../../24-Computability%20and%20complexity/05-Algebraic%2C%20Interactive%20and%20Quantum/09-parallel-complexity-nc-and-p-completeness.md): Barrington's theorem uses the even shuffles of five places, which do not break down, to run fast parallel circuits on five places of memory.
+- [Group homology and the Schur multiplier](../../22-Algebraic%20geometry/10-Derived%20Functors%20and%20Derived%20Categories/13-group-homology-and-the-schur-multiplier.md): H_1 is the abelianisation, and H_2 is computed from a presentation by Hopf's formula.
 
 Simple groups cannot be broken down further. The next card, [Composition series](14-composition-series-and-jordan-holder.md), asks whether every finite group breaks into simple pieces, and whether those pieces are always the same. Which finite groups are simple at all, and whether the list is complete, this shelf leaves open.
 

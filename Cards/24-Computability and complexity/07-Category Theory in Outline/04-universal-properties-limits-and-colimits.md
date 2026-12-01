@@ -641,6 +641,9 @@ example : 1 + 3 = 4 ∧ 4 + 4 = 8 ∧ 8 + 6 = 14 ∧ 14 + 8 = 22 := by norm_num
 - [Adjunctions](06-adjunctions.md): a universal arrow for every object at once, fitting together into a pair of functors.
 - [Cartesian closed categories](11-cartesian-closed-categories-and-curry-howard.md): where functions are objects, and proofs are programs.
 - [Kan extensions](12-kan-extensions.md): the best way to extend a functor along another, and why limits and adjoints are special cases.
+- [Algebras for a monad](../08-Categories%20in%20Depth/03-algebras-for-a-monad-and-monadicity.md): a monoid is exactly a way to flatten lists, and a test for which structures arise this way.
+- [Lawvere theories](../08-Categories%20in%20Depth/04-lawvere-theories.md): an algebraic theory as a category whose arrows are the operations, and its models as functors that keep products.
+- [Presheaf categories](../09-Toposes%20and%20Higher%20Categories/01-presheaf-toposes-and-the-subobject-classifier.md): graphs and other set-valued functors, with an object of truth values that classifies every subobject.
 
 Each product here was a single universal arrow; when do such arrows, one for every object, fit together into one structure?
 

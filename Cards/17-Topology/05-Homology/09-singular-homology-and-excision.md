@@ -923,6 +923,7 @@ example : (25213 / 11337408 : ℚ) ≤ ((2 / 3) ^ 6) ^ 2 := by norm_num
 - [Eilenberg-Steenrod axioms](10-eilenberg-steenrod-axioms.md): excision and the sequence of a pair become axioms, and any theory obeying them agrees with singular homology on triangulated spaces.
 - [Universal coefficients and Kunneth](11-universal-coefficients-and-kunneth.md): singular homology with other coefficients, and the homology of a product.
 - [Poincare duality](12-cap-product-and-poincare-duality.md): local homology at every point gives a closed manifold its orientation, and duality pairs its holes.
+- [Kan complexes](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/08-kan-complexes-and-geometric-realisation.md): simplicial sets in which every horn can be filled, the combinatorial model of a space.
 
 Local homology tells a surface from a solid point by point; what does it say at a point where a space is not a manifold at all, such as where two cones meet at their tips?
 

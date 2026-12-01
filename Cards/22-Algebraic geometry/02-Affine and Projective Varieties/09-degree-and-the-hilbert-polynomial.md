@@ -1080,6 +1080,7 @@ end DegreeCard
 - [Proj](../06-Schemes%20and%20Modern%20Language/10-proj-of-a-graded-ring.md): building projective schemes from graded rings, the way Spec builds affine ones.
 - [Hilbert's syzygy theorem](../07-Exact%20Sequences%2C%20Ext%20and%20Tor/06-hilbert-syzygy-theorem.md): every module over a polynomial ring has a free resolution of length at most the number of variables.
 - [Flat, smooth and etale](../08-Sheaf%20Cohomology%20and%20Differentials/03-flat-smooth-and-etale-morphisms.md): families without jumps, and maps that look locally like isomorphisms.
+- [Serre quotients](../10-Derived%20Functors%20and%20Derived%20Categories/04-serre-subcategories-and-quotient-categories.md): declare a class of objects to be zero, and graded modules become sheaves on projective space.
 
 This card counts how a variety meets a plane; how two curves of given degrees meet each other, and why the answer is a product, is the open question.
 

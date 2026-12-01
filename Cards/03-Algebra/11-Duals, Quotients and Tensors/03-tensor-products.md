@@ -549,6 +549,9 @@ example : vecMulVec ![(1 : ℤ), 1] ![1, 1, 0] = !![1, 1, 0; 1, 1, 0] ∧
 - [Spinors and the Dirac operator](../../23-Differential%20geometry%20and%20Lie%20groups/07-Geometric%20Analysis%20and%20Physics/12-spinors-dirac-operators-and-the-index-theorem.md): quantum spin fields combined with extra spaces by tensoring, and counting their zero-energy solutions.
 - [Representations of sl(2)](../../23-Differential%20geometry%20and%20Lie%20groups/08-Roots%2C%20Weights%20and%20Representations/01-representations-of-sl2.md): how a key symmetry acts in stepped eigenvalue ladders, whose tensor products split into ladders.
 - [Representations](../12-Group%20Representations/01-representations-and-maschkes-theorem.md): the next shelf, where a group acts on a space by matrices and the space splits as a direct sum.
+- [Exact functors](../../22-Algebraic%20geometry/10-Derived%20Functors%20and%20Derived%20Categories/02-exact-functors-limits-and-the-embedding-theorem.md): which constructions keep exact sequences, why left adjoints keep cokernels, and the embedding that licenses diagram chases.
+- [Braided monoidal categories](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/05-braided-monoidal-categories-and-yang-baxter.md): a swap whose over and under crossings differ, and the Yang-Baxter equation it must satisfy.
+- [Duals in a monoidal category](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/06-duals-and-traces-in-monoidal-categories.md): wires that bend back, and the trace and dimension they define.
 
 A weeks-by-goods-by-shops table has three indices and no row rank; what replaces rank there is left open. The next shelf, [Representations](../12-Group%20Representations/01-representations-and-maschkes-theorem.md), starts a new thread instead: groups acting by matrices.
 

@@ -725,6 +725,13 @@ example : 61 * 61 = 3721 := by norm_num
 - [Equivalence of categories](10-equivalence-of-categories.md): the right notion of 'the same', weaker than isomorphism.
 - [Cartesian closed categories](11-cartesian-closed-categories-and-curry-howard.md): where functions are objects, and proofs are programs.
 - [Kan extensions](12-kan-extensions.md): the best way to extend a functor along another, and why limits and adjoints are special cases.
+- [Algebras for a monad](../08-Categories%20in%20Depth/03-algebras-for-a-monad-and-monadicity.md): a monoid is exactly a way to flatten lists, and a test for which structures arise this way.
+- [2-categories](../08-Categories%20in%20Depth/09-two-categories-and-bicategories.md): arrows between arrows, with two ways to compose them that must agree.
+- [Sheaves on a site](../09-Toposes%20and%20Higher%20Categories/04-sheaves-on-a-site-and-sheafification.md): the gluing rule for any notion of cover, and sheafification, the best sheaf a presheaf can become.
+- [Grothendieck toposes](../09-Toposes%20and%20Higher%20Categories/05-grothendieck-toposes-and-geometric-morphisms.md): categories of sheaves on a site, and maps between them as adjoint pairs.
+- [Kan complexes](../09-Toposes%20and%20Higher%20Categories/08-kan-complexes-and-geometric-realisation.md): simplicial sets in which every horn can be filled, the combinatorial model of a space.
+- [Model categories](../09-Toposes%20and%20Higher%20Categories/09-model-categories.md): weak equivalences, fibrations and cofibrations, and the homotopy category they build.
+- [Homotopy pushouts](../09-Toposes%20and%20Higher%20Categories/10-homotopy-colimits-and-quillen-adjunctions.md): why gluing two points along a circle should give a sphere, and Quillen adjunctions that carry such answers across.
 
 This card leaves open how to tell, for a functor that keeps limits, whether a left adjoint exists at all; the adjoint functor theorems answer that, with a size condition.
 

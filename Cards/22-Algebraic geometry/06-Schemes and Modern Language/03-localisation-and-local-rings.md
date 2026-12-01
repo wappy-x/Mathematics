@@ -764,6 +764,7 @@ example : (3 : ℕ) ^ 3 = 27 ∧ (3 : ℕ) ^ 2 * 3 ^ 1 = 27 := by norm_num
 - [Separated and proper](12-separated-and-proper-morphisms.md): no doubled points, and nothing escapes to infinity.
 - [Nakayama's lemma](../07-Exact%20Sequences%2C%20Ext%20and%20Tor/03-nakayamas-lemma.md): over a local ring, generators can be checked modulo the maximal ideal.
 - [Kahler differentials](../08-Sheaf%20Cohomology%20and%20Differentials/01-kahler-differentials.md): derivatives built from algebra alone.
+- [Derived categories](../10-Derived%20Functors%20and%20Derived%20Categories/09-derived-categories.md): complexes with quasi-isomorphisms made invertible, where Ext becomes an ordinary Hom.
 
 Every nonzero ideal of $`\mathbb{Q}[x]_{\mathfrak{m}}`$ is a power of one element; which local rings of curves and surfaces keep that property, and which fail at a singular point, is the question this card leaves open.
 

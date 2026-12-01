@@ -6,7 +6,7 @@
 
 Define computation precisely, prove that some problems cannot be solved at all and others cannot be solved fast under standard assumptions, and read P versus NP as a precise statement with a clear account of what is proved around it. Follow randomised, quantum and interactive models well enough to say what each one buys, and read category-theoretic language when it appears.
 
-7 shelves · **78 of 78 cards ready to read**
+9 shelves · **100 of 100 cards ready to read**
 
 Click a shelf to jump to its cards, then click a card's title to read it.
 
@@ -19,6 +19,8 @@ Click a shelf to jump to its cards, then click a card's title to read it.
 | [05 · Algebraic, Interactive and Quantum](#s05) | 12 |
 | [06 · Data, Learning and Fine-Grained Complexity](#s06) | 6 |
 | [07 · Category Theory in Outline](#s07) | 12 |
+| [08 · Categories in Depth](#s08) | 10 |
+| [09 · Toposes and Higher Categories](#s09) | 12 |
 
 <a name="s01"></a>
 
@@ -158,6 +160,46 @@ Click a shelf to jump to its cards, then click a card's title to read it.
 10. [Equivalence of categories: the right notion of 'the same', weaker than isomorphism](07-Category%20Theory%20in%20Outline/10-equivalence-of-categories.md)
 11. [Cartesian closed categories: where functions are objects, and proofs are programs](07-Category%20Theory%20in%20Outline/11-cartesian-closed-categories-and-curry-howard.md)
 12. [Kan extensions: the best way to extend a functor along another, and why limits and adjoints are special cases](07-Category%20Theory%20in%20Outline/12-kan-extensions.md)
+
+[↑ Back to the shelves](#top)
+
+<a name="s08"></a>
+
+## 08 · Categories in Depth · 10 cards
+
+*groupoids and counting up to symmetry, algebras for a monad and Lawvere theories, braidings, duals and operads, enriched categories, 2-categories and fibrations*
+
+1. [Groupoids: categories where every arrow can be undone, and van Kampen for a circle whose two arcs overlap in two pieces](08-Categories%20in%20Depth/01-groupoids-and-the-fundamental-groupoid.md)
+2. [Action groupoids: counting things up to symmetry, where each thing counts as 1 over its number of symmetries](08-Categories%20in%20Depth/02-action-groupoids-and-groupoid-cardinality.md)
+3. [Algebras for a monad: a monoid is exactly a way to flatten lists, and a test for which structures arise this way](08-Categories%20in%20Depth/03-algebras-for-a-monad-and-monadicity.md)
+4. [Lawvere theories: an algebraic theory as a category whose arrows are the operations, and its models as functors that keep products](08-Categories%20in%20Depth/04-lawvere-theories.md)
+5. [Braided monoidal categories: a swap whose over and under crossings differ, and the Yang-Baxter equation it must satisfy](08-Categories%20in%20Depth/05-braided-monoidal-categories-and-yang-baxter.md)
+6. [Duals in a monoidal category: wires that bend back, and the trace and dimension they define](08-Categories%20in%20Depth/06-duals-and-traces-in-monoidal-categories.md)
+7. [Operads: operations with many inputs, plugged into one another, and the algebras they describe](08-Categories%20in%20Depth/07-operads.md)
+8. [Enriched categories: arrows replaced by objects of a monoidal category, so that a metric space is a category](08-Categories%20in%20Depth/08-enriched-categories.md)
+9. [2-categories: arrows between arrows, with two ways to compose them that must agree](08-Categories%20in%20Depth/09-two-categories-and-bicategories.md)
+10. [Fibrations: categories that vary over a base, and the Grothendieck construction that packs them into one](08-Categories%20in%20Depth/10-grothendieck-fibrations.md)
+
+[↑ Back to the shelves](#top)
+
+<a name="s09"></a>
+
+## 09 · Toposes and Higher Categories · 12 cards
+
+*presheaf toposes and their logic, sites, sheaves, descent and stacks, then simplicial sets, Kan complexes, model categories and infinity-categories*
+
+1. [Presheaf categories: graphs and other set-valued functors, with an object of truth values that classifies every subobject](09-Toposes%20and%20Higher%20Categories/01-presheaf-toposes-and-the-subobject-classifier.md)
+2. [Elementary toposes: universes of sets in which the law of excluded middle can fail](09-Toposes%20and%20Higher%20Categories/02-elementary-toposes-and-intuitionistic-logic.md)
+3. [Sites: a category with a rule for which families of arrows count as covers](09-Toposes%20and%20Higher%20Categories/03-sites-and-grothendieck-topologies.md)
+4. [Sheaves on a site: the gluing rule for any notion of cover, and sheafification, the best sheaf a presheaf can become](09-Toposes%20and%20Higher%20Categories/04-sheaves-on-a-site-and-sheafification.md)
+5. [Grothendieck toposes: categories of sheaves on a site, and maps between them as adjoint pairs](09-Toposes%20and%20Higher%20Categories/05-grothendieck-toposes-and-geometric-morphisms.md)
+6. [Descent and stacks: gluing objects rather than functions, where the gluing data must agree on triple overlaps](09-Toposes%20and%20Higher%20Categories/06-descent-and-stacks.md)
+7. [Simplicial sets: shapes built from ordered triangles, and the nerve that turns a category into one](09-Toposes%20and%20Higher%20Categories/07-simplicial-sets-and-nerves.md)
+8. [Kan complexes: simplicial sets in which every horn can be filled, the combinatorial model of a space](09-Toposes%20and%20Higher%20Categories/08-kan-complexes-and-geometric-realisation.md)
+9. [Model categories: weak equivalences, fibrations and cofibrations, and the homotopy category they build](09-Toposes%20and%20Higher%20Categories/09-model-categories.md)
+10. [Homotopy pushouts: why gluing two points along a circle should give a sphere, and Quillen adjunctions that carry such answers across](09-Toposes%20and%20Higher%20Categories/10-homotopy-colimits-and-quillen-adjunctions.md)
+11. [Quasi-categories: composition defined only up to a contractible choice, the working model of an infinity-category](09-Toposes%20and%20Higher%20Categories/11-quasi-categories.md)
+12. [Stable infinity-categories in outline: where pushout squares and pullback squares coincide, and the triangulated category is the shadow](09-Toposes%20and%20Higher%20Categories/12-stable-infinity-categories-in-outline.md)
 
 [↑ Back to the shelves](#top)
 

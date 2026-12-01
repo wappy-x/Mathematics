@@ -664,6 +664,11 @@ example : Fintype.card (Fin 6 → Fin 6) = 46656 := by simp
 - [Universal properties](04-universal-properties-limits-and-colimits.md): defining an object by the arrows into or out of it, which Yoneda shows pins the object down to a unique renaming.
 - [Equivalence of categories](10-equivalence-of-categories.md): the right notion of 'the same', weaker than isomorphism.
 - [Kan extensions](12-kan-extensions.md): the best way to extend a functor along another, and why limits and adjoints are special cases.
+- [Braided monoidal categories](../08-Categories%20in%20Depth/05-braided-monoidal-categories-and-yang-baxter.md): a swap whose over and under crossings differ, and the Yang-Baxter equation it must satisfy.
+- [2-categories](../08-Categories%20in%20Depth/09-two-categories-and-bicategories.md): arrows between arrows, with two ways to compose them that must agree.
+- [Fibrations](../08-Categories%20in%20Depth/10-grothendieck-fibrations.md): categories that vary over a base, and the Grothendieck construction that packs them into one.
+- [Presheaf categories](../09-Toposes%20and%20Higher%20Categories/01-presheaf-toposes-and-the-subobject-classifier.md): graphs and other set-valued functors, with an object of truth values that classifies every subobject.
+- [Simplicial sets](../09-Toposes%20and%20Higher%20Categories/07-simplicial-sets-and-nerves.md): shapes built from ordered triangles, and the nerve that turns a category into one.
 
 Elsewhere on the shelf, [Adjunctions](06-adjunctions.md) are natural matches between two kinds of arrows, and [Monoids and monads](07-monoids-and-monads-for-programmers.md) and [F-algebras](08-f-algebras-and-folds.md) build on natural families of list functions.
 

@@ -920,6 +920,7 @@ end SimplicialChains
 - [Smith normal form](03-computing-homology-by-smith-normal-form.md): reducing these integer matrices to read off the counts, with and without the signs.
 - [Cellular homology](05-cellular-homology.md): the same boundary idea for pieces glued more freely than a vertex list allows.
 - [Singular homology](09-singular-homology-and-excision.md): hole counts for any space, with no triangulation, and excision proved.
+- [Simplicial sets](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/07-simplicial-sets-and-nerves.md): shapes built from ordered triangles, and the nerve that turns a category into one.
 
 The question this card leaves open: the shell is a cycle that nothing in the hollow complex fills, so how many independent unfilled cycles does a complex have in each dimension?
 

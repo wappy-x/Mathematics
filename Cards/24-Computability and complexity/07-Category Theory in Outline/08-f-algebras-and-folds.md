@@ -858,6 +858,7 @@ end FAlgebrasAndFolds
 ## Where this goes next
 
 - [Monoidal categories](09-monoidal-categories-and-string-diagrams.md): the products and sums used inside F, treated as a way to put things side by side.
+- [Algebras for a monad](../08-Categories%20in%20Depth/03-algebras-for-a-monad-and-monadicity.md): a monoid is exactly a way to flatten lists, and a test for which structures arise this way.
 
 The fold consumes finite trees; what plays its part for infinite structures, such as a stream of readings that never ends, built by unfolding rather than folding, is a question this card leaves open.
 

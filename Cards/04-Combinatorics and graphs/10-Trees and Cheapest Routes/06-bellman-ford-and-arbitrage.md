@@ -819,6 +819,7 @@ example : 3 - 1 = 2 := by norm_num
 
 - [The matrix-tree theorem](07-matrix-tree-theorem.md): returning to unweighted networks to count spanning trees from a matrix determinant.
 - [No arbitrage](../../12-Financial%20mathematics/03-Contracts%20and%20No-Arbitrage/02-no-arbitrage-and-the-law-of-one-price.md): the same test, no loop that pays, turned from a detector into the rule that prices a contract.
+- [Enriched categories](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/08-enriched-categories.md): arrows replaced by objects of a monoidal category, so that a metric space is a category.
 
 This finishes the shelf's cheapest-routes track; the final card on the shelf, [The matrix-tree theorem](07-matrix-tree-theorem.md), returns to counting spanning trees in unweighted networks. Turning "no loop pays" from a detector into the rule that pins down what a contract must cost is where [No arbitrage](../../12-Financial%20mathematics/03-Contracts%20and%20No-Arbitrage/02-no-arbitrage-and-the-law-of-one-price.md) begins.
 

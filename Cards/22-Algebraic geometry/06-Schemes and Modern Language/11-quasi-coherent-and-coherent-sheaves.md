@@ -899,6 +899,8 @@ example : (Finset.univ.filter fun c : Fin 4 → ZMod 3 =>
 - [Toric varieties](13-toric-varieties.md): the line bundles of a toric variety are read off from its fan, and their global sections are lattice points of a polygon, generalising the d + 1 monomials of degree d.
 - [Cech cohomology](../08-Sheaf%20Cohomology%20and%20Differentials/04-cech-cohomology-of-projective-space.md): measures what fails to glue, such as the term $`t^{-1}`$ that neither chart of 𝒪(−2) can reach.
 - [Kahler differentials](../08-Sheaf%20Cohomology%20and%20Differentials/01-kahler-differentials.md): the module of differentials of a ring, whose sheaf on a smooth curve is a line bundle, the cotangent bundle.
+- [Serre quotients](../10-Derived%20Functors%20and%20Derived%20Categories/04-serre-subcategories-and-quotient-categories.md): declare a class of objects to be zero, and graded modules become sheaves on projective space.
+- [Sheaves on a site](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/04-sheaves-on-a-site-and-sheafification.md): the gluing rule for any notion of cover, and sheafification, the best sheaf a presheaf can become.
 
 Global sections of 𝒪(d) are counted on this card; how to count the sections that local data cannot account for, and why they vanish for 𝒪(d) once $`d \ge -1`$, is the question this card leaves open.
 

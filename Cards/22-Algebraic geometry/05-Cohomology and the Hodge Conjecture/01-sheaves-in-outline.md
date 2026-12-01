@@ -856,6 +856,9 @@ example : (X ^ 5 : (ZMod 5)[X]) ≠ X := by
 - [Quasi-coherent sheaves](../06-Schemes%20and%20Modern%20Language/11-quasi-coherent-and-coherent-sheaves.md): modules spread over a scheme, and the line bundles O(d) as shifted graded modules.
 - [Cech cohomology](../08-Sheaf%20Cohomology%20and%20Differentials/04-cech-cohomology-of-projective-space.md): gluing failures counted on a cover, and the cohomology of O(d) on projective space.
 - [The Langlands program](../../25-Frontier/06-Algebra%2C%20Logic%20and%20Computation/06-langlands-program-and-geometric-langlands.md): matching Galois representations with automorphic forms, and the 2024 geometric proof.
+- [Abelian categories](../10-Derived%20Functors%20and%20Derived%20Categories/01-abelian-categories.md): where every arrow has a kernel and a cokernel, and the image computed both ways agrees.
+- [Sites](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/03-sites-and-grothendieck-topologies.md): a category with a rule for which families of arrows count as covers.
+- [Sheaves on a site](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/04-sheaves-on-a-site-and-sheafification.md): the gluing rule for any notion of cover, and sheafification, the best sheaf a presheaf can become.
 
 The question this card leaves open: the twist d = −2 left one Laurent term that no pair of local sections can produce; how is that leftover measured in general, and what does it say about the space? [Cech cohomology](../08-Sheaf%20Cohomology%20and%20Differentials/04-cech-cohomology-of-projective-space.md) measures it.
 

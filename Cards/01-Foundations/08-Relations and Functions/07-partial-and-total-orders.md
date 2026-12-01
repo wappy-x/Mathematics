@@ -382,6 +382,7 @@ example : ∀ a ∈ Nat.divisors 8, ∀ b ∈ Nat.divisors 8, a ∣ b ∨ b ∣ 
 - [Ordinals](../09-Sizes%20of%20Infinity/06-ordinals.md): counting past infinity, where one more at the end makes a longer order but one more at the front does not.
 - [Zorn's lemma and the well-ordering theorem](../09-Sizes%20of%20Infinity/08-zorns-lemma-and-well-ordering.md): the axiom of choice stated two more ways, both about orders, and why all three say the same thing.
 - [Dilworth's theorem](../../04-Combinatorics%20and%20graphs/15-Orders%20and%20Set%20Systems/01-dilworths-theorem.md): in a finite order, the fewest chains that cover it equals the most items no two of which compare.
+- [Enriched categories](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/08-enriched-categories.md): arrows replaced by objects of a monoidal category, so that a metric space is a category.
 
 Left open: when every group of items has a nearest item above it and a nearest below, what must a rule that keeps order do? [Knaster-Tarski](09-complete-lattices-and-knaster-tarski.md) answers that, after the counting detour through Pigeonhole.
 

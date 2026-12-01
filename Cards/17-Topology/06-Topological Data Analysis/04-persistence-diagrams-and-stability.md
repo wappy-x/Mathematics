@@ -106,7 +106,7 @@ K^f_t \subseteq K^g_{t+\delta} \subseteq K^f_{t+2\delta}, \qquad K^g_t \subseteq
 
 Each inclusion sends every pool to the larger pool containing it: a shift map from $`H_0(K^f_t)`$ to $`H_0(K^g_{t+\delta})`$. Shifting then raising the water equals raising then shifting, and going to feed 2 and back equals raising the water by $`2\delta`$.
 
-The **interleaving distance** is the smallest $`\delta`$ for which shift maps with these two properties exist both ways. For two feeds it is at most the largest daily gap. Category theory calls such a family of maps a natural transformation (Natural transformations and Yoneda, planned).
+The **interleaving distance** is the smallest $`\delta`$ for which shift maps with these two properties exist both ways. For two feeds it is at most the largest daily gap. Category theory calls such a family of maps a natural transformation ([Natural transformations and Yoneda](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/03-natural-transformations-and-yoneda.md)).
 
 ### Step 3: counting the bars that cover a stretch of levels
 

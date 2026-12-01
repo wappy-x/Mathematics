@@ -882,6 +882,7 @@ example : (20 : ℤ) - 30 + 10 = 0 ∧ (9 : ℤ) - 18 + 9 = 0 ∧ (10 : ℤ) - 1
 - [Poincare duality](../05-Homology/12-cap-product-and-poincare-duality.md): on a closed oriented manifold, k-dimensional holes match (n - k)-dimensional ones.
 - [Transversality and cobordism](../../23-Differential%20geometry%20and%20Lie%20groups/03-Manifolds/11-transversality-intersection-numbers-and-cobordism.md): crossings that survive a wiggle, and shapes that bound together.
 - [Chern-Weil](../../23-Differential%20geometry%20and%20Lie%20groups/06-Lie%20Groups/13-chern-weil-theory-and-characteristic-classes.md): whole numbers from curvature that no connection can change.
+- [Descent and stacks](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/06-descent-and-stacks.md): gluing objects rather than functions, where the gluing data must agree on triple overlaps.
 
 The loop test says whether a surface twists; how to count, by algebra, the loops that cannot be shrunk is the question this card leaves open.
 

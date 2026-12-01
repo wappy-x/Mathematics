@@ -933,6 +933,9 @@ example : (1 : ℚ) + 2 / 3 = 5 / 3 ∧ (1 : ℚ) + 1 = 2 := by norm_num
 - [Mayer-Vietoris and exact sequences](../05-Homology/06-mayer-vietoris-and-long-exact-sequences.md): long exact sequences, the algebra that a cofibre sequence turns into.
 - [Singular homology](../05-Homology/09-singular-homology-and-excision.md): for a closed pair with the HEP, the holes of $`X`$ relative to $`A`$ equal the holes of $`X/A`$.
 - [Mapping spaces](../07-Higher%20Homotopy%20and%20Mapping%20Spaces/01-mapping-spaces-and-the-compact-open-topology.md): the cylinder and the cone as the building blocks of homotopy theory's constructions.
+- [Complexes in an abelian category](../../22-Algebraic%20geometry/10-Derived%20Functors%20and%20Derived%20Categories/05-complexes-chain-homotopy-and-mapping-cones.md): chain homotopy, the mapping cone, and quasi-isomorphisms.
+- [Model categories](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/09-model-categories.md): weak equivalences, fibrations and cofibrations, and the homotopy category they build.
+- [Homotopy pushouts](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/10-homotopy-colimits-and-quillen-adjunctions.md): why gluing two points along a circle should give a sphere, and Quillen adjunctions that carry such answers across.
 
 This card shows that collapsing and coning keep the homotopy type under control. It leaves open how to compute what a cofibre sequence says about holes in every dimension, which the long exact sequence of homology answers.
 

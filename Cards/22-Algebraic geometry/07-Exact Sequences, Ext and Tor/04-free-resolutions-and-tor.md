@@ -862,6 +862,10 @@ example : ((X ^ 2 - 1 : ℚ[X]) = (X - 1) * (X + 1)) ∧ ((X ^ 2 - 3 * X + 2 : �
 - [Ext](05-ext-and-extensions.md): the same resolutions with Hom in place of the tensor product. It counts the ways to glue two modules into a third.
 - [Hilbert's syzygy theorem](06-hilbert-syzygy-theorem.md): over $`k[x_1, \dots, x_n]`$ every resolution can stop by step n, and Tor against k reads off the sizes of the twisted cubic's resolution.
 - [Flat, smooth and etale](../08-Sheaf%20Cohomology%20and%20Differentials/03-flat-smooth-and-etale-morphisms.md): families of varieties without jumps, where flatness is tested by $`\mathrm{Tor}_1 = 0`$.
+- [Complexes in an abelian category](../10-Derived%20Functors%20and%20Derived%20Categories/05-complexes-chain-homotopy-and-mapping-cones.md): chain homotopy, the mapping cone, and quasi-isomorphisms.
+- [Derived functors](../10-Derived%20Functors%20and%20Derived%20Categories/06-derived-functors-and-delta-functors.md): one recipe behind Ext, Tor and sheaf cohomology, and what makes the answer unique.
+- [The spectral sequence of a double complex](../10-Derived%20Functors%20and%20Derived%20Categories/08-spectral-sequence-of-a-double-complex.md): compute homology row by row or column by column, and why Tor is the same from either side.
+- [Group homology and the Schur multiplier](../10-Derived%20Functors%20and%20Derived%20Categories/13-group-homology-and-the-schur-multiplier.md): H_1 is the abelianisation, and H_2 is computed from a presentation by Hopf's formula.
 
 Over $`\mathbb{Z}`$ and $`k[x]`$ every Tor past number 1 is zero; how long resolutions get over a ring of several variables, and what that length says about the shape, is the question this card leaves open.
 

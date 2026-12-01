@@ -924,6 +924,7 @@ end CupOutline
 - [Ext](../../22-Algebraic%20geometry/07-Exact%20Sequences%2C%20Ext%20and%20Tor/05-ext-and-extensions.md): resolve, apply Hom, and count the ways to glue two modules together.
 - [Cech cohomology](../../22-Algebraic%20geometry/08-Sheaf%20Cohomology%20and%20Differentials/04-cech-cohomology-of-projective-space.md): gluing failures counted on a cover, and the cohomology of O(d) on projective space.
 - [Chern-Weil](../../23-Differential%20geometry%20and%20Lie%20groups/06-Lie%20Groups/13-chern-weil-theory-and-characteristic-classes.md): whole numbers from curvature that no connection can change.
+- [Yoneda Ext](../../22-Algebraic%20geometry/10-Derived%20Functors%20and%20Derived%20Categories/07-yoneda-ext-and-the-yoneda-product.md): higher Ext groups as long exact sequences, added by Baer sum and multiplied by splicing.
 
 This card leaves open how the product behaves in higher dimensions, where duality pairs degree k with degree n − k.
 

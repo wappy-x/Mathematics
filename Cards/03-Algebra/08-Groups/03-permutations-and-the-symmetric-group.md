@@ -555,6 +555,7 @@ example : ¬ Function.Bijective (![1, 1, 0] : Fin 3 → Fin 3) := by decide
 - [Solvable by radicals](../../21-Algebraic%20and%20analytic%20number%20theory/05-Fields%20and%20Galois%20Theory/07-solvability-by-radicals-and-the-quintic.md): which polynomial equations have a formula built from arithmetic and roots (radicals).
 - [A_n is simple for n at least 5](13-simplicity-of-alternating-groups.md): from five places up, the even shuffles cannot be collapsed partway into a smaller group, blocking a quintic formula.
 - [Polya counting](../../04-Combinatorics%20and%20graphs/02-Repeats%2C%20Groups%20and%20Double%20Counting/06-polya-enumeration.md): record each move's cycles in one polynomial, the cycle index, and substitute colours to count patterns by type.
+- [Operads](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/07-operads.md): operations with many inputs, plugged into one another, and the algebras they describe.
 
 The 3 even shuffles sit inside the 6 of $`S_3`$, and the tile's 8 rigid moves inside the 24 corner shuffles: each subgroup's size divides the group's. Is that always so? The next card, [Cosets and Lagrange's theorem](04-cosets-and-lagranges-theorem.md), proves it is.
 

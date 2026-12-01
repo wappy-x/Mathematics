@@ -975,6 +975,11 @@ end SnakeLemmaCard
 - [Tor](04-free-resolutions-and-tor.md): the snake row of the house pair, read as Tor and the tensor product.
 - [Ext](05-ext-and-extensions.md): the group that tells the ruler from the split row, one member for each way to glue the ends.
 - [Hilbert's syzygy theorem](06-hilbert-syzygy-theorem.md): long exact rows of free modules over polynomial rings, and how long they need to be.
+- [Abelian categories](../10-Derived%20Functors%20and%20Derived%20Categories/01-abelian-categories.md): where every arrow has a kernel and a cokernel, and the image computed both ways agrees.
+- [Exact functors](../10-Derived%20Functors%20and%20Derived%20Categories/02-exact-functors-limits-and-the-embedding-theorem.md): which constructions keep exact sequences, why left adjoints keep cokernels, and the embedding that licenses diagram chases.
+- [Complexes in an abelian category](../10-Derived%20Functors%20and%20Derived%20Categories/05-complexes-chain-homotopy-and-mapping-cones.md): chain homotopy, the mapping cone, and quasi-isomorphisms.
+- [Yoneda Ext](../10-Derived%20Functors%20and%20Derived%20Categories/07-yoneda-ext-and-the-yoneda-product.md): higher Ext groups as long exact sequences, added by Baer sum and multiplied by splicing.
+- [Triangulated categories](../10-Derived%20Functors%20and%20Derived%20Categories/10-triangulated-categories.md): the structure a derived category keeps, with cones that exist but are not unique.
 
 The question this card leaves open: the ruler and the split row are two ways to glue ℤ/2 onto ℤ, so how many ways are there, and can they be added?
 

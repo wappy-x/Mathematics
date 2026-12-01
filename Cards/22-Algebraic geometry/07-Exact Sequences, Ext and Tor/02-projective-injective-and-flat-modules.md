@@ -761,6 +761,10 @@ example : (Finset.univ.image fun x : ZMod 6 => 4 * x).card = 3 := by decide
 - [Tor](04-free-resolutions-and-tor.md): resolve by projectives, then tensor; Tor measures the lost one-to-one, as the kernel {0, 3} of times 4 on $`\mathbb{Z}/6`$.
 - [Ext](05-ext-and-extensions.md): resolve by projectives or injectives, then apply Hom; Ext measures the lost onto, as the 2 classes left after times 4 on $`\mathbb{Z}/6`$.
 - [Hilbert's syzygy theorem](06-hilbert-syzygy-theorem.md): every finitely generated graded module over a polynomial ring has a finite free resolution.
+- [Exact functors](../10-Derived%20Functors%20and%20Derived%20Categories/02-exact-functors-limits-and-the-embedding-theorem.md): which constructions keep exact sequences, why left adjoints keep cokernels, and the embedding that licenses diagram chases.
+- [Injective envelopes](../10-Derived%20Functors%20and%20Derived%20Categories/03-injective-envelopes-and-enough-injectives.md): the smallest injective module around a given one, and why sheaves always have injective resolutions.
+- [Derived functors](../10-Derived%20Functors%20and%20Derived%20Categories/06-derived-functors-and-delta-functors.md): one recipe behind Ext, Tor and sheaf cohomology, and what makes the answer unique.
+- [Model categories](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/09-model-categories.md): weak equivalences, fibrations and cofibrations, and the homotopy category they build.
 
 The projective modules over a ring form a group under direct sum once differences are allowed, called $`K_0`$, which this card leaves open: how far is each projective from free?
 

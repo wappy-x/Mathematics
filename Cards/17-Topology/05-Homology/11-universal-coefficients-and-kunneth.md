@@ -986,6 +986,8 @@ example : (2 : ℤ) * 1 + (-1) * 2 * 1 = 0 ∧ ((-((-1 : ℤ) * 2), (2 : ℤ)) =
 - Tor and Ext for every module, by resolutions (planned, in the algebraic-geometry wing): the general functors, for groups that are not finitely generated.
 - [Tor](../../22-Algebraic%20geometry/07-Exact%20Sequences%2C%20Ext%20and%20Tor/04-free-resolutions-and-tor.md): resolve one module by free ones, tensor, and measure the exactness that was lost.
 - [Ext](../../22-Algebraic%20geometry/07-Exact%20Sequences%2C%20Ext%20and%20Tor/05-ext-and-extensions.md): resolve, apply Hom, and count the ways to glue two modules together.
+- [The spectral sequence of a double complex](../../22-Algebraic%20geometry/10-Derived%20Functors%20and%20Derived%20Categories/08-spectral-sequence-of-a-double-complex.md): compute homology row by row or column by column, and why Tor is the same from either side.
+- [Group homology and the Schur multiplier](../../22-Algebraic%20geometry/10-Derived%20Functors%20and%20Derived%20Categories/13-group-homology-and-the-schur-multiplier.md): H_1 is the abelianisation, and H_2 is computed from a presentation by Hopf's formula.
 
 This card leaves open what the cup product does with the twists: on $`\mathbb{RP}^2`$ mod 2, the square of the dimension-1 class is the dimension-2 class, which no group count can see.
 

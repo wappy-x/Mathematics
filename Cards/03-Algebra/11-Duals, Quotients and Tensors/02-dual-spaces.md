@@ -549,6 +549,8 @@ example : ¬ ∃ f : Fin 2 → ℚ, f ⬝ᵥ ![2, 1] = 1 ∧ f ⬝ᵥ ![4, 2] = 
 - [Reflexive spaces](../../18-Functional%20analysis/01-Normed%20and%20Banach%20Spaces/10-reflexive-spaces-and-the-second-dual.md): when taking the dual space twice brings you back to the original space.
 - [Covectors and tensor fields](../../23-Differential%20geometry%20and%20Lie%20groups/03-Manifolds/05-covectors-and-tensor-fields.md): a dual space at every point of a curved space.
 - [Projective, injective and flat](../../22-Algebraic%20geometry/07-Exact%20Sequences%2C%20Ext%20and%20Tor/02-projective-injective-and-flat-modules.md): when scalars come from a ring instead of a field, which spaces still behave well under linear maps and tensor products.
+- [Lawvere theories](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/04-lawvere-theories.md): an algebraic theory as a category whose arrows are the operations, and its models as functors that keep products.
+- [Duals in a monoidal category](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/06-duals-and-traces-in-monoidal-categories.md): wires that bend back, and the trace and dimension they define.
 
 A linear reading takes one vector and returns a number. A bill can also read a pair, such as a week and a shopping list, linearly in each. What space turns such a reading of pairs into a reading of one thing is the question [Tensor products](03-tensor-products.md) answers next.
 

@@ -157,7 +157,7 @@ For u ≠ 0, rename $`x = u^2 \tilde{x}`$ and $`y = u^3 \tilde{y}`$. Then $`u^6 
 
 Suppose two maps from some space T, one to X and one to Y, agree once pushed down to S. Then they come from exactly one map T → X ×_S Y.
 
-When T is a single point with coordinates in k, this says the points of $`X \times_S Y`$ with coordinates in k are exactly the pairs that agree. Over $`\mathbb{F}_7`$ that is a count, done three ways in the code. As a scheme, $`X \times_S Y`$ has the prime ideals of the tensor product as its points, and there can be more of them than agreeing pairs. The category language is in Pullbacks and pushouts (planned, wing 24).
+When T is a single point with coordinates in k, this says the points of $`X \times_S Y`$ with coordinates in k are exactly the pairs that agree. Over $`\mathbb{F}_7`$ that is a count, done three ways in the code. As a scheme, $`X \times_S Y`$ has the prime ideals of the tensor product as its points, and there can be more of them than agreeing pairs. The category language is in [Pullbacks and pushouts](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/05-pullbacks-pushouts-and-gluing.md).
 
 ### Step 5: only the fibre over 0 degenerates
 
@@ -722,7 +722,7 @@ example : (-432 : ℤ) * (-2) ^ 2 = -1728 := by norm_num
 
 - [Modules](05-modules-and-the-structure-theorem.md): a module is a vector space over a ring, as $`k[x, y]`$ is over $`k[t]`$ through $`\varphi`$; over a PID such as $`k[t]`$, every finitely generated module splits into free and cyclic pieces.
 - [Moduli spaces](07-moduli-spaces-in-outline.md): spaces built so that every family is a map to them.
-- Pullbacks and pushouts (planned, wing 24): the fibre product as a universal property in any category.
+- [Pullbacks and pushouts](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/05-pullbacks-pushouts-and-gluing.md): the fibre product as a universal property in any category.
 - [Separated and proper](12-separated-and-proper-morphisms.md): no doubled points, and nothing escapes to infinity.
 - [Flat, smooth and etale](../08-Sheaf%20Cohomology%20and%20Differentials/03-flat-smooth-and-etale-morphisms.md): families without jumps, and maps that look locally like isomorphisms.
 

@@ -806,6 +806,7 @@ example : Nat.choose 1 1 = 1 ∧ Nat.choose 2 1 = 2 ∧ Nat.choose (3 + 1) 1 = 4
 - [Sheaf cohomology](05-sheaf-cohomology-as-a-derived-functor.md): the next card; cohomology defined without a cover, and the theorem that an affine cover's Čech answer is the true one.
 - [Serre duality](06-serre-duality-and-riemann-roch.md): why $`h^n(\mathcal{O}(d))`$ equals $`h^0(\mathcal{O}(-n - 1 - d))`$, and Riemann-Roch from the Euler characteristic.
 - [The Weil conjectures](07-weil-conjectures-and-etale-cohomology.md): a cohomology that counts points over finite fields, built on the same cover-and-overlap idea.
+- [Descent and stacks](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/06-descent-and-stacks.md): gluing objects rather than functions, where the gluing data must agree on triple overlaps.
 
 The question this card leaves open: the Čech answer depended on choosing a good cover; is there a definition of cohomology that needs no cover at all, and does it agree?
 

@@ -798,6 +798,9 @@ example : flipMap (![0, 1, 0] : Fin 3 → Fin 2) {0, 1, 2} = {1} ∧
 
 - [Commutative diagrams](02-commutative-diagrams-and-duality.md): draws the laws as diagrams of arrows, and turns every arrow round to get a second category from each.
 - [Equivalence of categories](10-equivalence-of-categories.md): the right notion of 'the same', weaker than isomorphism.
+- [Groupoids](../08-Categories%20in%20Depth/01-groupoids-and-the-fundamental-groupoid.md): categories where every arrow can be undone, and van Kampen for a circle whose two arcs overlap in two pieces.
+- [Enriched categories](../08-Categories%20in%20Depth/08-enriched-categories.md): arrows replaced by objects of a monoidal category, so that a metric space is a category.
+- [Simplicial sets](../09-Toposes%20and%20Higher%20Categories/07-simplicial-sets-and-nerves.md): shapes built from ordered triangles, and the nerve that turns a category into one.
 
 The shelf goes on to [Natural transformations and Yoneda](03-natural-transformations-and-yoneda.md), [Universal properties](04-universal-properties-limits-and-colimits.md), [Pullbacks and pushouts](05-pullbacks-pushouts-and-gluing.md), [Adjunctions](06-adjunctions.md), [Monoids and monads](07-monoids-and-monads-for-programmers.md), [F-algebras](08-f-algebras-and-folds.md) and [Monoidal categories](09-monoidal-categories-and-string-diagrams.md).
 

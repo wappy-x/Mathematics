@@ -1107,10 +1107,12 @@ example : (Finset.univ.filter (fun x : ZMod 4 => 2 * x = 0)) = Finset.univ.image
 
 - [Hilbert's syzygy theorem](06-hilbert-syzygy-theorem.md): over a polynomial ring in n variables every resolution can stop after n steps, so Ext vanishes above n.
 - [Sheaf cohomology](../08-Sheaf%20Cohomology%20and%20Differentials/05-sheaf-cohomology-as-a-derived-functor.md): the same recipe with global sections in place of Hom, so that the cohomology of a sheaf is Ext from the sheaf of functions into it.
-- Derived functors (planned): Ext and Tor as two cases of one construction, and the Yoneda product that multiplies extensions.
-- Group cohomology (planned): Ext over a group ring, which classifies group extensions such as the crystal groups.
+- [Derived functors](../10-Derived%20Functors%20and%20Derived%20Categories/06-derived-functors-and-delta-functors.md): Ext and Tor as two cases of one construction.
+- [Yoneda Ext](../10-Derived%20Functors%20and%20Derived%20Categories/07-yoneda-ext-and-the-yoneda-product.md): higher Ext groups as long exact sequences, added by Baer sum and multiplied by splicing.
+- [Group cohomology](../10-Derived%20Functors%20and%20Derived%20Categories/11-group-cohomology-and-the-bar-resolution.md): Ext over the group ring, computed by the bar resolution, and periodic for a finite cyclic group.
+- [Group extensions](../10-Derived%20Functors%20and%20Derived%20Categories/12-group-extensions-and-second-cohomology.md): when the normal subgroup is abelian, the ways to build a group from it and a quotient are counted by H^2. Crystal groups are built this way.
 
-Left open: Ext¹ counts gluings of two pieces; what do the higher groups Ext², Ext³, … count?
+Left open here: Ext¹ counts gluings of two pieces; what do the higher groups Ext², Ext³, … count? [Yoneda Ext](../10-Derived%20Functors%20and%20Derived%20Categories/07-yoneda-ext-and-the-yoneda-product.md) answers it: longer exact sequences, joined end to end.
 
 ---
 

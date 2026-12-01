@@ -831,6 +831,7 @@ open CompositionSeriesCard in
 - [Why there is no quintic formula](../10-For%20the%20Curious/02-why-no-quintic-formula.md): the commutator test, applied to the roots of a fifth-degree equation.
 - [Solvable by radicals](../../21-Algebraic%20and%20analytic%20number%20theory/05-Fields%20and%20Galois%20Theory/07-solvability-by-radicals-and-the-quintic.md): why a formula in roots needs exactly a solvable group of root shuffles.
 - [Presentations](15-group-presentations.md): the next card; describing a group by generators and rules, telling apart the tile and the quaternion group $`Q_8`$, which share the same pieces.
+- [Group extensions](../../22-Algebraic%20geometry/10-Derived%20Functors%20and%20Derived%20Categories/12-group-extensions-and-second-cohomology.md): when the normal subgroup is abelian, the ways to build a group from it and a quotient are counted by H^2.
 
 Jordan-Holder fixes the pieces, not the group: Z mod 8 and the tile share 2, 2, 2. How can a group be named exactly? The next card, [Presentations](15-group-presentations.md), names one by generators and rules, and tells apart two groups with the same pieces.
 

@@ -672,6 +672,7 @@ example : 132 * 132 = 17424 := by norm_num
 - [Continuity by pre-images, and homeomorphism](03-continuity-and-homeomorphism.md): maps that respect open sets, and when two spaces are the same.
 - [Subspace, product and quotient](04-subspace-product-and-quotient-topologies.md): the circle in the plane, glued from an interval, and as a factor of the torus.
 - [The test spaces](09-standard-examples-and-counterexamples.md): the coarsest and finest topologies, and what each one breaks.
+- [Sites](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/03-sites-and-grothendieck-topologies.md): a category with a rule for which families of arrows count as covers.
 
 The open sets are now named, but nothing yet says which points of a set lie on its edge: that question opens [Closure, interior and boundary](02-closure-interior-and-boundary.md).
 

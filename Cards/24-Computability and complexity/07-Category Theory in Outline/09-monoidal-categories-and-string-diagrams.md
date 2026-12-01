@@ -639,8 +639,12 @@ The frame comes from earlier on the shelf: [Categories and functors](01-categori
 
 - [Qubits](../05-Algebraic%2C%20Interactive%20and%20Quantum/05-qubits-superposition-and-measurement.md): seen earlier in this wing. Read again with this card, its circuits are string diagrams, and its joint wires carry entangled states.
 - [Direct products](../../03-Algebra/08-Groups/07-direct-products.md): seen earlier, in the algebra wing. It is the side-by-side structure on groups, worked through with clocks.
+- [Braided monoidal categories](../08-Categories%20in%20Depth/05-braided-monoidal-categories-and-yang-baxter.md): a swap whose over and under crossings differ, and the Yang-Baxter equation it must satisfy.
+- [Duals in a monoidal category](../08-Categories%20in%20Depth/06-duals-and-traces-in-monoidal-categories.md): wires that bend back, and the trace and dimension they define.
+- [Operads](../08-Categories%20in%20Depth/07-operads.md): operations with many inputs, plugged into one another, and the algebras they describe.
+- [Enriched categories](../08-Categories%20in%20Depth/08-enriched-categories.md): arrows replaced by objects of a monoidal category, so that a metric space is a category.
 
-The question this card leaves open: when a wire may bend back on itself, so that outputs can feed inputs, which drawings still mean arrows?
+The question this card leaves open: when a wire may bend back on itself, so that outputs can feed inputs, which drawings still mean arrows? [Duals in a monoidal category](../08-Categories%20in%20Depth/06-duals-and-traces-in-monoidal-categories.md) answers it.
 
 ---
 

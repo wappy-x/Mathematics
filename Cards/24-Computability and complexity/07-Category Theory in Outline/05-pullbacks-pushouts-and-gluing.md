@@ -725,6 +725,10 @@ example : ∀ x : ZMod 4 × ZMod 6, x.1.val % 2 = x.2.val % 2 → (-x).1.val % 2
 
 - [Adjunctions](06-adjunctions.md): pairs of functors (structure-keeping maps between categories) where maps out of one side match maps into the other; the right-hand partner keeps every pullback, the left-hand partner every pushout.
 - [Monoidal categories](09-monoidal-categories-and-string-diagrams.md): products and disjoint unions as one example of a way to put things side by side.
+- [2-categories](../08-Categories%20in%20Depth/09-two-categories-and-bicategories.md): arrows between arrows, with two ways to compose them that must agree.
+- [Fibrations](../08-Categories%20in%20Depth/10-grothendieck-fibrations.md): categories that vary over a base, and the Grothendieck construction that packs them into one.
+- [Presheaf categories](../09-Toposes%20and%20Higher%20Categories/01-presheaf-toposes-and-the-subobject-classifier.md): graphs and other set-valued functors, with an object of truth values that classifies every subobject.
+- [Homotopy pushouts](../09-Toposes%20and%20Higher%20Categories/10-homotopy-colimits-and-quillen-adjunctions.md): why gluing two points along a circle should give a sphere, and Quillen adjunctions that carry such answers across.
 
 Left open: when a pushout of finite groups, which is no longer a simple gluing, is finite, and how large it is.
 

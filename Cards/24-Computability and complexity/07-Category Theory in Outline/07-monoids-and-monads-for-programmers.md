@@ -777,6 +777,8 @@ example :
 
 - [F-algebras](08-f-algebras-and-folds.md): the fold on lists becomes the fold on any recursive structure, such as a tree of sub-baskets.
 - [Monoidal categories](09-monoidal-categories-and-string-diagrams.md): the monoid idea lifted to a whole category, with $`\otimes`$ for placing things side by side.
+- [Algebras for a monad](../08-Categories%20in%20Depth/03-algebras-for-a-monad-and-monadicity.md): a monoid is exactly a way to flatten lists, and a test for which structures arise this way.
+- [Operads](../08-Categories%20in%20Depth/07-operads.md): operations with many inputs, plugged into one another, and the algebras they describe.
 
 This card folds lists; how a fold works on trees and other recursive data, one layer at a time, is the question it leaves open.
 

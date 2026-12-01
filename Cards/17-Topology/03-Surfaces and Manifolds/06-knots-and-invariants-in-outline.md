@@ -748,6 +748,7 @@ example : 36 * 2 ^ 3 = 288 := by norm_num
 
 - [Reidemeister moves and the three-colour test](07-reidemeister-moves-and-tricolourability.md): three local moves connect all diagrams of one knot, and a colouring count that survives them proves the trefoil is knotted.
 - [Knot polynomials in outline](08-knot-polynomials-in-outline.md): one rule at each crossing turns a diagram into a polynomial, an invariant that tells many more knots apart.
+- [Braided monoidal categories](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/05-braided-monoidal-categories-and-yang-baxter.md): a swap whose over and under crossings differ, and the Yang-Baxter equation it must satisfy.
 
 The question this card leaves open: the trefoil's diagram fails every unknot test here, but failing a test is not a proof, so which invariant shows it really is knotted?
 

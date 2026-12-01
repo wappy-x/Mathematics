@@ -912,6 +912,7 @@ example : (2 * 1 - 2 : ℤ) = 2 * (2 * 0 - 2) + 4 ∧ (3 - 1) * (3 - 2) / 2 = 1 
 - [Sheaf cohomology](05-sheaf-cohomology-as-a-derived-functor.md): the derived-functor version, the cohomology that the standard proof of the Hilbert polynomial criterion uses.
 - [Serre duality](06-serre-duality-and-riemann-roch.md): duality on smooth projective curves and Riemann–Roch, which tie the genus to differential forms, as Riemann–Hurwitz does here.
 - [The Weil conjectures](07-weil-conjectures-and-etale-cohomology.md): etale maps turned into a cohomology theory that counts points over finite fields.
+- [Sites](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/03-sites-and-grothendieck-topologies.md): a category with a rule for which families of arrows count as covers.
 
 The question this card leaves open: smooth maps behave like submersions point by point, but what global invariants, such as cohomology, stay constant across a flat family?
 

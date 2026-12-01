@@ -542,6 +542,7 @@ example : ∀ v, ∃ u, metro.Adj u v := by decide
 - [Classifying states](../../11-Stochastic%20processes%20and%20calculus/03-Markov%20Chains/03-classifying-states.md): arrows weighted by how often they are taken, the pieces fixing which states are kept.
 - [Scheduling](../../14-Applied%20and%20computational/05-Operations%20Research/04-scheduling-and-the-critical-path.md): durations on the steps, so one of the 210 orders becomes the schedule to beat.
 - [Causal graphs](../../09-Probability%20and%20statistics/13-Survival%2C%20Design%20and%20Causality/08-causal-graphs-and-back-door-adjustment.md): arrows for cause, and the back-door rule for which variables to adjust for.
+- [Presheaf categories](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/01-presheaf-toposes-and-the-subobject-classifier.md): graphs and other set-valued functors, with an object of truth values that classifies every subobject.
 
 Next on this shelf, [The adjacency matrix](07-adjacency-matrix-and-walk-counting.md) turns both two-way and one-way maps into tables whose powers count walks. To separate the 210 recipe orders by step duration, [Scheduling](../../14-Applied%20and%20computational/05-Operations%20Research/04-scheduling-and-the-critical-path.md) sweeps along a topological order to find the longest chain of arrows.
 

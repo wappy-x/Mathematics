@@ -738,6 +738,7 @@ example : (Finset.univ.filter fun g : QuaternionGroup 2 => g ≠ 1 ∧ g * g = 1
 - [CW complexes](../../17-Topology/04-Homotopy/07-cw-complexes-and-gluing-cells.md): building shapes from points, edges and discs, adding one relation for each glued disc.
 - [Nielsen-Schreier](../../17-Topology/04-Homotopy/10-nielsen-schreier-and-covers-of-graphs.md): every subgroup of a free group is free, read off a covering graph.
 - [Root systems and Dynkin diagrams](../../23-Differential%20geometry%20and%20Lie%20groups/08-Roots%2C%20Weights%20and%20Representations/03-root-systems-and-dynkin-diagrams.md): finite reflection groups presented by flips and angle rules (Weyl and Coxeter groups), in four infinite families and five exceptions.
+- [Group homology and the Schur multiplier](../../22-Algebraic%20geometry/10-Derived%20Functors%20and%20Derived%20Categories/13-group-homology-and-the-schur-multiplier.md): H_1 is the abelianisation, and H_2 is computed from a presentation by Hopf's formula.
 
 The question this card leaves: when do two presentations make the same group? No algorithm decides it in general, as Adian and Rabin proved. That closes this shelf's one-operation story. The next shelf starts with [Rings](../09-Rings%20and%20Fields/01-rings.md), where a second operation joins the first.
 

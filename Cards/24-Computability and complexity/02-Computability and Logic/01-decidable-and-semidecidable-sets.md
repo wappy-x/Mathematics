@@ -818,6 +818,7 @@ example : (queue 5).idxOf [1, 4, 1, 5, 6] + 1 = 2304 := by decide +kernel
 - [Kleene's recursion theorem](09-kleene-recursion-theorem.md): every program can get hold of its own code.
 - [Turing degrees and the arithmetical hierarchy](10-turing-degrees-and-the-arithmetical-hierarchy.md): ranking unsolvable problems by oracles and by quantifiers.
 - [Godel's completeness theorem](12-godels-completeness-theorem.md): whatever is true in every model has a formal proof.
+- [Grothendieck toposes](../09-Toposes%20and%20Higher%20Categories/05-grothendieck-toposes-and-geometric-morphisms.md): categories of sheaves on a site, and maps between them as adjoint pairs.
 
 The lister confirms every yes in time but cannot say how long a yes may take; the open question is how fast that waiting time grows with program size.
 

@@ -619,6 +619,7 @@ example : (1 : ℚ) + 1 + 1 / 2 = 5 / 2 := by norm_num
 - [Uniform convergence](07-uniform-convergence.md): when a whole curve of partial sums settles at once.
 - [Swapping limits](08-swapping-limits-with-integrals-and-derivatives.md): why Step 3 may differentiate piece by piece.
 - [Stirling's approximation](09-stirlings-approximation.md): how e appears in the size of $`n!`$ for large $`n`$.
+- [Action groupoids](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/02-action-groupoids-and-groupoid-cardinality.md): counting things up to symmetry, where each thing counts as 1 over its number of symmetries.
 
 The derangement count is now $`n!/e`$ rounded, but $`n!`$ is still a product of $`n`$ numbers; how large it is without multiplying them out is what [Stirling's approximation](09-stirlings-approximation.md) answers.
 

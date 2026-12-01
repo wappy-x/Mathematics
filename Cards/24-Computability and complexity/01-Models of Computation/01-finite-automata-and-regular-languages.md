@@ -945,6 +945,7 @@ example : (List.range 6).map (fun n => depth3.eval (List.replicate n U))
 - [Regular expressions](03-regular-expressions-and-pattern-matching.md): a way to write patterns with "or", joining and repetition, and the proof that they describe exactly the regular languages.
 - [Pumping and Myhill-Nerode](04-pumping-lemma-and-myhill-nerode.md): turns the bracket argument into general tools for proving a language is not regular, and for finding the fewest states a machine needs.
 - [Grammars and a stack](05-context-free-grammars-and-pushdown-automata.md): adds a stack, an unbounded pile of memory, which is exactly what the bracket checker lacks.
+- [2-categories](../08-Categories%20in%20Depth/09-two-categories-and-bicategories.md): arrows between arrows, with two ways to compose them that must agree.
 
 The question this card leaves open: fixed memory fails on nesting, so what is the least extra memory that handles it, and what does each extra kind of memory buy?
 
