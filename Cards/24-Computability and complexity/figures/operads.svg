@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 350" width="520" height="350">
+  <title>Schematic pentagon: the five bracketings of four inputs at its corners, each edge one re-bracketing</title>
+  <rect x="0" y="0" width="520" height="350" fill="#ffffff"/>
+  <polygon points="260,60 384,150 336,295 184,295 136,150" fill="#f4f1ea" stroke="#1d1d1d" stroke-width="2.5"/>
+  <g fill="#1d1d1d">
+    <circle cx="260" cy="60" r="5"/>
+    <circle cx="384" cy="150" r="5"/>
+    <circle cx="336" cy="295" r="5"/>
+    <circle cx="184" cy="295" r="5"/>
+    <circle cx="136" cy="150" r="5"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#1d1d1d">
+    <text x="260" y="42" text-anchor="middle">((ab)c)d</text>
+    <text x="396" y="156" text-anchor="start">(a(bc))d</text>
+    <text x="350" y="324" text-anchor="middle">a((bc)d)</text>
+    <text x="170" y="324" text-anchor="middle">a(b(cd))</text>
+    <text x="124" y="156" text-anchor="end">(ab)(cd)</text>
+  </g>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#3a3a3a" text-anchor="middle">
+    <text x="260" y="190">5 corners: the bracketings, Cat(3) = 5</text>
+    <text x="260" y="210">5 edges: one re-bracketing each</text>
+  </g>
+</svg>

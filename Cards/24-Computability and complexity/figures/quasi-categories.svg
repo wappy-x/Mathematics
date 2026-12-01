@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 300" width="540" height="300">
+<title>Schematic of two horns in the nerve of the order 0 &lt; 1 &lt; 2. Left, an inner horn: edges 0 ≤ 1 and 1 ≤ 2 are given, and the shaded 2-simplex 0 ≤ 1 ≤ 2 fills it, supplying the dashed composite 0 ≤ 2. Right, an outer horn at vertex 0: edges 0 ≤ 2 and 0 ≤ 1 are given, and a filler would need the dashed edge 2 ≤ 1, which does not exist.</title>
+<rect x="0" y="0" width="540" height="300" fill="#ffffff"/>
+<polygon points="60,240 150,80 240,240" fill="#e3e3e3" stroke="none"/>
+<polygon points="300,240 390,80 480,240" fill="#ffffff" stroke="none"/>
+<line x1="67.8" y1="226.1" x2="137.3" y2="102.7" stroke="#1d1d1d" stroke-width="1.8"/>
+<polygon points="142.2,93.9 141.6,105.1 132.9,100.2" fill="#1d1d1d"/>
+<line x1="157.8" y1="93.9" x2="227.3" y2="217.3" stroke="#1d1d1d" stroke-width="1.8"/>
+<polygon points="232.2,226.1 222.9,219.8 231.6,214.9" fill="#1d1d1d"/>
+<line x1="76.0" y1="240.0" x2="214.0" y2="240.0" stroke="#1d1d1d" stroke-width="1.8" stroke-dasharray="6 5"/>
+<polygon points="224.0,240.0 214.0,245.0 214.0,235.0" fill="#1d1d1d"/>
+<line x1="307.8" y1="226.1" x2="377.3" y2="102.7" stroke="#1d1d1d" stroke-width="1.8"/>
+<polygon points="382.2,93.9 381.6,105.1 372.9,100.2" fill="#1d1d1d"/>
+<line x1="316.0" y1="240.0" x2="454.0" y2="240.0" stroke="#1d1d1d" stroke-width="1.8"/>
+<polygon points="464.0,240.0 454.0,245.0 454.0,235.0" fill="#1d1d1d"/>
+<line x1="397.8" y1="93.9" x2="467.3" y2="217.3" stroke="#1d1d1d" stroke-width="1.8" stroke-dasharray="6 5"/>
+<polygon points="472.2,226.1 462.9,219.8 471.6,214.9" fill="#1d1d1d"/>
+<circle cx="60" cy="240" r="13" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.6"/>
+<text x="60" y="245" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1d1d1d">0</text>
+<circle cx="150" cy="80" r="13" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.6"/>
+<text x="150" y="85" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1d1d1d">1</text>
+<circle cx="240" cy="240" r="13" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.6"/>
+<text x="240" y="245" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1d1d1d">2</text>
+<circle cx="300" cy="240" r="13" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.6"/>
+<text x="300" y="245" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1d1d1d">0</text>
+<circle cx="390" cy="80" r="13" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.6"/>
+<text x="390" y="85" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1d1d1d">2</text>
+<circle cx="480" cy="240" r="13" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.6"/>
+<text x="480" y="245" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1d1d1d">1</text>
+<text x="150" y="30" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d1d1d" font-weight="bold">Inner horn: one filler</text>
+<text x="390" y="30" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d1d1d" font-weight="bold">Outer horn: no filler</text>
+<text x="88" y="152" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d1d1d" font-style="italic">0 ≤ 1</text>
+<text x="214" y="152" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d1d1d" font-style="italic">1 ≤ 2</text>
+<text x="150" y="268" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d1d1d" font-style="italic">0 ≤ 2, filled in</text>
+<text x="150" y="200" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1d1d1d">the 2-simplex</text>
+<text x="150" y="215" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1d1d1d">0 ≤ 1 ≤ 2</text>
+<text x="318" y="152" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d1d1d" font-style="italic">0 ≤ 2</text>
+<text x="470" y="152" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d1d1d" font-style="italic">2 ≤ 1 ?</text>
+<text x="390" y="268" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d1d1d" font-style="italic">0 ≤ 1</text>
+<text x="390" y="200" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1d1d1d">nothing to fill:</text>
+<text x="390" y="215" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1d1d1d">2 ≤ 1 is false</text>
+<text x="270" y="292" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1d1d1d">Schematic. Solid edges are given; dashed edges are what a filler must supply.</text>
+</svg>

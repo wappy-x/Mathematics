@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" width="560" height="340">
+  <title>The triangle squashed onto its horn at vertex 0 by straight-line projection from the point p</title>
+  <rect x="0" y="0" width="560" height="340" fill="#ffffff"/>
+  <polygon points="60,300 360,300 210,40.2" fill="#eef3f7" stroke="none"/>
+  <line x1="360" y1="300" x2="210" y2="40.2" stroke="#555555" stroke-width="2" stroke-dasharray="7,6"/>
+  <line x1="60" y1="300" x2="360" y2="300" stroke="#1d1d1d" stroke-width="5"/>
+  <line x1="60" y1="300" x2="210" y2="40.2" stroke="#1d1d1d" stroke-width="5"/>
+  <line x1="510" y1="40.2" x2="145.7" y2="300" stroke="#c0392b" stroke-width="2"/>
+  <polygon points="145.7,300 155.0,287.2 160.8,295.4" fill="#c0392b"/>
+  <circle cx="510" cy="40.2" r="5" fill="#1d1d1d"/>
+  <circle cx="255" cy="222.1" r="5" fill="#c0392b"/>
+  <circle cx="145.7" cy="300" r="5" fill="#c0392b"/>
+  <text x="40" y="322" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1d1d1d">v0</text>
+  <text x="362" y="322" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1d1d1d">v1</text>
+  <text x="196" y="30" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1d1d1d">v2</text>
+  <text x="482" y="28" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1d1d1d">p</text>
+  <text x="262" y="240" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#c0392b">q</text>
+  <text x="120" y="328" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#c0392b">r(q)</text>
+  <text x="290" y="110" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#555555">missing face</text>
+</svg>

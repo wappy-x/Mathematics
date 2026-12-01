@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300" font-family="Helvetica, Arial, sans-serif" font-size="12">
+  <title>A belt 400 cm round covered by two strips that overlap at two splices</title>
+  <rect x="0" y="0" width="420" height="300" fill="#ffffff"/>
+  <circle cx="210" cy="150" r="100" fill="none" stroke="#999999" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M 192.8 41.4 A 110 110 0 1 1 192.8 258.6" fill="none" stroke="#1d1d1d" stroke-width="5"/>
+  <path d="M 224.1 238.9 A 90 90 0 1 1 224.1 61.1" fill="none" stroke="#2a6f97" stroke-width="5"/>
+  <text x="330" y="154" fill="#1d1d1d">strip U</text>
+  <text x="330" y="170" fill="#1d1d1d">-10 to 210 cm</text>
+  <text x="108" y="154" fill="#2a6f97" text-anchor="end">strip V</text>
+  <text x="108" y="170" fill="#2a6f97" text-anchor="end">190 to 410 cm</text>
+  <text x="210" y="22" fill="#1d1d1d" text-anchor="middle">splice A, -10 to 10 cm: sign +1 or -1</text>
+  <text x="210" y="290" fill="#1d1d1d" text-anchor="middle">splice B, 190 to 210 cm: sign +1 or -1</text>
+  <text x="210" y="154" fill="#666666" text-anchor="middle">centre line, 400 cm</text>
+</svg>

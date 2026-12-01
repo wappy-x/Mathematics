@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 230" width="520" height="230">
+<title>Schematic braids: sigma1 sigma2 sigma1 equals sigma2 sigma1 sigma2 on three strands, and the full twist sigma1 sigma1 on two strands</title>
+<rect x="0" y="0" width="520" height="230" fill="#ffffff"/>
+<path d="M40,30 L40,40" fill="none" stroke="#7a1f1f" stroke-width="3" stroke-linecap="round"/>
+<path d="M80,30 L80,40" fill="none" stroke="#1f3f7a" stroke-width="3" stroke-linecap="round"/>
+<path d="M120,30 L120,40" fill="none" stroke="#1f5f2f" stroke-width="3" stroke-linecap="round"/>
+<path d="M120,40 L120,80" fill="none" stroke="#1f5f2f" stroke-width="3" stroke-linecap="round"/>
+<path d="M40,80 L40,120" fill="none" stroke="#1f3f7a" stroke-width="3" stroke-linecap="round"/>
+<path d="M120,120 L120,160" fill="none" stroke="#7a1f1f" stroke-width="3" stroke-linecap="round"/>
+<path d="M40,160 L40,170" fill="none" stroke="#1f5f2f" stroke-width="3" stroke-linecap="round"/>
+<path d="M80,160 L80,170" fill="none" stroke="#1f3f7a" stroke-width="3" stroke-linecap="round"/>
+<path d="M120,160 L120,170" fill="none" stroke="#7a1f1f" stroke-width="3" stroke-linecap="round"/>
+<path d="M80,40 C80,60 40,60 40,80" fill="none" stroke="#1f3f7a" stroke-width="3" stroke-linecap="round"/>
+<path d="M120,80 C120,100 80,100 80,120" fill="none" stroke="#1f5f2f" stroke-width="3" stroke-linecap="round"/>
+<path d="M80,120 C80,140 40,140 40,160" fill="none" stroke="#1f5f2f" stroke-width="3" stroke-linecap="round"/>
+<path d="M40,40 C40,60 80,60 80,80" fill="none" stroke="#ffffff" stroke-width="10"/>
+<path d="M40,40 C40,60 80,60 80,80" fill="none" stroke="#7a1f1f" stroke-width="3" stroke-linecap="round"/>
+<path d="M80,80 C80,100 120,100 120,120" fill="none" stroke="#ffffff" stroke-width="10"/>
+<path d="M80,80 C80,100 120,100 120,120" fill="none" stroke="#7a1f1f" stroke-width="3" stroke-linecap="round"/>
+<path d="M40,120 C40,140 80,140 80,160" fill="none" stroke="#ffffff" stroke-width="10"/>
+<path d="M40,120 C40,140 80,140 80,160" fill="none" stroke="#1f3f7a" stroke-width="3" stroke-linecap="round"/>
+<path d="M240,30 L240,40" fill="none" stroke="#7a1f1f" stroke-width="3" stroke-linecap="round"/>
+<path d="M280,30 L280,40" fill="none" stroke="#1f3f7a" stroke-width="3" stroke-linecap="round"/>
+<path d="M320,30 L320,40" fill="none" stroke="#1f5f2f" stroke-width="3" stroke-linecap="round"/>
+<path d="M240,40 L240,80" fill="none" stroke="#7a1f1f" stroke-width="3" stroke-linecap="round"/>
+<path d="M320,80 L320,120" fill="none" stroke="#1f3f7a" stroke-width="3" stroke-linecap="round"/>
+<path d="M240,120 L240,160" fill="none" stroke="#1f5f2f" stroke-width="3" stroke-linecap="round"/>
+<path d="M240,160 L240,170" fill="none" stroke="#1f5f2f" stroke-width="3" stroke-linecap="round"/>
+<path d="M280,160 L280,170" fill="none" stroke="#1f3f7a" stroke-width="3" stroke-linecap="round"/>
+<path d="M320,160 L320,170" fill="none" stroke="#7a1f1f" stroke-width="3" stroke-linecap="round"/>
+<path d="M320,40 C320,60 280,60 280,80" fill="none" stroke="#1f5f2f" stroke-width="3" stroke-linecap="round"/>
+<path d="M280,80 C280,100 240,100 240,120" fill="none" stroke="#1f5f2f" stroke-width="3" stroke-linecap="round"/>
+<path d="M320,120 C320,140 280,140 280,160" fill="none" stroke="#1f3f7a" stroke-width="3" stroke-linecap="round"/>
+<path d="M280,40 C280,60 320,60 320,80" fill="none" stroke="#ffffff" stroke-width="10"/>
+<path d="M280,40 C280,60 320,60 320,80" fill="none" stroke="#1f3f7a" stroke-width="3" stroke-linecap="round"/>
+<path d="M240,80 C240,100 280,100 280,120" fill="none" stroke="#ffffff" stroke-width="10"/>
+<path d="M240,80 C240,100 280,100 280,120" fill="none" stroke="#7a1f1f" stroke-width="3" stroke-linecap="round"/>
+<path d="M280,120 C280,140 320,140 320,160" fill="none" stroke="#ffffff" stroke-width="10"/>
+<path d="M280,120 C280,140 320,140 320,160" fill="none" stroke="#7a1f1f" stroke-width="3" stroke-linecap="round"/>
+<path d="M420,30 L420,60" fill="none" stroke="#7a1f1f" stroke-width="3" stroke-linecap="round"/>
+<path d="M460,30 L460,60" fill="none" stroke="#1f3f7a" stroke-width="3" stroke-linecap="round"/>
+<path d="M420,140 L420,170" fill="none" stroke="#7a1f1f" stroke-width="3" stroke-linecap="round"/>
+<path d="M460,140 L460,170" fill="none" stroke="#1f3f7a" stroke-width="3" stroke-linecap="round"/>
+<path d="M460,60 C460,80 420,80 420,100" fill="none" stroke="#1f3f7a" stroke-width="3" stroke-linecap="round"/>
+<path d="M460,100 C460,120 420,120 420,140" fill="none" stroke="#7a1f1f" stroke-width="3" stroke-linecap="round"/>
+<path d="M420,60 C420,80 460,80 460,100" fill="none" stroke="#ffffff" stroke-width="10"/>
+<path d="M420,60 C420,80 460,80 460,100" fill="none" stroke="#7a1f1f" stroke-width="3" stroke-linecap="round"/>
+<path d="M420,100 C420,120 460,120 460,140" fill="none" stroke="#ffffff" stroke-width="10"/>
+<path d="M420,100 C420,120 460,120 460,140" fill="none" stroke="#1f3f7a" stroke-width="3" stroke-linecap="round"/>
+<text x="180" y="106" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#1d1d1d" text-anchor="middle">=</text>
+<text x="80" y="192" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1d1d1d" text-anchor="middle">σ1 σ2 σ1</text>
+<text x="80" y="212" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle">R12 R23 R12</text>
+<text x="280" y="192" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1d1d1d" text-anchor="middle">σ2 σ1 σ2</text>
+<text x="280" y="212" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle">R23 R12 R23</text>
+<text x="440" y="192" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1d1d1d" text-anchor="middle">σ1 σ1</text>
+<text x="440" y="212" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle">not the identity</text>
+<text x="180" y="18" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle">the braid relation (Yang-Baxter)</text>
+<text x="440" y="18" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle">full twist</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 340" width="420" height="340" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <title>A 400 m circular track covered by two camera arcs U and V that overlap in two separate pieces, one around a and one around b</title>
+  <rect x="0" y="0" width="420" height="340" fill="#ffffff"/>
+  <circle cx="210" cy="170" r="120" fill="none" stroke="#9a9a9a" stroke-width="2"/>
+  <path d="M 307.1 240.5 A 120 120 0 0 0 307.1 99.5" fill="none" stroke="#1d1d1d" stroke-width="7"/>
+  <path d="M 112.9 99.5 A 120 120 0 0 0 112.9 240.5" fill="none" stroke="#1d1d1d" stroke-width="7"/>
+  <path d="M 321.6 251.1 A 138 138 0 1 0 98.4 251.1" fill="none" stroke="#c0392b" stroke-width="3"/>
+  <path d="M 127.5 110.0 A 102 102 0 1 0 292.5 110.0" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-dasharray="8 5"/>
+  <circle cx="330" cy="170" r="5" fill="#1d1d1d"/>
+  <circle cx="90" cy="170" r="5" fill="#1d1d1d"/>
+  <text x="356" y="175" fill="#1d1d1d">a (0 m)</text>
+  <text x="4" y="175" fill="#1d1d1d">b (200 m)</text>
+  <text x="210" y="22" text-anchor="middle" fill="#c0392b">U: camera 1, from -40 m to 240 m</text>
+  <text x="210" y="330" text-anchor="middle" fill="#1f6fb2">V: camera 2, from 160 m to 440 m</text>
+  <text x="210" y="165" text-anchor="middle" fill="#1d1d1d">thick: the overlap,</text>
+  <text x="210" y="182" text-anchor="middle" fill="#1d1d1d">two separate pieces</text>
+</svg>
