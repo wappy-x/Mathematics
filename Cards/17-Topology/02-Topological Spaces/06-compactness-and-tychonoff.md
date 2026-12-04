@@ -760,6 +760,7 @@ example : 3 * 2 ^ 4 - 3 * 2 ^ 2 + 1 * 2 ^ 1 = 38 ∧ 2 ^ 10 = 1024 ∧ 3 ^ 10 = 
 - [Separated and proper](../../22-Algebraic%20geometry/06-Schemes%20and%20Modern%20Language/12-separated-and-proper-morphisms.md): no doubled points, and nothing escapes to infinity.
 - [Infinite Galois theory](../../21-Algebraic%20and%20analytic%20number%20theory/05-Fields%20and%20Galois%20Theory/12-infinite-galois-theory-and-the-krull-topology.md): the symmetries of all algebraic numbers at once, and why only closed subgroups count.
 - [Adeles and ideles](../../21-Algebraic%20and%20analytic%20number%20theory/09-Local%20Fields%20and%20Class%20Field%20Theory/06-adeles-and-ideles.md): every completion of Q at once, and class field theory in a single group.
+- [Locally compact groups](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/02-totally-disconnected-groups-and-hilberts-fifth-problem.md): a totally disconnected one has a compact open subgroup (van Dantzig), and a connected one with no small subgroups is a Lie group (Gleason-Yamabe, stated).
 
 The question this card leaves open: compact spaces are where maxima exist, so which continuous maps carry compactness, and connectedness, from one space to another?
 

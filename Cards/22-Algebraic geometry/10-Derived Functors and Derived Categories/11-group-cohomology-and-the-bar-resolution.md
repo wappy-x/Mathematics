@@ -1014,6 +1014,7 @@ example : Nonempty (groupCohomology (Rep.trivial ℤ (Multiplicative (ZMod 12)) 
 - [Group homology and the Schur multiplier](13-group-homology-and-the-schur-multiplier.md): Tor over $`\mathbb{Z}[G]`$ in place of Ext, and $`H_2(G, \mathbb{Z})`$, which governs projective representations.
 - [The Grothendieck spectral sequence](14-grothendieck-spectral-sequence-and-lyndon-hochschild-serre.md): the cohomology of a group from that of a normal subgroup and its quotient.
 - [Categories and functors](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/01-categories-and-functors.md): the general language of categories and functors, in which derived functors live.
+- [Lie algebra cohomology](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/04-lie-algebra-cohomology-and-whitehead-lemmas.md): H^1 counts derivations that are not brackets, H^2 counts central extensions, and over the complex numbers both vanish for a semisimple algebra.
 
 Left open: the Klein four group's cohomology is not 2-periodic; which finite groups have periodic cohomology, and with what period?
 

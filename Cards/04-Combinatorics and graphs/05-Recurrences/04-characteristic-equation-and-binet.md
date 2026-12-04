@@ -560,6 +560,7 @@ example : 3 * (2 : ℤ) ^ 4 - 3 ^ 4 = -33 := by norm_num
 - [Recurrences with a driving term](05-nonhomogeneous-recurrences.md): a cost added at every step, spoiling the cancellation in Step 0.
 - [A recurrence is a matrix](06-recurrences-as-matrix-powers.md): the same roots as eigenvalues, and huge steps by repeated squaring.
 - [Solving a recurrence with a generating function](../07-Generating%20Functions/03-generating-functions-solve-recurrences.md): the same closed form by splitting a fraction.
+- [Growth of groups](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/07-growth-of-groups.md): count the elements of word length at most n; polynomial for Z^d and the Heisenberg group, exponential for free groups, and Gromov's theorem that polynomial growth means virtually nilpotent (stated).
 
 Two weights and two starting values are settled; what a rule does when an outside amount is added at every step is the shelf's next card, [Recurrences with a driving term](05-nonhomogeneous-recurrences.md).
 

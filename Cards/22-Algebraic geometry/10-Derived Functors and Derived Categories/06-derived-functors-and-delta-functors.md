@@ -765,6 +765,7 @@ example : ∀ a : ZMod 2, 2 * a = 0 := by decide
 - [Group cohomology](11-group-cohomology-and-the-bar-resolution.md): Ext over a group ring; the house example is the cyclic group of order 2 mod 2.
 - [The Grothendieck spectral sequence](14-grothendieck-spectral-sequence-and-lyndon-hochschild-serre.md): what the derived functor of a composite $`G \circ F`$ is.
 - [Universal properties](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/04-universal-properties-limits-and-colimits.md) and [Adjunctions](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/06-adjunctions.md): the category language used here in one sentence each, treated in full.
+- [Lie algebra cohomology](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/04-lie-algebra-cohomology-and-whitehead-lemmas.md): H^1 counts derivations that are not brackets, H^2 counts central extensions, and over the complex numbers both vanish for a semisimple algebra.
 
 This card measures what a functor loses on one object at a time; whether the derived functor can be made into a single object, with maps that see more than the gaps, is the question it leaves open.
 

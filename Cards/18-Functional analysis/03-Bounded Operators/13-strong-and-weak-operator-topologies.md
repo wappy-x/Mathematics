@@ -979,6 +979,7 @@ example : (4002001 + 2001 ^ 2) * 1000 < 2001 * 4002001 := by norm_num
 - [Holomorphic functional calculus](14-holomorphic-functional-calculus-and-riesz-projections.md): the next card, which builds f(T) from norm-convergent integrals of the resolvent.
 - [Semigroups](../05-Unbounded%20Operators%20and%20Semigroups/04-strongly-continuous-semigroups.md): strong continuity in time, the setting where norm continuity is too much to ask.
 - [States](../06-Banach%20Algebras%20and%20Fixed%20Points/04-states-representations-and-the-gns-construction.md): von Neumann's double commutant theorem, an equality between an algebraic set and a weak closure.
+- [Unitary representations of a locally compact group](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/08-unitary-representations-and-group-c-star-algebras.md): continuous in the strong sense, built from positive-definite functions by GNS, and the same as representations of the group C*-algebra.
 
 Weak closures of operator algebras turn out to be described purely algebraically, by commutants; what structure do such weakly closed algebras have, and how do they sort into types?
 

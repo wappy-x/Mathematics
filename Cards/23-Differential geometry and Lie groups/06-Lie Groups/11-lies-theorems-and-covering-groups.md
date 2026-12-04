@@ -987,6 +987,7 @@ end LiesTheorems
 - [Chern-Weil](13-chern-weil-theory-and-characteristic-classes.md): polynomials on the Lie algebra that turn curvature into global invariants.
 - [Representations of sl(2)](../08-Roots%2C%20Weights%20and%20Representations/01-representations-of-sl2.md): the first card of the shelf that sorts bracket tables by roots and representations by weights.
 - [Spinors and the Dirac operator](../07-Geometric%20Analysis%20and%20Physics/12-spinors-dirac-operators-and-the-index-theorem.md): the simply connected cover of $`SO(n)`$ for every $`n`$, and the fields that need it.
+- [Locally compact groups](../10-Lie%20and%20Topological%20Groups%20in%20Depth/02-totally-disconnected-groups-and-hilberts-fifth-problem.md): a totally disconnected one has a compact open subgroup (van Dantzig), and a connected one with no small subgroups is a Lie group (Gleason-Yamabe, stated).
 
 The question this card leaves open: the bracket table decides the simply connected group, so which bracket tables are there, and can they all be listed?
 

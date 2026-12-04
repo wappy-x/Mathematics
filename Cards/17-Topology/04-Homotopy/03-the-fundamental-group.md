@@ -733,6 +733,7 @@ end Pavement
 - [Higher homotopy groups](../07-Higher%20Homotopy%20and%20Mapping%20Spaces/02-higher-homotopy-groups-and-fibrations.md): wrap a sphere around a space, and the Hopf fibration that wraps S^3 around S^2.
 - [Lie's theorems](../../23-Differential%20geometry%20and%20Lie%20groups/06-Lie%20Groups/11-lies-theorems-and-covering-groups.md): the Lie algebra decides the group, up to a covering.
 - [Groupoids](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/01-groupoids-and-the-fundamental-groupoid.md): categories where every arrow can be undone, and van Kampen for a circle whose two arcs overlap in two pieces.
+- [Braid groups](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/12-braid-groups.md): n strands that cross over or under, Artin's presentation with s_1 s_2 s_1 = s_2 s_1 s_2, and the braid group as the loop group of n unordered points in the plane.
 
 Left open: is every loop round the post in the class of some whole number of laps, or are there classes that winding number cannot see?
 

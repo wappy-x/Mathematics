@@ -1762,6 +1762,7 @@ example : ∑ k ∈ Finset.Icc (-3 : ℤ) 3, (1 - (|k| : ℚ) / 4) = 4 := by
 ## Where this goes next
 
 - [Restriction and Kakeya in outline](06-restriction-and-kakeya-in-outline.md): the next card. It studies spectra that live on a sphere, which are measures of the kind Bochner produces when the amplitude is not negative, and asks how fast their transforms fade.
+- [Unitary representations of a locally compact group](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/08-unitary-representations-and-group-c-star-algebras.md): continuous in the strong sense, built from positive-definite functions by GNS, and the same as representations of the group C*-algebra.
 
 The question this card leaves open: in two or more dimensions, which simple shapes, like the cone, become valid once smoothed, and how much smoothing is enough?
 

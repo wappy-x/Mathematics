@@ -657,7 +657,7 @@ example : (2 : ℚ) ^ 2 * (1 + (1 / 4) ^ 2) / (2 * (1 / 4)) = 17 / 2 := by norm_
 
 - [Stochastic control](../../11-Stochastic%20processes%20and%20calculus/09-Beyond%20Brownian/03-stochastic-control-and-the-hjb-equation.md): noise adds a second-derivative term; Feynman-Kac, a formula that writes the solution as an average over random paths, ties it to averages.
 - [The LQR](../../13-Engineering%20mathematics/04-State%20Space%20and%20Optimal%20Control/06-linear-quadratic-regulator.md): many states, a matrix $`P`$, the matrix Riccati equation.
-- The HJB equation, a planned card in the Partial differential equations wing: value functions with corners.
+- [The HJB equation](../../19-Partial%20differential%20equations/02-First-Order%20Equations%20and%20Characteristics/06-hamilton-jacobi-bellman-and-verification.md): value functions with corners.
 - [Merton's problem](../../12-Financial%20mathematics/38-Performance%20and%20Multi-Period/03-mertons-portfolio-problem.md): the stochastic HJB equation choosing a stock holding.
 
 What the best rule becomes when chance jostles the motion is the question the stochastic-control card answers.

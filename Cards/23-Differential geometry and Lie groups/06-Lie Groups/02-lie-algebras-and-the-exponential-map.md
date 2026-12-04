@@ -817,6 +817,9 @@ example : (![3/10, 2/5, 6/5] : Fin 3 → ℚ) ⨯₃ ![0, 0, 1/2] = ![1/5, -3/20
 - [Moment maps](12-moment-maps-and-symplectic-reduction.md): Noether's conserved quantities as one map, and reducing a system by its symmetry.
 - [Representations of sl(2)](../08-Roots%2C%20Weights%20and%20Representations/01-representations-of-sl2.md): every one is a ladder of weights that steps by two.
 - [The Killing form and roots](../08-Roots%2C%20Weights%20and%20Representations/02-killing-form-and-root-decomposition.md): a Lie algebra split into directions that a torus scales.
+- [Engel's and Lie's theorems](../09-Lie%20and%20Nonassociative%20Algebras/01-engel-and-lie-theorems.md): a Lie algebra of nilpotent matrices can be made strictly upper triangular all at once, and over the complex numbers a solvable one upper triangular.
+- [Malcev algebras and G2](../09-Lie%20and%20Nonassociative%20Algebras/08-malcev-algebras-and-g2.md): the octonions' commutator fails Jacobi but obeys Malcev's identity, and the derivations of the octonions form the 14-dimensional exceptional Lie algebra g2.
+- [Cartan and Iwasawa decompositions](../10-Lie%20and%20Topological%20Groups%20in%20Depth/06-cartan-and-iwasawa-decompositions.md): every real matrix of determinant 1 is rotation x positive diagonal x unipotent (KAN) and rotation x positive diagonal x rotation (KAK).
 
 The bracket of every pair of rates is known, but how much of the group can be rebuilt from the bracket alone?
 

@@ -888,6 +888,8 @@ example : axisAngleQ ![0, 0, 1] (2 * Real.pi) = -1 ∧ axisAngleQ ![0, 0, 1] (4 
 - [Lie's theorems](11-lies-theorems-and-covering-groups.md): the Lie algebra decides the group, up to a covering.
 - [Moment maps](12-moment-maps-and-symplectic-reduction.md): Noether's conserved quantities as one map, and reducing a system by its symmetry.
 - [Spinors and the Dirac operator](../07-Geometric%20Analysis%20and%20Physics/12-spinors-dirac-operators-and-the-index-theorem.md): a square root of the Laplacian, and the index theorem in outline.
+- [Octonions](../09-Lie%20and%20Nonassociative%20Algebras/06-octonions-and-alternative-algebras.md): doubling the quaternions gives an 8-dimensional real algebra with division that is alternative but not associative.
+- [Hurwitz's theorem](../09-Lie%20and%20Nonassociative%20Algebras/07-hurwitz-theorem-normed-division-algebras.md): a real algebra with a unit and a positive-definite norm satisfying |xy| = |x| |y| has dimension 1, 2, 4 or 8.
 
 The question this card leaves open: the sphere $`S^3`$ covers the turns twice, so is there a physical object that can tell a 360° turn from no turn at all?
 

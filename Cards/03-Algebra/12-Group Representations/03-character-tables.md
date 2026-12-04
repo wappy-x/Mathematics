@@ -949,6 +949,8 @@ end CharacterTables
 
 - [Peter-Weyl](../../20-Harmonic%20analysis/08-Harmonic%20Analysis%20on%20Groups/04-peter-weyl-theorem.md): extending Fourier series to continuous, closed-and-bounded symmetry groups, using representation matrix entries as waves.
 - [Highest weights](../../23-Differential%20geometry%20and%20Lie%20groups/08-Roots%2C%20Weights%20and%20Representations/04-highest-weight-theorem-and-weyl-dimension-formula.md): for continuous symmetry groups, each irreducible piece is fixed by its top eigenvalue list, giving its dimension.
+- [Induced representations](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/10-induced-representations-and-the-mackey-machine.md): build a representation of a group from one of a subgroup, with Frobenius reciprocity, and Mackey's method that finds every irreducible unitary representation of the ax + b group.
+- [The Heisenberg group and Stone-von Neumann](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/11-heisenberg-group-and-stone-von-neumann.md): for each nonzero value of Planck's constant, position and momentum have exactly one irreducible unitary representation.
 
 Next topics: building a group's pieces from a subgroup's (induced representations), and extra data separating equal tables, such as where squares land.
 

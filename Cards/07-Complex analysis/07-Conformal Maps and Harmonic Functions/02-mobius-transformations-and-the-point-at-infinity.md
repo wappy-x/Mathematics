@@ -893,6 +893,8 @@ end
 - [Impedance matching](../../13-Engineering%20mathematics/06-Circuits%20and%20Electromagnetism/12-impedance-matching-and-the-smith-chart.md): a quarter wave or a stub, read off the Smith chart.
 - [Higher homotopy groups](../../17-Topology/07-Higher%20Homotopy%20and%20Mapping%20Spaces/02-higher-homotopy-groups-and-fibrations.md): wrap a sphere around a space, and the Hopf fibration that wraps S^3 around S^2.
 - [Hecke operators](../../21-Algebraic%20and%20analytic%20number%20theory/07-Diophantine%20and%20Modular/11-hecke-operators-and-eigenforms.md): averaging a modular form over matrices of determinant n, and why tau is multiplicative.
+- [SL(2, R) and the hyperbolic plane](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/05-sl2r-and-the-upper-half-plane.md): by the size of its trace every element is a rotation, a shear or a stretch, and every element is a rotation times a stretch times a shear (Iwasawa).
+- [Kleinian and Schottky groups](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/14-kleinian-and-schottky-groups.md): Mobius maps of the Riemann sphere that pair off disjoint circles generate a free group, and the points they accumulate on form a fractal dust.
 
 Mobius maps reach only regions bounded by circles and lines; reaching a wedge or a strip is the job of [The standard maps](03-standard-maps-and-composing-them.md).
 

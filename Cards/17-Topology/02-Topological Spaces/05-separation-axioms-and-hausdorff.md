@@ -725,6 +725,7 @@ example : (1 / 12 : ℚ) < 1999989 / 22000000 ∧ (1999989 / 22000000 : ℚ) < 1
 - [Urysohn and Tietze](10-urysohn-tietze-and-metrisation.md): a normal space has enough continuous functions to separate closed sets, and a regular space with a countable basis has a distance.
 - [Stone-Cech compactification](12-stone-cech-compactification.md): the biggest compact space a space sits densely inside.
 - [Paracompactness](13-paracompactness-and-nagata-smirnov.md): every cover can be thinned to one that is locally finite, and partitions of unity follow.
+- [Topological groups](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/01-topological-groups.md): a group whose multiplication and inverse are continuous, where every open subgroup is also closed and the identity's connected piece is a normal subgroup.
 
 The question this card leaves open: once two closed sets can be pried apart by open sets, can a continuous function do it, reading 0 on one and 1 on the other?
 

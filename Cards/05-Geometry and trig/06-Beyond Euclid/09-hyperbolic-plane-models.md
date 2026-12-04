@@ -584,6 +584,9 @@ example : (1 : ℚ) - (4 / 5) ^ 2 = (3 / 5) ^ 2 := by norm_num
 - [Hyperbolic trigonometry](10-hyperbolic-trigonometry.md): the cosh distance formula grows into a hyperbolic Pythagoras and law of cosines.
 - [Mobius transformations](../../07-Complex%20analysis/07-Conformal%20Maps%20and%20Harmonic%20Functions/02-mobius-transformations-and-the-point-at-infinity.md): the Cayley map as one fraction (az + b)/(cz + d) among many.
 - [Sphere, plane and hyperbolic space](../../23-Differential%20geometry%20and%20Lie%20groups/05-Riemannian%20Geometry/05-model-spaces-of-constant-curvature.md): the three rulers as one metric of constant curvature −1.
+- [SL(2, R) and the hyperbolic plane](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/05-sl2r-and-the-upper-half-plane.md): by the size of its trace every element is a rotation, a shear or a stretch, and every element is a rotation times a stretch times a shear (Iwasawa).
+- [Hyperbolic groups](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/06-hyperbolic-groups-and-thin-triangles.md): every geodesic triangle in the Cayley graph is delta-thin, which for a finitely presented group happens exactly when the Dehn function is linear.
+- [Fuchsian groups](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/13-fuchsian-groups-and-the-area-formula.md): discrete groups of hyperbolic motions, their fundamental polygons, and the area 2 pi (2g - 2 + sum (1 - 1/m_i)) of a quotient surface of finite area.
 
 Next, [Hyperbolic trigonometry](10-hyperbolic-trigonometry.md) turns the half-plane formula into hyperbolic Pythagoras, the laws of cosines and sines, and the angle of parallelism; [Sphere, plane and hyperbolic space](../../23-Differential%20geometry%20and%20Lie%20groups/05-Riemannian%20Geometry/05-model-spaces-of-constant-curvature.md) shows which other rulers give the same plane.
 

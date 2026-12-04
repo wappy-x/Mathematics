@@ -839,6 +839,8 @@ example : 6 * (4 - 1) + 8 * (3 - 1) + 12 * (2 - 1) = 46 ∧ (24 - 1) * 2 = 46 :=
 
 - [Killing field](07-killing-fields-and-symmetries-of-a-metric.md): the velocity field $`\omega \times p`$ of Step 4, seen as a direction in which the globe's geometry does not change.
 - [Moment maps](12-moment-maps-and-symplectic-reduction.md): Noether's conserved quantities as one map, and reducing a system by its symmetry.
+- [SL(2, R) and the hyperbolic plane](../10-Lie%20and%20Topological%20Groups%20in%20Depth/05-sl2r-and-the-upper-half-plane.md): by the size of its trace every element is a rotation, a shear or a stretch, and every element is a rotation times a stretch times a shear (Iwasawa).
+- [Riemannian symmetric spaces](../10-Lie%20and%20Topological%20Groups%20in%20Depth/07-riemannian-symmetric-spaces.md): a space with a distance-keeping mirror at every point, whose curvature is a double bracket `R(X, Y)Z = -[[X, Y], Z]`.
 
 The globe matches its circles of turns one for one but not smoothly as a single choice; how a whole group can sit over a space, one copy at each point, is the question this card leaves open, taken up in [Principal bundle and connection](10-principal-bundles-and-connections-in-outline.md).
 

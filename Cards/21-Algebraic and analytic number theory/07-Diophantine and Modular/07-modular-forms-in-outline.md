@@ -734,6 +734,11 @@ example : 240 * σ 3 1 = 240 ∧ 240 * σ 3 2 = 2160 ∧ 240 * σ 3 3 = 6720 := 
 - [The L-function of a modular form](12-l-functions-of-modular-forms.md): a Mellin transform that inherits the form's symmetry.
 - [The Langlands program](../../25-Frontier/06-Algebra%2C%20Logic%20and%20Computation/06-langlands-program-and-geometric-langlands.md): matching Galois representations with automorphic forms, and the 2024 geometric proof.
 - [Andre-Oort and o-minimality](../../25-Frontier/06-Algebra%2C%20Logic%20and%20Computation/08-andre-oort-and-o-minimality.md): special points on modular curves, counted with logic.
+- [Unitary representations of SL(2, R)](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/12-unitary-representations-of-sl2r.md): rotation-weight ladders that step by two, and Bargmann's list of principal, complementary and discrete series.
+- [Howe-Moore for SL(2, R)](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/13-howe-moore-and-moores-ergodicity-theorem.md): matrix coefficients of a unitary representation with no invariant vectors fade to 0 at infinity, so the geodesic flow on a finite-area hyperbolic surface is mixing.
+- [Amalgamated free products](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/08-amalgamated-free-products-and-sl2z.md): glue two groups along a common subgroup, with a normal form for every element, and SL(2, Z) is Z/4 and Z/6 glued along {I, -I}.
+- [Fuchsian groups](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/13-fuchsian-groups-and-the-area-formula.md): discrete groups of hyperbolic motions, their fundamental polygons, and the area 2 pi (2g - 2 + sum (1 - 1/m_i)) of a quotient surface of finite area.
+- [Arithmetic groups](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/15-arithmetic-groups-and-congruence-subgroups.md): SL(n, Z) is a lattice in SL(n, R), the congruence subgroup Gamma(N) has index N^3 x product over p | N of (1 - 1/p^2) in SL(2, Z), and Margulis's arithmeticity theorem (stated).
 
 The question this card leaves open: which sequences of numbers, beyond these, are secretly the coefficients of a modular form?
 

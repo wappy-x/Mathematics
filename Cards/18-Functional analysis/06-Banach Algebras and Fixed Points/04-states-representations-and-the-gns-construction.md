@@ -849,6 +849,7 @@ example : 3 * ((List.range (2 ^ 2)).countP (fun m => 3 * m < 2 ^ 2)) = 2 ^ 2 + 2
 - [Krein-Milman](06-krein-milman-and-extreme-points.md): the states form a convex set, and the pure states are its corners; the fair coin is the midpoint of "always heads" and "always tails".
 - [Bounded and symmetric](../03-Bounded%20Operators/10-spectral-theorem-for-bounded-self-adjoint-operators.md): the spectral theorem, where a state on the algebra of one self-adjoint operator becomes a probability measure on its spectrum.
 - [Factors in outline](09-von-neumann-algebras-and-factors-in-outline.md): von Neumann algebras with a trivial centre, sorted by the sizes their projections can take.
+- [Unitary representations of a locally compact group](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/08-unitary-representations-and-group-c-star-algebras.md): continuous in the strong sense, built from positive-definite functions by GNS, and the same as representations of the group C*-algebra.
 
 Related cards on this shelf: [Banach algebras](01-banach-algebras-and-the-gelfand-transform.md), [Wiener's lemma](02-wieners-lemma-and-invertible-filters.md), [Schauder](05-schauder-fixed-point-theorem.md), [The slope transform](07-legendre-fenchel-and-subgradients.md) and [Minimax](08-minimax-theorem-and-convex-duality.md).
 

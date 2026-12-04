@@ -789,6 +789,7 @@ example : (∑ k ∈ Finset.range 11, (Nat.choose 10 k : ℚ) * ((k : ℚ) / 10 
 - [Birkhoff's ergodic theorem](04-birkhoff-pointwise-ergodic-theorem.md): the same limit along almost every single orbit, not just in L2.
 - [Adjoints](../../18-Functional%20analysis/03-Bounded%20Operators/03-adjoints-self-adjoint-and-unitary-operators.md): the adjoint of a general operator, and isometries and unitary operators as classes of their own.
 - The mean ergodic theorem for operators, a planned card in Functional analysis: the same split for any operator whose powers stay bounded on a reflexive space.
+- [Howe-Moore for SL(2, R)](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/13-howe-moore-and-moores-ergodicity-theorem.md): matrix coefficients of a unitary representation with no invariant vectors fade to 0 at infinity, so the geodesic flow on a finite-area hyperbolic surface is mixing.
 
 The theorem gives the limit but no speed; when the averages converge at a known rate, and why the doubling map gives exactly $`1/(2\sqrt n)`$, is the question this card leaves open.
 

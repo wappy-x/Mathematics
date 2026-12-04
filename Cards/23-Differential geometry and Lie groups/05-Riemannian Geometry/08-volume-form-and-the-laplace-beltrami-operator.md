@@ -804,6 +804,7 @@ Siblings used along the way: [Levi-Civita connection](02-levi-civita-connection-
 - [Bochner's theorem](13-bochner-technique-and-vanishing-theorems.md): positive Ricci curvature leaves no room for harmonic loops.
 - [Bishop-Gromov](14-bishop-gromov-volume-comparison.md): a lower bound on Ricci curvature caps the volume of every ball.
 - [Cheeger's inequality](15-cheegers-inequality-and-spectral-geometry.md): a low first note forces a thin neck on a curved space.
+- [Unitary representations of SL(2, R)](../10-Lie%20and%20Topological%20Groups%20in%20Depth/12-unitary-representations-of-sl2r.md): rotation-weight ladders that step by two, and Bargmann's list of principal, complementary and discrete series.
 
 The question this card leaves open: the list of cooling rates $`\lambda_1, \lambda_2, \dots`$ is fixed by the shape, but how much of the shape can the list recover?
 

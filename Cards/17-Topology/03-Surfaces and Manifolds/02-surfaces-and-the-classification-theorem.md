@@ -1656,6 +1656,8 @@ example : (2 - (-2 : ℤ)) / 2 = 2 ∧ 2 - (-1 : ℤ) = 3 := by decide
 - [Gauss-Bonnet](../../23-Differential%20geometry%20and%20Lie%20groups/02-Surfaces/10-gauss-bonnet-theorem.md): total curvature equals $`2\pi\chi`$, so geometry knows the genus.
 - [Hairy ball theorem](../../23-Differential%20geometry%20and%20Lie%20groups/06-Lie%20Groups/09-vector-field-zeros-and-the-hairy-ball.md): every smooth wind pattern on a sphere has a calm point, because $`\chi = 2`$ is not 0.
 - [Ricci flow](../../23-Differential%20geometry%20and%20Lie%20groups/07-Geometric%20Analysis%20and%20Physics/01-ricci-flow-and-the-poincare-proof-in-outline.md): the route to the three-dimensional version, where the list is far harder.
+- [Cayley graphs and quasi-isometry](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/04-cayley-graphs-and-quasi-isometry.md): a finitely generated group drawn as a graph, and Svarc-Milnor: a group acting properly and cocompactly on a geodesic space looks like that space from far away.
+- [Fuchsian groups](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/13-fuchsian-groups-and-the-area-formula.md): discrete groups of hyperbolic motions, their fundamental polygons, and the area 2 pi (2g - 2 + sum (1 - 1/m_i)) of a quotient surface of finite area.
 
 The open question this card leaves: one dimension up, which closed shapes exist, and can a short list of counts still tell them apart?
 

@@ -1043,6 +1043,8 @@ Also used: [Spanning trees](../../04-Combinatorics%20and%20graphs/10-Trees%20and
 
 - [Cofibrations](11-cofibrations-mapping-cylinders-and-mapping-cones.md): the next card on the shelf; it explains when squashing a piece such as a spanning tree keeps the homotopy type, the step this card borrowed.
 - [Cellular homology](../05-Homology/05-cellular-homology.md): hole counts from cells. For a graph the first hole count is $`E - V + 1`$, the rank found here, read in a group where order no longer matters.
+- [Cayley graphs and quasi-isometry](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/04-cayley-graphs-and-quasi-isometry.md): a finitely generated group drawn as a graph, and Svarc-Milnor: a group acting properly and cocompactly on a geodesic space looks like that space from far away.
+- [Bass-Serre theory](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/10-bass-serre-trees.md): a group acting on a tree without flipping an edge is assembled from its vertex and edge stabilisers by amalgams and HNN extensions.
 
 This card counts generators of a subgroup of finite index. It leaves open how to tell whether two given lists of words generate the same subgroup, which Stallings' folding answers.
 

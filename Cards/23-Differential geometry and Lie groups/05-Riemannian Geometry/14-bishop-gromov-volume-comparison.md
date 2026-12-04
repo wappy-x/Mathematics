@@ -202,7 +202,7 @@ Each bracket is at most 0, because $`u_1/u_2`$ never rises and $`t \le r`$. So t
 - **Polynomial growth.** With $`\mathrm{Ric} \ge 0`$, every ball has $`\mathrm{Vol}\,B_r \le \omega_n r^n`$: never more than flat space.
 - **Doubling.** The ratio at $`2r`$ is at most the ratio at $`r`$. With $`k = 0`$ that means $`\mathrm{Vol}\,B_{2r} \le 2^n\,\mathrm{Vol}\,B_r`$. On the globe, area(2,000 km)/area(1,000 km) = 3.975414, under the cap of 4.
 - **Rigidity.** If a ball has exactly the model's volume, the ratio is constant, every inequality above is an equality, and the ball is a copy of the model ball.
-- **Gromov's precompactness theorem.** Doubling lets a fixed number of small balls cover any ball. So the spaces of dimension $`n`$, with $`\mathrm{Ric} \ge (n-1)kg`$ and diameter at most a fixed number, form a family in which every sequence has a subsequence converging in the Gromov-Hausdorff sense (a distance between whole spaces). Stated, with Petersen in Sources.
+- **Gromov's precompactness theorem.** Doubling lets a fixed number of small balls cover any ball. So the spaces of dimension $`n`$, with $`\mathrm{Ric} \ge (n-1)kg`$ and diameter at most a fixed number, form a family in which every sequence has a subsequence converging in [Gromov-Hausdorff distance](../11-Geometric%20Group%20Theory/03-gromov-hausdorff-distance.md) (a distance between whole spaces). Stated, with Petersen in Sources.
 
 ### Step 6: what the splitting and sphere theorems add
 
@@ -911,6 +911,7 @@ end BishopGromov
 ## Where this goes next
 
 - [Cheeger's inequality](15-cheegers-inequality-and-spectral-geometry.md): how a space's volume and the area of the surfaces that cut it control its lowest vibration frequency; volume bounds like these are part of its input.
+- [Gromov-Hausdorff distance](../11-Geometric%20Group%20Theory/03-gromov-hausdorff-distance.md): how far apart two compact metric spaces are when neither sits inside the other, and Gromov's compactness criterion.
 
 A Ricci lower bound caps the volume of every ball; what it says about a space whose balls are far smaller than the model's, a collapsing space, is the question this card leaves open.
 

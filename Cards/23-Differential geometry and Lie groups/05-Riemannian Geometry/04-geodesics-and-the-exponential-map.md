@@ -816,6 +816,7 @@ theorem clairaut_quantity_conserved (R : ℝ) (φ θ : ℝ → ℝ) (hφ : Diffe
 - [Sphere, plane and hyperbolic space](05-model-spaces-of-constant-curvature.md): the three spaces of constant curvature, where geodesics refocus, stay parallel or spread apart.
 - [Jacobi field](09-jacobi-fields-and-comparison-theorems.md): how nearby geodesics spread, and why all geodesics from Heathrow meet again at the antipode.
 - [Riemannian gradient descent](../07-Geometric%20Analysis%20and%20Physics/05-optimisation-on-manifolds.md): optimisation on a curved set, stepping with $`\exp_p`$ or a cheaper stand-in.
+- [Riemannian symmetric spaces](../10-Lie%20and%20Topological%20Groups%20in%20Depth/07-riemannian-symmetric-spaces.md): a space with a distance-keeping mirror at every point, whose curvature is a double bracket `R(X, Y)Z = -[[X, Y], Z]`.
 
 The question this card leaves open: how does curvature control how fast neighbouring geodesics separate, and so how far from $`p`$ the logarithm map still works?
 

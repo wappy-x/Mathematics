@@ -788,6 +788,7 @@ example : (2 : ℝ) * (4 / 5) ^ 2 = 32 / 25 ∧ (1 : ℝ) < 32 / 25 := by
 ## Where this goes next
 
 - [Univalent maps](10-koebe-quarter-theorem-and-boundary-behaviour.md): one-to-one maps of the disc, and how far their images must reach (the Koebe quarter theorem).
+- [SL(2, R) and the hyperbolic plane](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/05-sl2r-and-the-upper-half-plane.md): by the size of its trace every element is a rotation, a shear or a stretch, and every element is a rotation times a stretch times a shear (Iwasawa).
 
 Left open: which holomorphic maps of the disc into itself pass through given values at given points, the question Pick's criterion answers; and, on the next card ([Univalent maps](10-koebe-quarter-theorem-and-boundary-behaviour.md)), how much of the plane a one-to-one map of the disc must cover.
 

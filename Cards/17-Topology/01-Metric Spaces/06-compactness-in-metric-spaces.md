@@ -784,6 +784,8 @@ example : (4000 + 1 : ℕ) * (3000 + 1) = 12007001 := by norm_num
 - [Covering dimension](../04-Homotopy/09-lebesgue-covering-dimension.md): count how many pieces of a fine cover must overlap at one point.
 - [Singular homology](../05-Homology/09-singular-homology-and-excision.md): hole counts for any space, with no triangulation, and excision proved.
 - [Compactness in Lp](../../18-Functional%20analysis/02-Hilbert%20Spaces/10-compactness-in-lp-kolmogorov-riesz-and-dunford-pettis.md): small shifts must change a family only a little, and in L1 no mass may pile up.
+- [Length and geodesic spaces](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/01-geodesic-and-length-spaces.md): distance as the length of the shortest path, and Hopf-Rinow for a complete, locally compact length space.
+- [Gromov-Hausdorff distance](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/03-gromov-hausdorff-distance.md): how far apart two compact metric spaces are when neither sits inside the other, and Gromov's compactness criterion.
 
 Compactness here is tested with distances and lists; what it means in a space with open sets but no distance is the open question this card leaves.
 

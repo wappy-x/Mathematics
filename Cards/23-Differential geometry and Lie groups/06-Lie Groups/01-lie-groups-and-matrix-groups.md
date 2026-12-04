@@ -838,6 +838,8 @@ example : 3 ^ 2 = 9 ∧ 3 * (3 - 1) / 2 = 3 ∧ 3 ^ 2 - 1 = 8 := by norm_num
 - [Group action and homogeneous space](06-homogeneous-spaces-and-group-actions.md): a Lie group moving the points of another space.
 - [Lie's theorems](11-lies-theorems-and-covering-groups.md): the Lie algebra decides the group, up to a covering.
 - [The Hilbert-Smith conjecture](../../25-Frontier/04-Geometry%20and%20Combinatorics/14-hilbert-smith-conjecture.md): can the p-adic integers act faithfully on a manifold.
+- [Topological groups](../10-Lie%20and%20Topological%20Groups%20in%20Depth/01-topological-groups.md): a group whose multiplication and inverse are continuous, where every open subgroup is also closed and the identity's connected piece is a normal subgroup.
+- [SL(2, R) and the hyperbolic plane](../10-Lie%20and%20Topological%20Groups%20in%20Depth/05-sl2r-and-the-upper-half-plane.md): by the size of its trace every element is a rotation, a shear or a stretch, and every element is a rotation times a stretch times a shear (Iwasawa).
 
 The question this card leaves open: every Lie group has a space of directions at the identity, so how much of the curved group can be rebuilt from that flat space alone?
 

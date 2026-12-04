@@ -6,7 +6,7 @@
 
 Compute the curvature of a curve or a surface by hand and in code, work on a smooth manifold with vector fields, differential forms and Stokes' theorem, and follow Riemannian curvature far enough to state Ricci flow and the Einstein equations. Use a Lie group as a symmetry, optimise on a curved constraint set, and read the Yang-Mills mass-gap problem as a precise statement rather than a slogan.
 
-8 shelves · **87 of 87 cards ready to read**
+11 shelves · **127 of 127 cards ready to read**
 
 Click a shelf to jump to its cards, then click a card's title to read it.
 
@@ -20,6 +20,9 @@ Click a shelf to jump to its cards, then click a card's title to read it.
 | [06 · Lie Groups](#s06) | 13 |
 | [07 · Geometric Analysis and Physics](#s07) | 13 |
 | [08 · Roots, Weights and Representations](#s08) | 4 |
+| [09 · Lie and Nonassociative Algebras](#s09) | 11 |
+| [10 · Lie and Topological Groups in Depth](#s10) | 14 |
+| [11 · Geometric Group Theory](#s11) | 15 |
 
 <a name="s01"></a>
 
@@ -177,6 +180,73 @@ Click a shelf to jump to its cards, then click a card's title to read it.
 2. [The Killing form and roots: a Lie algebra split into directions that a torus scales](08-Roots%2C%20Weights%20and%20Representations/02-killing-form-and-root-decomposition.md)
 3. [Root systems and Dynkin diagrams: four infinite families and five exceptions](08-Roots%2C%20Weights%20and%20Representations/03-root-systems-and-dynkin-diagrams.md)
 4. [Highest weights: every irreducible representation is fixed by its top weight, and Weyl's formula gives its size](08-Roots%2C%20Weights%20and%20Representations/04-highest-weight-theorem-and-weyl-dimension-formula.md)
+
+[↑ Back to the shelves](#top)
+
+<a name="s09"></a>
+
+## 09 · Lie and Nonassociative Algebras · 11 cards
+
+*solvable and nilpotent algebras, Weyl's character formula proved and weight multiplicities, cohomology and the affine Kac-Moody algebras, then the algebras that drop associativity: octonions, Jordan, Malcev and pre-Lie*
+
+1. [Engel's and Lie's theorems: a Lie algebra of nilpotent matrices can be made strictly upper triangular all at once, and over the complex numbers a solvable one upper triangular](09-Lie%20and%20Nonassociative%20Algebras/01-engel-and-lie-theorems.md)
+2. [Weyl's character formula, proved: for a compact connected Lie group, the integration formula turns orthogonality of characters into a ratio of alternating sums](09-Lie%20and%20Nonassociative%20Algebras/02-weyl-character-formula-proved.md)
+3. [Weight multiplicities: Freudenthal's recursion and Kostant's partition count say how often each weight occurs in an irreducible representation of a complex semisimple Lie algebra](09-Lie%20and%20Nonassociative%20Algebras/03-weight-multiplicities-freudenthal-and-kostant.md)
+4. [Lie algebra cohomology: H^1 counts derivations that are not brackets, H^2 counts central extensions, and over the complex numbers both vanish for a semisimple algebra](09-Lie%20and%20Nonassociative%20Algebras/04-lie-algebra-cohomology-and-whitehead-lemmas.md)
+5. [Affine Kac-Moody algebras: loops in sl(2) plus one central direction, built from the generalised Cartan matrix `[[2, -2], [-2, 2]]`](09-Lie%20and%20Nonassociative%20Algebras/05-kac-moody-and-affine-lie-algebras.md)
+6. [Octonions: doubling the quaternions gives an 8-dimensional real algebra with division that is alternative but not associative](09-Lie%20and%20Nonassociative%20Algebras/06-octonions-and-alternative-algebras.md)
+7. [Hurwitz's theorem: a real algebra with a unit and a positive-definite norm satisfying |xy| = |x| |y| has dimension 1, 2, 4 or 8](09-Lie%20and%20Nonassociative%20Algebras/07-hurwitz-theorem-normed-division-algebras.md)
+8. [Malcev algebras and G2: the octonions' commutator fails Jacobi but obeys Malcev's identity, and the derivations of the octonions form the 14-dimensional exceptional Lie algebra g2](09-Lie%20and%20Nonassociative%20Algebras/08-malcev-algebras-and-g2.md)
+9. [Jordan algebras: the product (xy + yx)/2 of symmetric matrices forgets order but keeps powers, and the 27-dimensional Albert algebra of 3-by-3 octonion matrices is the one that no associative algebra gives](09-Lie%20and%20Nonassociative%20Algebras/09-jordan-algebras-and-the-albert-algebra.md)
+10. [Symmetric cones: in a Euclidean Jordan algebra the squares form a self-dual cone, and the second-order cone and the positive semidefinite cone are two cases of one theory](09-Lie%20and%20Nonassociative%20Algebras/10-euclidean-jordan-algebras-and-symmetric-cones.md)
+11. [Pre-Lie algebras: a product whose associator is symmetric in its first two slots, so its commutator is a Lie bracket, with rooted trees as the free example](09-Lie%20and%20Nonassociative%20Algebras/11-pre-lie-algebras-and-rooted-trees.md)
+
+[↑ Back to the shelves](#top)
+
+<a name="s10"></a>
+
+## 10 · Lie and Topological Groups in Depth · 14 cards
+
+*groups with a topology and the structure of locally compact abelian groups, SL(2, R) and its decompositions, symmetric spaces, unitary representations, and the ergodic actions of noncompact groups*
+
+1. [Topological groups: a group whose multiplication and inverse are continuous, where every open subgroup is also closed and the identity's connected piece is a normal subgroup](10-Lie%20and%20Topological%20Groups%20in%20Depth/01-topological-groups.md)
+2. [Locally compact groups: a totally disconnected one has a compact open subgroup (van Dantzig), and a connected one with no small subgroups is a Lie group (Gleason-Yamabe, stated)](10-Lie%20and%20Topological%20Groups%20in%20Depth/02-totally-disconnected-groups-and-hilberts-fifth-problem.md)
+3. [Structure of locally compact abelian groups: closed subgroups of R^n are R^a x Z^b, and a compactly generated one is R^a x Z^b x a compact group](10-Lie%20and%20Topological%20Groups%20in%20Depth/03-structure-of-locally-compact-abelian-groups.md)
+4. [Pontryagin duality as a dictionary: for a compact abelian group, connected means a torsion-free dual and totally disconnected means a torsion dual, and the solenoid is the dual of Z[1/2]](10-Lie%20and%20Topological%20Groups%20in%20Depth/04-duality-for-locally-compact-abelian-groups-and-the-solenoid.md)
+5. [SL(2, R) and the hyperbolic plane: by the size of its trace every element is a rotation, a shear or a stretch, and every element is a rotation times a stretch times a shear (Iwasawa)](10-Lie%20and%20Topological%20Groups%20in%20Depth/05-sl2r-and-the-upper-half-plane.md)
+6. [Cartan and Iwasawa decompositions: every real matrix of determinant 1 is rotation x positive diagonal x unipotent (KAN) and rotation x positive diagonal x rotation (KAK)](10-Lie%20and%20Topological%20Groups%20in%20Depth/06-cartan-and-iwasawa-decompositions.md)
+7. [Riemannian symmetric spaces: a space with a distance-keeping mirror at every point, whose curvature is a double bracket `R(X, Y)Z = -[[X, Y], Z]`](10-Lie%20and%20Topological%20Groups%20in%20Depth/07-riemannian-symmetric-spaces.md)
+8. [Unitary representations of a locally compact group: continuous in the strong sense, built from positive-definite functions by GNS, and the same as representations of the group C*-algebra](10-Lie%20and%20Topological%20Groups%20in%20Depth/08-unitary-representations-and-group-c-star-algebras.md)
+9. [Amenable groups: an invariant average exists exactly when there are sets whose edges are tiny next to their size (Folner), and the free group on two letters has none (Kesten's return probabilities)](10-Lie%20and%20Topological%20Groups%20in%20Depth/09-amenable-groups-folner-sets-and-kesten.md)
+10. [Induced representations: build a representation of a group from one of a subgroup, with Frobenius reciprocity, and Mackey's method that finds every irreducible unitary representation of the ax + b group](10-Lie%20and%20Topological%20Groups%20in%20Depth/10-induced-representations-and-the-mackey-machine.md)
+11. [The Heisenberg group and Stone-von Neumann: for each nonzero value of Planck's constant, position and momentum have exactly one irreducible unitary representation](10-Lie%20and%20Topological%20Groups%20in%20Depth/11-heisenberg-group-and-stone-von-neumann.md)
+12. [Unitary representations of SL(2, R): rotation-weight ladders that step by two, and Bargmann's list of principal, complementary and discrete series](10-Lie%20and%20Topological%20Groups%20in%20Depth/12-unitary-representations-of-sl2r.md)
+13. [Howe-Moore for SL(2, R): matrix coefficients of a unitary representation with no invariant vectors fade to 0 at infinity, so the geodesic flow on a finite-area hyperbolic surface is mixing](10-Lie%20and%20Topological%20Groups%20in%20Depth/13-howe-moore-and-moores-ergodicity-theorem.md)
+14. [Ratner's theorems in outline: orbits of a unipotent flow close up only on homogeneous pieces, and Margulis's theorem that an irrational indefinite quadratic form in 3 or more variables takes values near 0 at whole-number points](10-Lie%20and%20Topological%20Groups%20in%20Depth/14-ratner-theorems-and-the-oppenheim-conjecture.md)
+
+[↑ Back to the shelves](#top)
+
+<a name="s11"></a>
+
+## 11 · Geometric Group Theory · 15 cards
+
+*groups as geometric objects: metric spaces of nonpositive curvature, Cayley graphs, hyperbolic groups and growth, groups glued along subgroups and acting on trees, and discrete groups of hyperbolic motions*
+
+1. [Length and geodesic spaces: distance as the length of the shortest path, and Hopf-Rinow for a complete, locally compact length space](11-Geometric%20Group%20Theory/01-geodesic-and-length-spaces.md)
+2. [CAT(0) spaces: triangles at least as thin as flat ones, so shortest paths are unique and a finite group of isometries of a complete CAT(0) space fixes a point (Bruhat-Tits)](11-Geometric%20Group%20Theory/02-cat0-spaces-and-the-bruhat-tits-fixed-point-theorem.md)
+3. [Gromov-Hausdorff distance: how far apart two compact metric spaces are when neither sits inside the other, and Gromov's compactness criterion](11-Geometric%20Group%20Theory/03-gromov-hausdorff-distance.md)
+4. [Cayley graphs and quasi-isometry: a finitely generated group drawn as a graph, and Svarc-Milnor: a group acting properly and cocompactly on a geodesic space looks like that space from far away](11-Geometric%20Group%20Theory/04-cayley-graphs-and-quasi-isometry.md)
+5. [The word problem: deciding whether a word in the generators is the identity, solved for free groups and by Dehn's algorithm for surface groups, and measured by the area of van Kampen diagrams](11-Geometric%20Group%20Theory/05-word-problem-and-dehn-functions.md)
+6. [Hyperbolic groups: every geodesic triangle in the Cayley graph is delta-thin, which for a finitely presented group happens exactly when the Dehn function is linear](11-Geometric%20Group%20Theory/06-hyperbolic-groups-and-thin-triangles.md)
+7. [Growth of groups: count the elements of word length at most n; polynomial for Z^d and the Heisenberg group, exponential for free groups, and Gromov's theorem that polynomial growth means virtually nilpotent (stated)](11-Geometric%20Group%20Theory/07-growth-of-groups.md)
+8. [Amalgamated free products: glue two groups along a common subgroup, with a normal form for every element, and SL(2, Z) is Z/4 and Z/6 glued along {I, -I}](11-Geometric%20Group%20Theory/08-amalgamated-free-products-and-sl2z.md)
+9. [HNN extensions: make two isomorphic subgroups conjugate by adding one new letter, Britton's lemma for when a word is trivial, and the Baumslag-Solitar group <a, t | t a t^-1 = a^2>](11-Geometric%20Group%20Theory/09-hnn-extensions-and-baumslag-solitar-groups.md)
+10. [Bass-Serre theory: a group acting on a tree without flipping an edge is assembled from its vertex and edge stabilisers by amalgams and HNN extensions](11-Geometric%20Group%20Theory/10-bass-serre-trees.md)
+11. [Coxeter groups: groups generated by mirrors with (s_i s_j)^m = 1, where a word's length counts the walls crossed, and the group is finite exactly when its cosine matrix is positive definite](11-Geometric%20Group%20Theory/11-coxeter-groups.md)
+12. [Braid groups: n strands that cross over or under, Artin's presentation with s_1 s_2 s_1 = s_2 s_1 s_2, and the braid group as the loop group of n unordered points in the plane](11-Geometric%20Group%20Theory/12-braid-groups.md)
+13. [Fuchsian groups: discrete groups of hyperbolic motions, their fundamental polygons, and the area 2 pi (2g - 2 + sum (1 - 1/m_i)) of a quotient surface of finite area](11-Geometric%20Group%20Theory/13-fuchsian-groups-and-the-area-formula.md)
+14. [Kleinian and Schottky groups: Mobius maps of the Riemann sphere that pair off disjoint circles generate a free group, and the points they accumulate on form a fractal dust](11-Geometric%20Group%20Theory/14-kleinian-and-schottky-groups.md)
+15. [Arithmetic groups: SL(n, Z) is a lattice in SL(n, R), the congruence subgroup Gamma(N) has index N^3 x product over p | N of (1 - 1/p^2) in SL(2, Z), and Margulis's arithmeticity theorem (stated)](11-Geometric%20Group%20Theory/15-arithmetic-groups-and-congruence-subgroups.md)
 
 [↑ Back to the shelves](#top)
 

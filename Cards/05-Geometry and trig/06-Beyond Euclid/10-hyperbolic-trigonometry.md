@@ -714,6 +714,8 @@ theorem angle_of_parallelism (d θ : ℝ) (hd : 0 < d) (hθ : 0 < θ) (hθ' : θ
 
 - [Shoelace formula](../07-Points%2C%20Convexity%20and%20Fractals/01-polygon-area-and-orientation.md): first card of the next shelf, turning back to flat computational geometry.
 - [Sphere, plane and hyperbolic space](../../23-Differential%20geometry%20and%20Lie%20groups/05-Riemannian%20Geometry/05-model-spaces-of-constant-curvature.md): the three laws of cosines as one family set by curvature, and the proof that the angle shortfall is the area.
+- [CAT(0) spaces](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/02-cat0-spaces-and-the-bruhat-tits-fixed-point-theorem.md): triangles at least as thin as flat ones, so shortest paths are unique and a finite group of isometries of a complete CAT(0) space fixes a point (Bruhat-Tits).
+- [Hyperbolic groups](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/06-hyperbolic-groups-and-thin-triangles.md): every geodesic triangle in the Cayley graph is delta-thin, which for a finitely presented group happens exactly when the Dehn function is linear.
 
 This finishes Beyond Euclid; the next shelf starts with [Shoelace formula](../07-Points%2C%20Convexity%20and%20Fractals/01-polygon-area-and-orientation.md). Why the right triangle's 0.420784-radian shortfall equals its area is answered on [Sphere, plane and hyperbolic space](../../23-Differential%20geometry%20and%20Lie%20groups/05-Riemannian%20Geometry/05-model-spaces-of-constant-curvature.md).
 

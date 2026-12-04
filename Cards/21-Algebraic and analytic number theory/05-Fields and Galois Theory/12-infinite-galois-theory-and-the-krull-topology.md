@@ -1095,6 +1095,8 @@ example : (List.range' 1 10).map (945 % ·) = [0, 1, 0, 1, 0, 3, 0, 1, 0, 5] ∧
 - [Chebotarev](../06-Algebraic%20Numbers/09-chebotarev-density-and-splitting-statistics.md): Frobenius elements at primes, spread over the Galois group in proportion to size.
 - [The p-adic numbers](../06-Algebraic%20Numbers/10-p-adic-numbers-and-hensels-lemma.md): $`\mathbb{Z}_p`$, the factors of $`\widehat{\mathbb{Z}}`$, and the 2-adic group $`e\widehat{\mathbb{Z}}`$ of Step 6.
 - [Adeles and ideles](../09-Local%20Fields%20and%20Class%20Field%20Theory/06-adeles-and-ideles.md): the idele class group maps onto the largest abelian quotient of $`\mathrm{Gal}(\overline{\mathbb{Q}}/\mathbb{Q})`$.
+- [Topological groups](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/01-topological-groups.md): a group whose multiplication and inverse are continuous, where every open subgroup is also closed and the identity's connected piece is a normal subgroup.
+- [Locally compact groups](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/02-totally-disconnected-groups-and-hilberts-fifth-problem.md): a totally disconnected one has a compact open subgroup (van Dantzig), and a connected one with no small subgroups is a Lie group (Gleason-Yamabe, stated).
 
 The card describes $`\mathrm{Gal}(\overline{\mathrm{GF}(p)}/\mathrm{GF}(p))`$ completely, but the full group $`\mathrm{Gal}(\overline{\mathbb{Q}}/\mathbb{Q})`$ remains far from understood: whether every finite group is a Galois group over $`\mathbb{Q}`$, the inverse Galois problem, is open as of 2026-11-24.
 

@@ -531,6 +531,8 @@ example : 2 ^ Nat.choose 5 2 = 1024 ∧ Nat.choose 10 4 = 210 ∧ 210 - 125 = 85
 - [Planar graphs](../12-Planarity%20and%20Colouring/01-planar-graphs-and-eulers-formula.md): what becomes of $`m = n - 1`$ when loops are allowed but crossings are not.
 - [Grammars and a stack](../../24-Computability%20and%20complexity/01-Models%20of%20Computation/05-context-free-grammars-and-pushdown-automata.md): trees as the record of how a sentence or a program was built.
 - [Treewidth](../12-Planarity%20and%20Colouring/10-treewidth.md): how close a graph is to a tree, measured by the thinnest tree of overlapping bags, and why hard problems turn easy on tree-like graphs.
+- [CAT(0) spaces](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/02-cat0-spaces-and-the-bruhat-tits-fixed-point-theorem.md): triangles at least as thin as flat ones, so shortest paths are unique and a finite group of isometries of a complete CAT(0) space fixes a point (Bruhat-Tits).
+- [Bass-Serre theory](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/10-bass-serre-trees.md): a group acting on a tree without flipping an edge is assembled from its vertex and edge stabilisers by amalgams and HNN extensions.
 
 A tree has no top until you pick one: naming one house the root gives every other a parent and a depth, which is where [Rooted trees](02-rooted-and-binary-trees.md) begins.
 

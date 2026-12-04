@@ -585,6 +585,7 @@ end AdjacencyMatrixAndWalkCounting
 - [Centrality](../../14-Applied%20and%20computational/07-Network%20Science%20and%20Spectral%20Graphs/01-centrality-and-pagerank.md): multiplying by the table over and over to rank pages by the traffic reaching them.
 - [Sparse storage and Krylov methods](../../16-Numerical%20analysis/03-Numerical%20Linear%20Algebra/10-sparse-matrices-and-krylov-methods.md): multiplying a table of mostly zeros on a network of millions.
 - [The matrix-tree theorem](../10-Trees%20and%20Cheapest%20Routes/07-matrix-tree-theorem.md): form $`D - A`$ (the graph's Laplacian), drop one row and column, and the determinant counts the loop-free skeletons reaching every station.
+- [Amenable groups](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/09-amenable-groups-folner-sets-and-kesten.md): an invariant average exists exactly when there are sets whose edges are tiny next to their size (Folner), and the free group on two letters has none (Kesten's return probabilities).
 
 This finishes the graph basics; the next shelf opens with [Trees](../10-Trees%20and%20Cheapest%20Routes/01-trees.md), stripping a connected map down to its loop-free skeleton. On the matrix side, each further power costs another full multiply. [The spectral theorem](../../03-Algebra/07-Eigenvalues%20and%20Symmetric%20Matrices/04-spectral-theorem.md) escapes that cost by splitting a symmetric table into eigenvalues (its stretch factors) and their directions, giving every walk count at once.
 

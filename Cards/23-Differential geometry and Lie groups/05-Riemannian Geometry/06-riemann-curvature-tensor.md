@@ -1080,6 +1080,7 @@ Also on this shelf: [Riemannian metric](01-riemannian-metrics.md) supplies $`g`$
 - [Jacobi field](09-jacobi-fields-and-comparison-theorems.md): shows sec acting on geodesics. Positive sec makes neighbouring shortest paths focus, as meridians meet at the poles.
 - [Einstein equations](../07-Geometric%20Analysis%20and%20Physics/02-einstein-equations-in-outline.md): sets a contraction of this tensor equal to the matter content of spacetime.
 - [Gauss, Codazzi and Ricci equations](11-second-fundamental-form-and-gauss-codazzi.md): a submanifold's curvature split into inside and outside.
+- [Riemannian symmetric spaces](../10-Lie%20and%20Topological%20Groups%20in%20Depth/07-riemannian-symmetric-spaces.md): a space with a distance-keeping mirror at every point, whose curvature is a double bracket `R(X, Y)Z = -[[X, Y], Z]`.
 
 The question this card leaves open: the tensor holds 20 numbers in four dimensions, so which averages of them matter most, and what do they control?
 

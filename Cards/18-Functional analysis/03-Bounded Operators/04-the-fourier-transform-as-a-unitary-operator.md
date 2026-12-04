@@ -1002,6 +1002,7 @@ end
 - [Plancherel](../../20-Harmonic%20analysis/02-The%20Fourier%20Transform/05-plancherel-and-l2.md): the harmonic-analysis wing's version on the hertz form, with the theory of $`L^p`$ transforms.
 - [Bounded and symmetric](10-spectral-theorem-for-bounded-self-adjoint-operators.md): the spectral theorem says every self-adjoint operator becomes multiplication after a unitary change of frame, as the blur did here.
 - [Spectrum](07-spectrum-and-resolvent.md): the spectrum of $`\mathcal{F}`$ is the four points 1, −i, −1, i.
+- [The Heisenberg group and Stone-von Neumann](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/11-heisenberg-group-and-stone-von-neumann.md): for each nonzero value of Planck's constant, position and momentum have exactly one irreducible unitary representation.
 
 The question this card leaves open: the transform keeps energy, but what does it do to the area under |f| or to the largest value, the other norms of $`L^p`$?
 

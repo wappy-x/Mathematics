@@ -148,7 +148,7 @@ With 3 crossings, 12 diagrams pass neither test. All have code shape abcabc and 
 
 **Sums.** The connected sum $`K_1 \# K_2`$ cuts two knots open and joins their ends. Two trefoils make the granny knot, written here as a 6-crossing Gauss code; adding the unknot changes nothing. A knot is **prime** when it is not a sum of two knotted knots; the trefoil is prime, as Lickorish, in Sources, proves. Whether crossing numbers always add under $`\#`$ is unproved as of 2026-11-14, though proved for alternating knots; Lackenby proved the sum keeps at least a fixed fraction.
 
-**Left out.** Polynomials start on [Knot polynomials in outline](08-knot-polynomials-in-outline.md). The HOMFLY polynomial, Khovanov homology, braid groups, Seifert genus and hyperbolic volume have no card here; Lickorish, in Sources, treats the first and fourth.
+**Left out.** Polynomials start on [Knot polynomials in outline](08-knot-polynomials-in-outline.md). The HOMFLY polynomial, Khovanov homology, Seifert genus and hyperbolic volume have no card here; Lickorish, in Sources, treats the first and third. Braid groups have their own card: [Braid groups](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/12-braid-groups.md).
 
 ---
 
@@ -749,6 +749,7 @@ example : 36 * 2 ^ 3 = 288 := by norm_num
 - [Reidemeister moves and the three-colour test](07-reidemeister-moves-and-tricolourability.md): three local moves connect all diagrams of one knot, and a colouring count that survives them proves the trefoil is knotted.
 - [Knot polynomials in outline](08-knot-polynomials-in-outline.md): one rule at each crossing turns a diagram into a polynomial, an invariant that tells many more knots apart.
 - [Braided monoidal categories](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/05-braided-monoidal-categories-and-yang-baxter.md): a swap whose over and under crossings differ, and the Yang-Baxter equation it must satisfy.
+- [Braid groups](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/12-braid-groups.md): n strands that cross over or under, Artin's presentation with s_1 s_2 s_1 = s_2 s_1 s_2, and the braid group as the loop group of n unordered points in the plane.
 
 The question this card leaves open: the trefoil's diagram fails every unknot test here, but failing a test is not a proof, so which invariant shows it really is knotted?
 

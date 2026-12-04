@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img alt="cards" src="https://img.shields.io/badge/cards-2%2C387%20of%202%2C387-7aa7ff?style=flat-square">
+  <img alt="cards" src="https://img.shields.io/badge/cards-2%2C427%20of%202%2C427-7aa7ff?style=flat-square">
   <img alt="wings" src="https://img.shields.io/badge/wings-25-67e8f9?style=flat-square">
   <img alt="checks" src="https://img.shields.io/badge/every%20card-Python%20%2B%20Rust%20checks-b48cff?style=flat-square">
   <img alt="proofs" src="https://img.shields.io/badge/proofs-Lean%204%20%2B%20Mathlib-a78bfa?style=flat-square">
@@ -34,7 +34,7 @@ Cards build in order, using only ideas from earlier cards:
 
 Read in order, or jump to any topic.
 
-**2,387 of 2,387 cards are ready to read.** The library organizes cards into 25 **wings** (major subjects), each split into **shelves** (topic groups). See the [syllabus](SYLLABUS.md) for all 25 wings.
+**2,427 of 2,427 cards are ready to read.** The library organizes cards into 25 **wings** (major subjects), each split into **shelves** (topic groups). See the [syllabus](SYLLABUS.md) for all 25 wings.
 
 ## What a card contains
 
@@ -93,7 +93,7 @@ Select any wing to open its shelves and cards.
 | 20 | [**Harmonic analysis**](Cards/20-Harmonic%20analysis/README.md) | Breaking signals into waves. | 70 of 70 |
 | 21 | [**Algebraic and analytic number theory**](Cards/21-Algebraic%20and%20analytic%20number%20theory/README.md) | Primes in depth: zeta, L-functions and Galois. | 95 of 95 |
 | 22 | [**Algebraic geometry**](Cards/22-Algebraic%20geometry/README.md) | Shapes defined by equations. | 97 of 97 |
-| 23 | [**Differential geometry and Lie groups**](Cards/23-Differential%20geometry%20and%20Lie%20groups/README.md) | Curved space, symmetry and physics. | 87 of 87 |
+| 23 | [**Differential geometry and Lie groups**](Cards/23-Differential%20geometry%20and%20Lie%20groups/README.md) | Curved space, symmetry and physics. | 127 of 127 |
 | 24 | [**Computability and complexity**](Cards/24-Computability%20and%20complexity/README.md) | What computers can and can't do, and how fast. | 100 of 100 |
 | 25 | [**Frontier**](Cards/25-Frontier/README.md) | How research works, and the great open problems. | 58 of 58 |
 <!-- map:end -->
@@ -115,7 +115,7 @@ Each card has a Python check and a Rust check, almost every card has a Lean proo
 - Almost every card has a proof in [Lean 4](https://lean-lang.org), built on [Mathlib](https://leanprover-community.github.io) (Lean's math library). A computer checks each proof.
 - Every proof uses only Lean's standard axioms (the basic assumptions Lean accepts without proof).
 - Lean proves the exact math. Python and Rust check the worked numbers and the real-world models. Each card says which is which.
-- 23 of the 2,387 cards have no Lean yet. For most of them, Mathlib does not yet cover enough of the subject:
+- 23 of the 2,427 cards have no Lean yet. For most of them, Mathlib does not yet cover enough of the subject:
   - planar drawings and polyhedra
   - the homology of spheres and Poincaré duality
   - interpolation of operators

@@ -690,6 +690,7 @@ end LatticePaths
 - [The reflection principle](02-reflection-principle-and-ballot-problem.md): counting the routes that break a rule by mirroring them, turning a forbidden line into an ordinary choose count.
 - [Many steps](../../12-Financial%20mathematics/04-Binomial%20Trees/03-multi-step-trees-and-backward-induction.md): the same routes carrying money, a payoff at the far corner and a price worked backwards.
 - [Young tableaux and the hook length formula](../08-Partitions/07-young-tableaux-and-hook-lengths.md): a two-row tableau records a walk that never falls behind, and the hook length formula counts such walks on any stepped shape.
+- [Length and geodesic spaces](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/01-geodesic-and-length-spaces.md): distance as the length of the shortest path, and Hopf-Rinow for a complete, locally compact length space.
 
 Every route counted here was allowed. The next question is how many stay on one side of a line. Of the 252 routes across a square 5-block grid, 42 never cross the diagonal, and the reflection principle explains that 42.
 

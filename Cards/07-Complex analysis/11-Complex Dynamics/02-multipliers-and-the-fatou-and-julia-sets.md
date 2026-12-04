@@ -647,6 +647,7 @@ end MultipliersAndTheFatouAndJuliaSets
 
 - [The Mandelbrot set](03-the-mandelbrot-set.md): the values of c whose orbit of 0 stays bounded, sorted by what that orbit does.
 - [Fixed points of a map](../../08-Differential%20equations%20and%20dynamics/11-Discrete%20Dynamics%20and%20Chaos/02-fixed-points-of-a-map.md): the same slope test for rules on the real line, applied to populations.
+- [Kleinian and Schottky groups](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/14-kleinian-and-schottky-groups.md): Mobius maps of the Riemann sphere that pair off disjoint circles generate a free group, and the points they accumulate on form a fractal dust.
 
 Left open for The Mandelbrot set: for which c does the orbit of 0 stay bounded, and what does that say about the shape of K? (A neutral cycle, with multiplier of size 1, may lie in F or J; classifying it goes beyond this shelf.)
 

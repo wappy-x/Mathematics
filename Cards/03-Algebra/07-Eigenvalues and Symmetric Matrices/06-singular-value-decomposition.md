@@ -801,6 +801,7 @@ Step 3 writes the matrix as one piece per factor: $`\sigma_1`$ times the grid ma
 - [Subspace identification](../../13-Engineering%20mathematics/11-Models%20from%20Data/03-subspace-identification-and-hankel-matrices.md): reads a hidden system's number of states off the rank of a shifted data table.
 - [Matrix completion](../../15-Optimization/06-Conic%2C%20Quadratic%20and%20Stochastic%20Programs/13-matrix-completion-and-the-nuclear-norm.md): fills missing table entries by minimising the sum of singular values, called the nuclear norm.
 - [Polar decomposition](../../18-Functional%20analysis/03-Bounded%20Operators/11-polar-decomposition-and-partial-isometries.md): splits a bounded operator on an infinite-dimensional space into a stretch followed by a partial turn (one that keeps length on part of the space and sends the rest to zero).
+- [Cartan and Iwasawa decompositions](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/06-cartan-and-iwasawa-decompositions.md): every real matrix of determinant 1 is rotation x positive diagonal x unipotent (KAN) and rotation x positive diagonal x rotation (KAK).
 
 The decomposition always works because it may use two different sets of perpendicular axes, one for inputs and one for outputs. What can a square matrix still be made to look like when both sides must share one perpendicular basis? That is the next card's question.
 

@@ -755,6 +755,11 @@ end KillingFormRoots
 
 - [Root systems and Dynkin diagrams](03-root-systems-and-dynkin-diagrams.md): the six roots of sl(3) as a hexagon, the 120° angle as a single bond, and the classification of every simple algebra.
 - [Highest weights](04-highest-weight-theorem-and-weyl-dimension-formula.md): the same torus acting on any representation, its scale factors called weights, and every irreducible one grown from a highest weight.
+- [Engel's and Lie's theorems](../09-Lie%20and%20Nonassociative%20Algebras/01-engel-and-lie-theorems.md): a Lie algebra of nilpotent matrices can be made strictly upper triangular all at once, and over the complex numbers a solvable one upper triangular.
+- [Weight multiplicities](../09-Lie%20and%20Nonassociative%20Algebras/03-weight-multiplicities-freudenthal-and-kostant.md): Freudenthal's recursion and Kostant's partition count say how often each weight occurs in an irreducible representation of a complex semisimple Lie algebra.
+- [Lie algebra cohomology](../09-Lie%20and%20Nonassociative%20Algebras/04-lie-algebra-cohomology-and-whitehead-lemmas.md): H^1 counts derivations that are not brackets, H^2 counts central extensions, and over the complex numbers both vanish for a semisimple algebra.
+- [Malcev algebras and G2](../09-Lie%20and%20Nonassociative%20Algebras/08-malcev-algebras-and-g2.md): the octonions' commutator fails Jacobi but obeys Malcev's identity, and the derivations of the octonions form the 14-dimensional exceptional Lie algebra g2.
+- [Cartan and Iwasawa decompositions](../10-Lie%20and%20Topological%20Groups%20in%20Depth/06-cartan-and-iwasawa-decompositions.md): every real matrix of determinant 1 is rotation x positive diagonal x unipotent (KAN) and rotation x positive diagonal x rotation (KAK).
 
 The roots of sl(3) have one length and meet at 120°, but which patterns of lengths and angles can any semisimple algebra have?
 

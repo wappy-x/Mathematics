@@ -731,6 +731,10 @@ example : (rampLift (loopAngles 3)).getLast?.map (· % 720) = some 360 ∧ ¬ (2
 - [Lie's theorems](../../23-Differential%20geometry%20and%20Lie%20groups/06-Lie%20Groups/11-lies-theorems-and-covering-groups.md): the Lie algebra decides the group, up to a covering.
 - [Groupoids](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/01-groupoids-and-the-fundamental-groupoid.md): categories where every arrow can be undone, and van Kampen for a circle whose two arcs overlap in two pieces.
 - [Descent and stacks](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/06-descent-and-stacks.md): gluing objects rather than functions, where the gluing data must agree on triple overlaps.
+- [Cayley graphs and quasi-isometry](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/04-cayley-graphs-and-quasi-isometry.md): a finitely generated group drawn as a graph, and Svarc-Milnor: a group acting properly and cocompactly on a geodesic space looks like that space from far away.
+- [Bass-Serre theory](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/10-bass-serre-trees.md): a group acting on a tree without flipping an edge is assembled from its vertex and edge stabilisers by amalgams and HNN extensions.
+- [Braid groups](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/12-braid-groups.md): n strands that cross over or under, Artin's presentation with s_1 s_2 s_1 = s_2 s_1 s_2, and the braid group as the loop group of n unordered points in the plane.
+- [Fuchsian groups](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/13-fuchsian-groups-and-the-area-formula.md): discrete groups of hyperbolic motions, their fundamental polygons, and the area 2 pi (2g - 2 + sum (1 - 1/m_i)) of a quotient surface of finite area.
 
 Every cover of the circle is the line or an n-fold circle; which spaces have a universal cover at all, and what their deck groups look like, is the question this card leaves open.
 

@@ -875,6 +875,7 @@ example : (List.range 6).map (fun k => (k + 1) * (k + 2) / 2) = [1, 3, 6, 10, 15
 - [Implicit Runge-Kutta](08-implicit-runge-kutta-methods.md): Gauss and Radau collocation, A-stable at every order.
 - [Flux limiters](../07-PDE%20Solvers/12-tvd-schemes-and-flux-limiters.md): second order where the wave is smooth, no wiggles where it is steep.
 - [Discontinuous Galerkin](../07-PDE%20Solvers/14-discontinuous-galerkin-methods.md): finite elements that may jump at edges, joined by an upwind flux.
+- [Pre-Lie algebras](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/11-pre-lie-algebras-and-rooted-trees.md): a product whose associator is symmetric in its first two slots, so its commutator is a Lie bracket, with rooted trees as the free example.
 
 This card fixes the step size in advance. The open question is how a method can tell, from its own readings, how large its error is and how large the next step may be.
 

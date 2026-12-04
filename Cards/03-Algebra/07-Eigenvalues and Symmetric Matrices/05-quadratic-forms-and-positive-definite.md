@@ -644,6 +644,8 @@ example : ![(3 : ℚ), -2] ⬝ᵥ (!![4, 6; 6, 9] *ᵥ ![(3 : ℚ), -2]) = 0 := 
 - [Sums of squares](../../15-Optimization/06-Conic%2C%20Quadratic%20and%20Stochastic%20Programs/12-sum-of-squares-polynomial-optimisation.md): prove a polynomial is never negative by finding a positive semidefinite matrix.
 - [Sums of squares and the Positivstellensatz](../../22-Algebraic%20geometry/01-Polynomial%20Systems/11-sums-of-squares-and-the-positivstellensatz.md): certificates that a polynomial is never negative, or that a system has no real point.
 - [Hasse-Minkowski](../../21-Algebraic%20and%20analytic%20number%20theory/09-Local%20Fields%20and%20Class%20Field%20Theory/01-hasse-minkowski-and-the-hilbert-symbol.md): a quadratic equation has a rational solution exactly when it has one in the reals and every prime-power number system.
+- [Jordan algebras](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/09-jordan-algebras-and-the-albert-algebra.md): the product (xy + yx)/2 of symmetric matrices forgets order but keeps powers, and the 27-dimensional Albert algebra of 3-by-3 octonion matrices is the one that no associative algebra gives.
+- [Ratner's theorems in outline](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/14-ratner-theorems-and-the-oppenheim-conjecture.md): orbits of a unipotent flow close up only on homogeneous pieces, and Margulis's theorem that an irrational indefinite quadratic form in 3 or more variables takes values near 0 at whole-number points.
 
 Every matrix $`M`$, even a rectangular one, builds a form that is never negative: $`x^T M^T M x`$, the squared length of $`M x`$. What that form says about $`M`$ itself is the next card's question.
 

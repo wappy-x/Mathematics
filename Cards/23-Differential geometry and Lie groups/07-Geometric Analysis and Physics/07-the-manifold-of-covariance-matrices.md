@@ -1001,6 +1001,9 @@ example : (!![16, 2; 2, 4] : Matrix (Fin 2) (Fin 2) ℝ) * (!![36, 9; 9, 9])⁻�
 ## Where this goes next
 
 - [Frechet mean](08-frechet-means-and-statistics-on-curved-data.md): the next card. The average of any number of points on a curved space, found by minimising squared distances, with this card's midpoint as the two-point case.
+- [Symmetric cones](../09-Lie%20and%20Nonassociative%20Algebras/10-euclidean-jordan-algebras-and-symmetric-cones.md): in a Euclidean Jordan algebra the squares form a self-dual cone, and the second-order cone and the positive semidefinite cone are two cases of one theory.
+- [Riemannian symmetric spaces](../10-Lie%20and%20Topological%20Groups%20in%20Depth/07-riemannian-symmetric-spaces.md): a space with a distance-keeping mirror at every point, whose curvature is a double bracket `R(X, Y)Z = -[[X, Y], Z]`.
+- [CAT(0) spaces](../11-Geometric%20Group%20Theory/02-cat0-spaces-and-the-bruhat-tits-fixed-point-theorem.md): triangles at least as thin as flat ones, so shortest paths are unique and a finite group of isometries of a complete CAT(0) space fixes a point (Bruhat-Tits).
 
 Other cards on this shelf connect to it: [Riemannian Hessian](06-riemannian-hessian-and-trust-regions.md), curvature-corrected Hessians and trust-region steps, shown there on the sphere, and [Fisher metric](09-information-geometry-and-the-fisher-metric.md), where the affine-invariant metric reappears, up to a factor of one half, as the Fisher metric of normal distributions with a fixed mean.
 

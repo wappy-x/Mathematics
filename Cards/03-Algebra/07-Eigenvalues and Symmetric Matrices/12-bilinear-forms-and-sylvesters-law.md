@@ -769,6 +769,7 @@ example : (!![(1 : ℤ), 1; 1, 1])ᵀ * !![(1 : ℤ), 2; 2, 1] * !![(1 : ℤ), 1
 - [Generalised eigenproblems](../../16-Numerical%20analysis/03-Numerical%20Linear%20Algebra/15-generalised-eigenvalue-problems.md): solves $`Kx = \lambda Mx`$, pairing two symmetric matrices for vibrating springs using a triangular reduction.
 - [Darboux's theorem](../../23-Differential%20geometry%20and%20Lie%20groups/04-Differential%20Forms/11-darboux-theorem-and-the-moser-trick.md): shows that every symplectic form (a closed, non-degenerate area form) looks like the standard plane pairing up close.
 - [The Killing form and roots](../../23-Differential%20geometry%20and%20Lie%20groups/08-Roots%2C%20Weights%20and%20Representations/02-killing-form-and-root-decomposition.md): uses a trace-based bilinear form to split a continuous symmetry algebra into scaled eigenvector directions.
+- [Hurwitz's theorem](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/07-hurwitz-theorem-normed-division-algebras.md): a real algebra with a unit and a positive-definite norm satisfying |xy| = |x| |y| has dimension 1, 2, 4 or 8.
 
 This card ends the shelf. Its changes of grid can be combined and undone. What do all such collections of moves have in common? That is the next shelf's question, starting with [Groups](../08-Groups/01-groups.md). Also left open: when the numbers are not real, over the rationals for example, a form keeps far more than its sign counts.
 

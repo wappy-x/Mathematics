@@ -786,6 +786,7 @@ example : (openSets torus16).length = 430 := by decide +kernel
 - [Nets and filters](11-nets-and-filters.md): when sequences are too short to find every limit.
 - [Cofibrations](../04-Homotopy/11-cofibrations-mapping-cylinders-and-mapping-cones.md): a homotopy on a piece always extends, so collapsing the piece is safe.
 - [Infinite Galois theory](../../21-Algebraic%20and%20analytic%20number%20theory/05-Fields%20and%20Galois%20Theory/12-infinite-galois-theory-and-the-krull-topology.md): the symmetries of all algebraic numbers at once, and why only closed subgroups count.
+- [Topological groups](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/01-topological-groups.md): a group whose multiplication and inverse are continuous, where every open subgroup is also closed and the identity's connected piece is a normal subgroup.
 
 The siblings on this shelf use these constructions throughout: [Topological space](01-topological-spaces-and-bases.md), [Closure, interior and boundary](02-closure-interior-and-boundary.md), [Compactness with no distances, and Tychonoff](06-compactness-and-tychonoff.md), [Connected and path-connected](07-connectedness-and-path-connectedness.md), [What compactness and connectedness buy](08-images-of-compact-and-connected-sets.md), [The test spaces](09-standard-examples-and-counterexamples.md) and [Urysohn and Tietze](10-urysohn-tietze-and-metrisation.md).
 

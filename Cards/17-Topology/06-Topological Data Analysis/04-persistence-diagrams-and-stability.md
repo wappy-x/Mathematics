@@ -783,6 +783,7 @@ end PersistenceStability
 - [Persistence in practice](07-persistence-in-practice.md): diagrams of time series built from sliding windows, and what they are worth.
 - [Natural transformations and Yoneda](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/03-natural-transformations-and-yoneda.md): the shift maps of Step 2, seen as natural transformations.
 - [Optimal transport](../../25-Frontier/07-Physics%2C%20Finance%20and%20Machines/04-optimal-transport-and-machine-learning-theory.md): the general theory behind $`W_p`$, moving mass at least cost.
+- [Gromov-Hausdorff distance](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/03-gromov-hausdorff-distance.md): how far apart two compact metric spaces are when neither sits inside the other, and Gromov's compactness criterion.
 
 Left open: the bound here needs every data value within $`\delta`$. Real noise is random and sometimes large, so how far can a diagram be trusted when one value in a thousand is wild?
 

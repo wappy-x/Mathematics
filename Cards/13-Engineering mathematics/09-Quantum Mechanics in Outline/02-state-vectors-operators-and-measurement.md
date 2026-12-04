@@ -893,6 +893,8 @@ example : 1 < (1 + Real.sqrt 3) / 2 := by
 - [Tunnelling](09-quantum-tunnelling.md): a particle gets through a wall it cannot climb.
 - [Perturbation theory](10-time-independent-perturbation-theory.md): nudge the energy levels without solving again.
 - [Two particles](11-two-particle-states-and-entanglement.md): product states, the singlet, and the CHSH bound.
+- [Jordan algebras](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/09-jordan-algebras-and-the-albert-algebra.md): the product (xy + yx)/2 of symmetric matrices forgets order but keeps powers, and the 27-dimensional Albert algebra of 3-by-3 octonion matrices is the one that no associative algebra gives.
+- [The Heisenberg group and Stone-von Neumann](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/11-heisenberg-group-and-stone-von-neumann.md): for each nonzero value of Planck's constant, position and momentum have exactly one irreducible unitary representation.
 
 This card measured a two-state system with two exits; how the recipe stretches to position, which has a continuum of possible readings, is the open question.
 

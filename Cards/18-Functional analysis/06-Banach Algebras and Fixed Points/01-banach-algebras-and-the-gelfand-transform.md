@@ -738,6 +738,7 @@ example : !![(1 : ℤ), 1; 0, 1] ^ 10 = !![1, 10; 0, 1] := by decide
 - [Factors in outline](09-von-neumann-algebras-and-factors-in-outline.md): von Neumann algebras with a trivial centre, sorted by the sizes their projections can take.
 - [Wiener's Tauberian theorem](../../20-Harmonic%20analysis/03-Convolution%20and%20Approximate%20Identities/10-wieners-tauberian-theorem.md): shifts of one signal fill L¹ exactly when its spectrum never vanishes.
 - [Pontryagin duality](../../20-Harmonic%20analysis/08-Harmonic%20Analysis%20on%20Groups/03-pontryagin-duality.md): the line, the circle, the integers and the clock as one Fourier theory.
+- [Unitary representations of a locally compact group](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/08-unitary-representations-and-group-c-star-algebras.md): continuous in the strong sense, built from positive-definite functions by GNS, and the same as representations of the group C*-algebra.
 
 Left open: what replaces the character space when the algebra does not commute, as with matrices or quantum observables that cannot be measured together?
 

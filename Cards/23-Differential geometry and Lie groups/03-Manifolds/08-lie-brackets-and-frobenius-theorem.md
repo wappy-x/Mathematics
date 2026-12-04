@@ -1849,6 +1849,7 @@ example :
 - [Killing field](../06-Lie%20Groups/07-killing-fields-and-symmetries-of-a-metric.md): a field whose flow keeps lengths, $`\mathcal{L}_X g = 0`$, using the Lie derivative from this card.
 - [Lie's theorems](../06-Lie%20Groups/11-lies-theorems-and-covering-groups.md): the Lie algebra decides the group, up to a covering.
 - [The six-sphere](../../25-Frontier/04-Geometry%20and%20Combinatorics/08-complex-structures-on-the-six-sphere.md): does S^6 carry a true complex structure, and the 2026 claims that it does.
+- [Pre-Lie algebras](../09-Lie%20and%20Nonassociative%20Algebras/11-pre-lie-algebras-and-rooted-trees.md): a product whose associator is symmetric in its first two slots, so its commutator is a Lie bracket, with rooted trees as the free example.
 
 Brackets of the car's moves span every direction, so every state is reachable; the open question is the cheapest route, and how much driving the shortest parking manoeuvre needs.
 

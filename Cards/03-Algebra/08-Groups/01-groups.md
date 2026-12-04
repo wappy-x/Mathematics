@@ -547,6 +547,7 @@ example : (2 * 3 : ZMod 6) = 0 := by decide
 - [Monoids and monads](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/07-monoids-and-monads-for-programmers.md): keeping the first three group rules without undos, used in programming to chain steps.
 - [Two algebra questions](../../25-Frontier/05-Analysis%20and%20Dynamics/05-sofic-groups-and-kothe.md): open problems asking whether every infinite group can be approximated by finite shuffle groups.
 - [Haar measure](../../20-Harmonic%20analysis/08-Harmonic%20Analysis%20on%20Groups/02-haar-measure.md): the one fair way to measure size on a group.
+- [Octonions](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/06-octonions-and-alternative-algebras.md): doubling the quaternions gives an 8-dimensional real algebra with division that is alternative but not associative.
 
 The four turns alone pass all four rules, which is the next card's question: which parts of a group are groups, and what one member generates alone.
 

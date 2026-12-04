@@ -1231,6 +1231,11 @@ example : 2 * 2 = 3 + 1 ∧ 3 * 2 = 4 + 2 ∧ 2 * 2 * 2 = 4 + 2 + 2 ∧ 4 + 3 + 
 - [The Killing form and roots](02-killing-form-and-root-decomposition.md): a bigger algebra splits into root directions, each carrying its own copy of sl(2).
 - [Root systems and Dynkin diagrams](03-root-systems-and-dynkin-diagrams.md): the integrality forced in Step 3 turns into the angle rules that classify every simple Lie algebra.
 - [Highest weights](04-highest-weight-theorem-and-weyl-dimension-formula.md): one top weight per representation again, now a vector, with a formula for the dimension.
+- [Weyl's character formula, proved](../09-Lie%20and%20Nonassociative%20Algebras/02-weyl-character-formula-proved.md): for a compact connected Lie group, the integration formula turns orthogonality of characters into a ratio of alternating sums.
+- [Weight multiplicities](../09-Lie%20and%20Nonassociative%20Algebras/03-weight-multiplicities-freudenthal-and-kostant.md): Freudenthal's recursion and Kostant's partition count say how often each weight occurs in an irreducible representation of a complex semisimple Lie algebra.
+- [Lie algebra cohomology](../09-Lie%20and%20Nonassociative%20Algebras/04-lie-algebra-cohomology-and-whitehead-lemmas.md): H^1 counts derivations that are not brackets, H^2 counts central extensions, and over the complex numbers both vanish for a semisimple algebra.
+- [Affine Kac-Moody algebras](../09-Lie%20and%20Nonassociative%20Algebras/05-kac-moody-and-affine-lie-algebras.md): loops in sl(2) plus one central direction, built from the generalised Cartan matrix `[[2, -2], [-2, 2]]`.
+- [Unitary representations of SL(2, R)](../10-Lie%20and%20Topological%20Groups%20in%20Depth/12-unitary-representations-of-sl2r.md): rotation-weight ladders that step by two, and Bargmann's list of principal, complementary and discrete series.
 
 For sl(2) one number, the top weight, names every irreducible piece; how many numbers SU(3) needs, and why its eight gluons form one piece, is the question this card leaves open.
 

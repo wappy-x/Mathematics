@@ -861,6 +861,10 @@ theorem disc_slide_keeps_length_rule (p z : ℂ) (hp : ‖p‖ < 1) (hz : ‖z�
 - [Hopf-Rinow](10-hopf-rinow-and-completeness.md): why the disc, though drawn bounded, is complete: its rim is infinitely far away.
 - [Bishop-Gromov](14-bishop-gromov-volume-comparison.md): a lower bound on Ricci curvature caps the volume of every ball.
 - [Cheeger's inequality](15-cheegers-inequality-and-spectral-geometry.md): a low first note forces a thin neck on a curved space.
+- [SL(2, R) and the hyperbolic plane](../10-Lie%20and%20Topological%20Groups%20in%20Depth/05-sl2r-and-the-upper-half-plane.md): by the size of its trace every element is a rotation, a shear or a stretch, and every element is a rotation times a stretch times a shear (Iwasawa).
+- [Riemannian symmetric spaces](../10-Lie%20and%20Topological%20Groups%20in%20Depth/07-riemannian-symmetric-spaces.md): a space with a distance-keeping mirror at every point, whose curvature is a double bracket `R(X, Y)Z = -[[X, Y], Z]`.
+- [Cayley graphs and quasi-isometry](../11-Geometric%20Group%20Theory/04-cayley-graphs-and-quasi-isometry.md): a finitely generated group drawn as a graph, and Svarc-Milnor: a group acting properly and cocompactly on a geodesic space looks like that space from far away.
+- [Kleinian and Schottky groups](../11-Geometric%20Group%20Theory/14-kleinian-and-schottky-groups.md): Mobius maps of the Riemann sphere that pair off disjoint circles generate a free group, and the points they accumulate on form a fractal dust.
 
 This card measured each surface near one point; which closed surfaces and spaces can be built by gluing pieces of these three geometries is a global question it leaves open.
 

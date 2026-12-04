@@ -790,6 +790,7 @@ example : 2 * 741455 ^ 2 < 4 ^ 20 ∧ 4 ^ 20 ≤ 2 * 741456 ^ 2 := by norm_num
 ## Where this goes next
 
 - [What compactness and connectedness buy](08-images-of-compact-and-connected-sets.md): continuous images of connected sets are connected, and with compactness this gives the extreme and intermediate values on any compact connected space.
+- [Topological groups](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/01-topological-groups.md): a group whose multiplication and inverse are continuous, where every open subgroup is also closed and the identity's connected piece is a normal subgroup.
 
 The question this card leaves open: which extra local condition on a connected space guarantees that it is also path-connected?
 

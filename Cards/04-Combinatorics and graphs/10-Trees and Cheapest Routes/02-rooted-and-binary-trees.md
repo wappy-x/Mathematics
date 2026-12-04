@@ -717,6 +717,7 @@ example : 2 ^ (5 + 1) - 1 = 63 ∧ 2 ^ (15 + 1) - 1 = 65535 := by norm_num
 - [Data structures](../../14-Applied%20and%20computational/01-Algorithms%20and%20Growth/06-data-structures-heaps-hashes-and-trees.md): keys held in a rooted tree, so a lookup costs a root-to-leaf path, not a scan.
 - [Huffman coding](../../14-Applied%20and%20computational/03-Information%20Theory/05-source-coding-and-huffman.md): a binary tree whose leaves are letters, lopsided on purpose so common letters sit shallow.
 - [Treewidth](../12-Planarity%20and%20Colouring/10-treewidth.md): how close a graph is to a tree, measured by the thinnest tree of overlapping bags, and why hard problems turn easy on tree-like graphs.
+- [Pre-Lie algebras](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/11-pre-lie-algebras-and-rooted-trees.md): a product whose associator is symmetric in its first two slots, so its commutator is a Lie bracket, with rooted trees as the free example.
 
 So far the whole graph was already a tree; finding a tree hidden inside a tangled network, and counting how many fit inside one, is next in [Spanning trees](03-spanning-trees-and-cayleys-formula.md). Keeping a search tree short as data arrives is taken up in [Data structures](../../14-Applied%20and%20computational/01-Algorithms%20and%20Growth/06-data-structures-heaps-hashes-and-trees.md).
 

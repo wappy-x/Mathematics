@@ -622,6 +622,9 @@ end SchursLemmaAndCharacterOrthogonality
 - [Character tables](03-character-tables.md): as many irreducible pieces as classes, and the full tables of the tile group and the rearrangements of three things.
 - [Complex vectors and matrices](../../07-Complex%20analysis/01-Complex%20Numbers%20and%20the%20Plane/07-complex-vectors-and-matrices.md): the complex inner product, which replaces the undo when characters are complex.
 - [Fourier analysis on a finite abelian group](../../20-Harmonic%20analysis/08-Harmonic%20Analysis%20on%20Groups/01-fourier-analysis-on-finite-abelian-groups.md): characters as the waves, and the transform on bit strings.
+- [Weyl's character formula, proved](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/02-weyl-character-formula-proved.md): for a compact connected Lie group, the integration formula turns orthogonality of characters into a ratio of alternating sums.
+- [Induced representations](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/10-induced-representations-and-the-mackey-machine.md): build a representation of a group from one of a subgroup, with Frobenius reciprocity, and Mackey's method that finds every irreducible unitary representation of the ax + b group.
+- [The Heisenberg group and Stone-von Neumann](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/11-heisenberg-group-and-stone-von-neumann.md): for each nonzero value of Planck's constant, position and momentum have exactly one irreducible unitary representation.
 
 The tile has five irreducible characters and five classes: does every group have as many irreducible pieces as classes?
 

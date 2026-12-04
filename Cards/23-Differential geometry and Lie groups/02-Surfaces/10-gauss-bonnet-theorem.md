@@ -785,6 +785,7 @@ example (g : ℝ) : 2 * π * (2 - 2 * g) = 4 * π * (1 - g) := by ring
 - [Chern-Weil](../06-Lie%20Groups/13-chern-weil-theory-and-characteristic-classes.md): whole numbers from curvature that no connection can change.
 - [Spinors and the Dirac operator](../07-Geometric%20Analysis%20and%20Physics/12-spinors-dirac-operators-and-the-index-theorem.md): a square root of the Laplacian, and the index theorem in outline.
 - [Caratheodory's conjecture](../../25-Frontier/04-Geometry%20and%20Combinatorics/09-caratheodory-conjecture.md): does every smooth convex surface have two round points, and the competing 2026 claims.
+- [Fuchsian groups](../11-Geometric%20Group%20Theory/13-fuchsian-groups-and-the-area-formula.md): discrete groups of hyperbolic motions, their fundamental polygons, and the area 2 pi (2g - 2 + sum (1 - 1/m_i)) of a quotient surface of finite area.
 
 The question this card leaves open: Gauss-Bonnet ties curvature to a count on surfaces, so what plays the same role on spaces of higher dimension?
 

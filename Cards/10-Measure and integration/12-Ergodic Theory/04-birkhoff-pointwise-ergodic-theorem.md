@@ -1334,6 +1334,7 @@ example : ((List.range 1000).filter
 - [The maximal function](../../20-Harmonic%20analysis/06-Maximal%20Functions%20and%20Beyond/01-hardy-littlewood-maximal-function.md): the same maximal idea for averages over balls instead of orbits.
 - [Typical sequences](../../14-Applied%20and%20computational/03-Information%20Theory/04-typical-sequences-and-the-aep.md): long-run block frequencies as the basis of data compression.
 - [Continuous-time chains](../../11-Stochastic%20processes%20and%20calculus/04-Poisson%20and%20Jump%20Processes/05-continuous-time-markov-chains-and-queues.md): the share of time a chain spends in each state, a time average of the same kind.
+- [Ratner's theorems in outline](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/14-ratner-theorems-and-the-oppenheim-conjecture.md): orbits of a unipotent flow close up only on homogeneous pieces, and Margulis's theorem that an irrational indefinite quadratic form in 3 or more variables takes values near 0 at whole-number points.
 
 Birkhoff's theorem says the time average converges but not how fast, and it says nothing about any single named start; which explicit numbers, such as $`\sqrt 2`$ or π, are normal in any base is still open as of 2026-11-23.
 

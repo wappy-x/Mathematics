@@ -964,6 +964,8 @@ example : ∑ k ∈ Finset.range 50, ((2 * (200 - k) - 1) + (50 - k - 1) * (4 * 
 - [Least squares two ways](06-least-squares-normal-equations-versus-qr.md): the fit solved through $`A^{\mathsf T}A`$ against through QR, and why the first squares $`\kappa`$.
 - [Eigenvalues by iteration](07-eigenvalues-power-iteration-and-the-qr-algorithm.md): QR repeated, to find every eigenvalue at once.
 - [Randomised SVD](17-randomised-svd-and-the-range-finder.md): a few random products find the range, then a small SVD finishes.
+- [SL(2, R) and the hyperbolic plane](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/05-sl2r-and-the-upper-half-plane.md): by the size of its trace every element is a rotation, a shear or a stretch, and every element is a rotation times a stretch times a shear (Iwasawa).
+- [Cartan and Iwasawa decompositions](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/06-cartan-and-iwasawa-decompositions.md): every real matrix of determinant 1 is rotation x positive diagonal x unipotent (KAN) and rotation x positive diagonal x rotation (KAK).
 
 Left open: Householder clears a whole column at once, but many tables are mostly zeros already; how can a factorisation clear one entry at a time and leave the zeros alone?
 

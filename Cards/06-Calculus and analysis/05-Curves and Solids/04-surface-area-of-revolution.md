@@ -754,7 +754,7 @@ example : 48 * π * (1 / 500) = 12 * π / 125 := by ring
 
 - [Centre of mass](05-centre-of-mass-and-pappus.md): finds a shape's balance point and turns its circular path into a shortcut for spun volumes and areas.
 - [Surface integrals](../09-Vector%20Calculus/05-surface-integrals-and-flux.md): measures any curved sheet patch by patch, with the spin angle as one grid number.
-- Surface area, a planned card on the Differential geometry wing: area for any curved surface, not only one spun round an axis.
+- [Surface area](../../23-Differential%20geometry%20and%20Lie%20groups/02-Surfaces/03-surface-area-from-the-first-fundamental-form.md): area for any curved surface, not only one spun round an axis.
 
 Can a spun solid's volume or surface area be found from a single balance point without a fresh integral each time? Next on this shelf, [Centre of mass](05-centre-of-mass-and-pappus.md) answers that, while curved sheets with no axis at all wait for surface integrals.
 

@@ -655,6 +655,7 @@ example : (1 : ℤ) ^ 2 + 1 ^ 2 + (-1) ^ 2 + 3 ^ 2 = 12 ∧ (2 : ℤ) ^ 2 + (-2)
 - [Normal matrices and the polar form](11-normal-matrices-and-polar-decomposition.md): identifies the matrices whose Schur triangle has all zeros above the diagonal.
 - [Complex vectors and matrices](../../07-Complex%20analysis/01-Complex%20Numbers%20and%20the%20Plane/07-complex-vectors-and-matrices.md): complex dot products and unitary matrices in full.
 - [Computing e^A](../../16-Numerical%20analysis/04-Interpolation%20and%20Approximation/10-computing-the-matrix-exponential.md): scale down, use a ratio of two polynomials (a Padé approximation), square back up, and why eigenvectors are a trap.
+- [Engel's and Lie's theorems](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/01-engel-and-lie-theorems.md): a Lie algebra of nilpotent matrices can be made strictly upper triangular all at once, and over the complex numbers a solvable one upper triangular.
 
 The triangle's diagonal holds the roots of A's characteristic polynomial. What comes out when A itself is put into that polynomial? That is the next card's question.
 

@@ -743,6 +743,7 @@ On this shelf, [Wiener's lemma](02-wieners-lemma-and-invertible-filters.md) work
 
 - [States](04-states-representations-and-the-gns-construction.md): positive functionals on a C-star algebra, and the GNS construction that turns any C-star algebra into operators on a Hilbert space.
 - [Factors in outline](09-von-neumann-algebras-and-factors-in-outline.md): von Neumann algebras with a trivial centre, sorted by the sizes their projections can take.
+- [Unitary representations of a locally compact group](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/08-unitary-representations-and-group-c-star-algebras.md): continuous in the strong sense, built from positive-definite functions by GNS, and the same as representations of the group C*-algebra.
 
 Later on the shelf, [Schauder](05-schauder-fixed-point-theorem.md), [Krein-Milman](06-krein-milman-and-extreme-points.md), [The slope transform](07-legendre-fenchel-and-subgradients.md) and [Minimax](08-minimax-theorem-and-convex-duality.md) turn to fixed points and convexity.
 

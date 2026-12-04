@@ -950,6 +950,7 @@ end
 - [The uncertainty principle](../../20-Harmonic%20analysis/02-The%20Fourier%20Transform/07-uncertainty-principle.md): the full mathematical treatment, with the operators' domains handled properly and the sharper forms of the floor.
 - [Spin one-half](06-spin-and-two-state-systems.md): the 2 × 2 spin matrices for different axes, which do not commute, so the Robertson form in Step 4's fold gives them a floor that depends on the state.
 - [Symmetry and conservation](08-symmetry-and-conserved-quantities.md): commutators again, this time between an operator and the energy, deciding what is conserved.
+- [The Heisenberg group and Stone-von Neumann](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/11-heisenberg-group-and-stone-von-neumann.md): for each nonzero value of Planck's constant, position and momentum have exactly one irreducible unitary representation.
 
 This card leaves open how the floor bends when the particle is not on a line but on a ring or a sphere, where the position operator itself must change.
 

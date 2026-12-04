@@ -929,6 +929,7 @@ theorem sphere_jacobi_field (R α : ℝ) (hR : 0 < R) :
 - [Bochner's theorem](13-bochner-technique-and-vanishing-theorems.md): positive Ricci curvature leaves no room for harmonic loops.
 - [Bishop-Gromov](14-bishop-gromov-volume-comparison.md): a lower bound on Ricci curvature caps the volume of every ball.
 - [Lorentzian geometry](../07-Geometric%20Analysis%20and%20Physics/13-lorentzian-geometry-causality-and-singularities.md): light cones, an expanding universe, a spinning black hole, and why singularities are forced.
+- [CAT(0) spaces](../11-Geometric%20Group%20Theory/02-cat0-spaces-and-the-bruhat-tits-fixed-point-theorem.md): triangles at least as thin as flat ones, so shortest paths are unique and a finite group of isometries of a complete CAT(0) space fixes a point (Bruhat-Tits).
 
 This card bounds the drift along one path; whether a curvature bound also fixes the shape of the whole space is the question it leaves open.
 

@@ -757,7 +757,8 @@ example : (2 + 1) * (2 + 1) * (2 + 2 + 2) / 2 = 27 := by norm_num
 
 ## Where this goes next
 
-- Lie algebras in depth (planned): the full proof of Weyl's character formula, and weight multiplicities by Freudenthal's and Kostant's formulas.
+- [Weyl's character formula, proved](../09-Lie%20and%20Nonassociative%20Algebras/02-weyl-character-formula-proved.md): the full proof of Weyl's character formula, by integrating over the group.
+- [Weight multiplicities](../09-Lie%20and%20Nonassociative%20Algebras/03-weight-multiplicities-freudenthal-and-kostant.md): how many times each weight occurs, by Freudenthal's and Kostant's formulas.
 
 The theorem names and sizes every irreducible piece; it leaves open how many times a given weight occurs inside $`V(\lambda)`$, the multiplicity that made the gluon diagram's centre double.
 

@@ -905,6 +905,8 @@ end Globe
 - [Einstein equations](../07-Geometric%20Analysis%20and%20Physics/02-einstein-equations-in-outline.md): curved spacetime, where geodesics that stop in finite time mark singularities.
 - [Bishop-Gromov](14-bishop-gromov-volume-comparison.md): a lower bound on Ricci curvature caps the volume of every ball.
 - [Lorentzian geometry](../07-Geometric%20Analysis%20and%20Physics/13-lorentzian-geometry-causality-and-singularities.md): light cones, an expanding universe, a spinning black hole, and why singularities are forced.
+- [Length and geodesic spaces](../11-Geometric%20Group%20Theory/01-geodesic-and-length-spaces.md): distance as the length of the shortest path, and Hopf-Rinow for a complete, locally compact length space.
+- [Cayley graphs and quasi-isometry](../11-Geometric%20Group%20Theory/04-cayley-graphs-and-quasi-isometry.md): a finitely generated group drawn as a graph, and Svarc-Milnor: a group acting properly and cocompactly on a geodesic space looks like that space from far away.
 
 On a globe the cut locus is a single point, but on a slightly flattened Earth it is a short arc; how does the cut locus change shape as the curvature varies?
 

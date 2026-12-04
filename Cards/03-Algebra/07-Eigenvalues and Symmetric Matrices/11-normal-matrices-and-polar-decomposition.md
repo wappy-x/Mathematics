@@ -776,6 +776,7 @@ end NormalMatricesAndPolarDecomposition
 - [Bilinear forms](12-bilinear-forms-and-sylvesters-law.md): the next card on this shelf, on pairing two vectors through a matrix.
 - [Complex vectors and matrices](../../07-Complex%20analysis/01-Complex%20Numbers%20and%20the%20Plane/07-complex-vectors-and-matrices.md): the complex dot product in full, with Hermitian and unitary matrices at work.
 - [Polar decomposition](../../18-Functional%20analysis/03-Bounded%20Operators/11-polar-decomposition-and-partial-isometries.md): extends the turn-times-stretch split to bounded operators on infinite-dimensional spaces.
+- [Cartan and Iwasawa decompositions](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/06-cartan-and-iwasawa-decompositions.md): every real matrix of determinant 1 is rotation x positive diagonal x unipotent (KAN) and rotation x positive diagonal x rotation (KAK).
 
 Every card on this shelf so far treats a matrix as a map that moves vectors. What changes when a matrix instead pairs two vectors to give one number? That is the next card's question.
 
