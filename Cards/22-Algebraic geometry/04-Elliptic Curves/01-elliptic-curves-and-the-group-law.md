@@ -876,6 +876,7 @@ open GroupLawCard
 - [The curve mod p](05-reduction-mod-p-and-hasse.md): the same law on remainders, and how many points the curve has mod each prime.
 - [Mordell-Weil](06-mordell-weil-and-rank.md): why finitely many rational points generate all of them.
 - [Isogenies](11-isogenies-and-the-dual-isogeny.md): maps between elliptic curves that respect addition, and the dual that undoes them up to a multiple.
+- [Complete group varieties are commutative](../11-Algebraic%20Groups/04-complete-group-varieties-are-commutative.md): the rigidity lemma, and Chevalley's theorem splitting a connected group into a linear part and an abelian variety.
 
 This card leaves open which rational points the curve has: is every one of them a multiple of (3, 5)?
 

@@ -610,6 +610,9 @@ example : Nat.choose 56 7 = 231917400 ∧ 231917400 % 7 = 1 ∧ 8 % 7 = 1 := by 
 - [A_n is simple for n at least 5](13-simplicity-of-alternating-groups.md): counting look-alike classes to rule out any middle normal subgroup in the even shuffles.
 - [Composition series](14-composition-series-and-jordan-holder.md): breaking a finite group down step by step into pieces that cannot collapse further.
 - [Computing a Galois group](../../21-Algebraic%20and%20analytic%20number%20theory/05-Fields%20and%20Galois%20Theory/06-computing-a-galois-group.md): using S4's three size-8 tile subgroups as root-shuffle groups (Galois groups) of degree-four equations.
+- [p-groups and nilpotent groups](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/01-p-groups-nilpotent-groups-and-the-frattini-subgroup.md): a finite group of prime-power order is nilpotent, and its Frattini quotient counts the generators it needs.
+- [Hall subgroups and Schur-Zassenhaus](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/02-hall-subgroups-and-schur-zassenhaus.md): a normal subgroup of a finite group whose order is coprime to its index has a complement, and a finite solvable group has subgroups of every such order.
+- [Transfer](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/03-transfer-and-burnsides-normal-complement-theorem.md): multiplying coset representatives gives a homomorphism from a finite group to an abelian quotient of a subgroup, and Burnside's test for a normal p-complement.
 
 The rules count Sylow subgroups but do not say how they fit together when a count is above 1, as for the 7 size-3 subgroups at order 21. That is the next card, [Semidirect products](12-semidirect-products.md).
 

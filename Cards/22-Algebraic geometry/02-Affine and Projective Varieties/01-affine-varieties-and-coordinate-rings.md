@@ -946,6 +946,7 @@ open AffineVarietiesCard
 - [Sheaves](../05-Cohomology%20and%20the%20Hodge%20Conjecture/01-sheaves-in-outline.md): functions defined only on part of a variety, glued together; the coordinate ring is what they give on the whole variety.
 - [Maps between varieties](05-regular-and-rational-maps.md): a polynomial map between varieties pulls functions back, so it is a ring map between coordinate rings running the other way.
 - [Dimension and tangent space](07-dimension-and-tangent-spaces.md): the count $`(d+1)^2`$ grows like $`d^2`$, and that power 2 is the cone's dimension.
+- [Linear algebraic groups](../11-Algebraic%20Groups/01-linear-algebraic-groups.md): groups cut out by polynomial equations in matrices, and why every affine one over a field sits inside some GL_n.
 
 The question this card leaves open: when a variety is a union of pieces, such as the two crossing lines $`x^2 = y^2`$ in the plane, how does its coordinate ring record the split?
 

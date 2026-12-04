@@ -793,6 +793,7 @@ example : (Finset.univ.filter
 - [Curves for keys](../04-Elliptic%20Curves/09-elliptic-curve-cryptography-and-schoof.md): counting points when p is too large to search.
 - [The Weil pairing](../04-Elliptic%20Curves/13-weil-pairing.md): a pairing on the Jacobian's torsion, built from functions with given divisors.
 - [Line bundles and divisors](../05-Cohomology%20and%20the%20Hodge%20Conjecture/06-line-bundles-and-divisor-classes.md): Pic(X) on any variety, with Pic⁰ as one piece.
+- [Complete group varieties are commutative](../11-Algebraic%20Groups/04-complete-group-varieties-are-commutative.md): the rigidity lemma, and Chevalley's theorem splitting a connected group into a linear part and an abelian variety.
 
 This card counts and adds classes on one curve; it leaves open which g-dimensional complex tori are Jacobians at all, and how to count $`\#\mathrm{Jac}(\mathbb{F}_p)`$ when p has 80 digits and no search can reach it.
 

@@ -1466,6 +1466,8 @@ example : (1 + 0, 1 + 1 + 0, 0 + 0 + 1) = ((1 : ℕ), (2 : ℕ), (1 : ℕ)) := b
 - [Eilenberg-Steenrod axioms](10-eilenberg-steenrod-axioms.md): five rules that force every homology theory to agree on cell complexes.
 - [Tor](../../22-Algebraic%20geometry/07-Exact%20Sequences%2C%20Ext%20and%20Tor/04-free-resolutions-and-tor.md): resolve one module by free ones, tensor, and measure the exactness that was lost.
 - [Structure of locally compact abelian groups](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/03-structure-of-locally-compact-abelian-groups.md): closed subgroups of R^n are R^a x Z^b, and a compactly generated one is R^a x Z^b x a compact group.
+- [Divisible abelian groups](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/07-divisible-abelian-groups.md): each one is a direct sum of copies of Q and of Prufer groups, and it splits off from any abelian group that contains it.
+- [Torsion-free abelian groups](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/08-torsion-free-abelian-groups-and-baer-specker.md): rank-one groups are classified by their types, and the group of all integer sequences is not free.
 
 The 2-triangle model and the 9-corner triangulation gave the same groups here, but this card computed only two cuttings; why every cutting must agree is the question it leaves open.
 

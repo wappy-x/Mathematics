@@ -383,6 +383,8 @@ example : Nat.factorial 4 = 24 ∧ 24 / 3 = 8 := by decide
 - [Compactness with no distances, and Tychonoff](../../17-Topology/02-Topological%20Spaces/06-compactness-and-tychonoff.md): Zorn's lemma at work on families of sets.
 - [Stone-Cech compactification](../../17-Topology/02-Topological%20Spaces/12-stone-cech-compactification.md): extending a space that continuous functions separate into one biggest compact space, built with Zorn's lemma.
 - [Godel's completeness theorem](../../24-Computability%20and%20complexity/02-Computability%20and%20Logic/12-godels-completeness-theorem.md): in first-order logic, every statement true in every model (setting fitting the rules) has a formal proof.
+- [Divisible abelian groups](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/07-divisible-abelian-groups.md): each one is a direct sum of copies of Q and of Prufer groups, and it splits off from any abelian group that contains it.
+- [Torsion-free abelian groups](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/08-torsion-free-abelian-groups-and-baer-specker.md): rank-one groups are classified by their types, and the group of all integer sequences is not free.
 
 Left open: which theorems need full choice, and which need only a weaker form?
 

@@ -853,6 +853,7 @@ example : 2 ^ 8 - 1 = 255 := by norm_num
 - [Infinite Galois theory](12-infinite-galois-theory-and-the-krull-topology.md): the symmetries of all algebraic numbers at once, and why only closed subgroups count.
 - [Cubic reciprocity](../06-Algebraic%20Numbers/12-cubic-reciprocity-and-jacobi-sums.md): Jacobi sums, primes in the Eisenstein integers, and when 2 is a cube.
 - [Decomposition and inertia groups](../09-Local%20Fields%20and%20Class%20Field%20Theory/02-decomposition-and-inertia-groups.md): how one prime's splitting sits inside the Galois group.
+- [Finite simple groups in outline](../10-Finite%20and%20Abelian%20Groups%20in%20Depth/06-finite-simple-groups-in-outline.md): cyclic, alternating, Lie type and 26 sporadic, with Iwasawa's proof that PSL(2, q) is simple for q at least 4.
 
 Step 7 proves an irreducible polynomial of every degree exists, but whether a method with no random choices can always find one in time polynomial in the degree and in the number of digits of p is open as of 2026-11-15, known only when p is small or if GRH, the generalized Riemann hypothesis, holds.
 

@@ -475,6 +475,7 @@ example : [1, 0, 3, 5, 5].map (fun d => (d + 1) % 10) = [2, 1, 4, 6, 6] := by de
 - [Comparing infinities](04-comparing-infinities.md): fits-both-ways means equal size; every set is smaller than its collection of subsets.
 - [Cardinal arithmetic](09-cardinal-arithmetic.md): adding and multiplying infinite sizes, where countable stays countable and powers reach the real line.
 - [Compactness and Lowenheim-Skolem](../../24-Computability%20and%20complexity/02-Computability%20and%20Logic/13-compactness-and-lowenheim-skolem.md): a list of first-order rules holds somewhere if every finite part does, and none can fix an infinite size.
+- [Torsion-free abelian groups](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/08-torsion-free-abelian-groups-and-baer-specker.md): rank-one groups are classified by their types, and the group of all integer sequences is not free.
 
 Left open: is there an infinity between the counting numbers and the reals?
 

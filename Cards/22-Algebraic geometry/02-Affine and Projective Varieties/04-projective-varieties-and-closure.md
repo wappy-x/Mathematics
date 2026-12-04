@@ -983,6 +983,8 @@ end ProjectiveClosure
 - [Smooth and singular points](08-smooth-and-singular-points.md): checking every point of the closure, the ones at infinity included, chart by chart.
 - [Proj](../06-Schemes%20and%20Modern%20Language/10-proj-of-a-graded-ring.md): building projective schemes from graded rings, the way Spec builds affine ones.
 - [The 27 lines on a cubic surface](../09-Intersection%20Theory%20and%20Surfaces/04-twenty-seven-lines-on-a-cubic-surface.md): the plane blown up at six points, with every line accounted for.
+- [Complete group varieties are commutative](../11-Algebraic%20Groups/04-complete-group-varieties-are-commutative.md): the rigidity lemma, and Chevalley's theorem splitting a connected group into a linear part and an abelian variety.
+- [Borel subgroups](../11-Algebraic%20Groups/07-borel-subgroups-and-the-flag-variety.md): a connected solvable matrix group can be put in upper triangular form, and the maximal ones are all conjugate with a projective quotient, the flag variety.
 
 This card finds the points a curve gains at infinity; how to map one projective variety to another, and when two of them are the same, is the open question.
 

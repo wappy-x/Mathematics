@@ -652,6 +652,9 @@ example : (!![2, 2, 2, 2; 2, 2, 2, 2; 2, 2, 2, 2; 2, 2, 2, 2] : Matrix (Fin 4) (
 - [Representations of sl(2)](../../23-Differential%20geometry%20and%20Lie%20groups/08-Roots%2C%20Weights%20and%20Representations/01-representations-of-sl2.md): finite-dimensional representations of a key symmetry split into stepped eigenvalue ladders rising by two.
 - [Group cohomology](../../22-Algebraic%20geometry/10-Derived%20Functors%20and%20Derived%20Categories/11-group-cohomology-and-the-bar-resolution.md): Ext over the group ring, computed by the bar resolution, and periodic for a finite cyclic group.
 - [Group homology and the Schur multiplier](../../22-Algebraic%20geometry/10-Derived%20Functors%20and%20Derived%20Categories/13-group-homology-and-the-schur-multiplier.md): H_1 is the abelianisation, and H_2 is computed from a presentation by Hopf's formula.
+- [Reductive groups and invariant theory](../../22-Algebraic%20geometry/11-Algebraic%20Groups/10-reductive-groups-and-invariant-theory.md): in characteristic 0 every representation of a reductive group splits, so its invariant rings are finitely generated and its closed orbits are told apart by invariants.
+- [Modules over a noncommutative ring](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/01-bimodules-and-tensor-products-over-noncommutative-rings.md): left and right are different, bimodules carry both, and a right module tensored with a left one gives an abelian group.
+- [Semisimple rings and Artin-Wedderburn](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/03-semisimple-rings-and-artin-wedderburn.md): a ring over which every module splits into simple pieces is a finite product of matrix rings over division rings.
 
 This card shows a split exists, but not how many different irreducible pieces a group has, or whether the split is unique.
 

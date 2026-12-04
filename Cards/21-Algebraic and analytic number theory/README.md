@@ -6,7 +6,7 @@
 
 Prove the prime number theorem with an error term, state the Riemann hypothesis precisely and say exactly what is proved around it, follow Dirichlet's theorem and the sieve results, and do Galois theory. Compute in a ring of algebraic integers and read the statements of Fermat, Birch-Swinnerton-Dyer and abc as mathematics rather than folklore.
 
-9 shelves · **95 of 95 cards ready to read**
+10 shelves · **105 of 105 cards ready to read**
 
 Click a shelf to jump to its cards, then click a card's title to read it.
 
@@ -21,6 +21,7 @@ Click a shelf to jump to its cards, then click a card's title to read it.
 | [07 · Diophantine and Modular](#s07) | 15 |
 | [08 · Additive Combinatorics and Probabilistic Number Theory](#s08) | 11 |
 | [09 · Local Fields and Class Field Theory](#s09) | 6 |
+| [10 · Finite and Abelian Groups in Depth](#s10) | 10 |
 
 <a name="s01"></a>
 
@@ -195,6 +196,25 @@ Click a shelf to jump to its cards, then click a card's title to read it.
 4. [Kronecker-Weber: every abelian extension of Q sits inside a cyclotomic field](09-Local%20Fields%20and%20Class%20Field%20Theory/04-kronecker-weber-theorem.md)
 5. [Artin reciprocity: a prime's Frobenius depends only on its ideal class, and the Hilbert class field](09-Local%20Fields%20and%20Class%20Field%20Theory/05-artin-reciprocity-and-the-hilbert-class-field.md)
 6. [Adeles and ideles: every completion of Q at once, and class field theory in a single group](09-Local%20Fields%20and%20Class%20Field%20Theory/06-adeles-and-ideles.md)
+
+[↑ Back to the shelves](#top)
+
+<a name="s10"></a>
+
+## 10 · Finite and Abelian Groups in Depth · 10 cards
+
+*Finite groups beyond Sylow: p-groups and nilpotence, Hall subgroups and transfer, primitive permutation groups and the Schreier-Sims algorithm, the simple groups in outline, then abelian groups that are not finite and what random elements do*
+
+1. [p-groups and nilpotent groups: a finite group of prime-power order is nilpotent, and its Frattini quotient counts the generators it needs](10-Finite%20and%20Abelian%20Groups%20in%20Depth/01-p-groups-nilpotent-groups-and-the-frattini-subgroup.md)
+2. [Hall subgroups and Schur-Zassenhaus: a normal subgroup of a finite group whose order is coprime to its index has a complement, and a finite solvable group has subgroups of every such order](10-Finite%20and%20Abelian%20Groups%20in%20Depth/02-hall-subgroups-and-schur-zassenhaus.md)
+3. [Transfer: multiplying coset representatives gives a homomorphism from a finite group to an abelian quotient of a subgroup, and Burnside's test for a normal p-complement](10-Finite%20and%20Abelian%20Groups%20in%20Depth/03-transfer-and-burnsides-normal-complement-theorem.md)
+4. [Primitive permutation groups: a transitive group that keeps no nontrivial system of blocks, and Jordan's theorem that a primitive group with a 3-cycle contains A_n](10-Finite%20and%20Abelian%20Groups%20in%20Depth/04-primitive-permutation-groups-and-blocks.md)
+5. [The Schreier-Sims algorithm: the order of a permutation group from its generators, by a chain of point stabilisers](10-Finite%20and%20Abelian%20Groups%20in%20Depth/05-schreier-sims-algorithm.md)
+6. [Finite simple groups in outline: cyclic, alternating, Lie type and 26 sporadic, with Iwasawa's proof that PSL(2, q) is simple for q at least 4](10-Finite%20and%20Abelian%20Groups%20in%20Depth/06-finite-simple-groups-in-outline.md)
+7. [Divisible abelian groups: each one is a direct sum of copies of Q and of Prufer groups, and it splits off from any abelian group that contains it](10-Finite%20and%20Abelian%20Groups%20in%20Depth/07-divisible-abelian-groups.md)
+8. [Torsion-free abelian groups: rank-one groups are classified by their types, and the group of all integer sequences is not free](10-Finite%20and%20Abelian%20Groups%20in%20Depth/08-torsion-free-abelian-groups-and-baer-specker.md)
+9. [Commuting probability and random generation: two random elements of a finite nonabelian group commute with probability at most 5/8, and two random permutations generate A_n or S_n with probability tending to 1](10-Finite%20and%20Abelian%20Groups%20in%20Depth/09-commuting-probability-and-random-generation.md)
+10. [Product-free sets and quasirandom groups: the cyclic group of order n has a sum-free set of about n/3 members, but in PSL(2, p) every product-free set is a vanishing fraction of the group](10-Finite%20and%20Abelian%20Groups%20in%20Depth/10-product-free-sets-and-quasirandom-groups.md)
 
 [↑ Back to the shelves](#top)
 

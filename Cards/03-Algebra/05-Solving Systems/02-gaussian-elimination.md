@@ -757,6 +757,7 @@ example : transvection (2 : Fin 3) 1 (-1 : ℚ) *ᵥ (transvection 2 0 (-(3/2)) 
 - [The persistence algorithm](../../17-Topology/06-Topological%20Data%20Analysis/03-the-persistence-algorithm.md): running elimination on a growing shape to see which holes last across scales.
 - [Smith normal form](../../22-Algebraic%20geometry/06-Schemes%20and%20Modern%20Language/06-smith-normal-form-and-canonical-forms.md), in Algebraic geometry: one standard diagonal that every whole-number matrix reduces to.
 - [Cramer's rule](06-cramers-rule-and-the-adjugate.md): an exact formula for each unknown of a square system with nonzero determinant, using determinants instead of row moves.
+- [The Weyl group and the Bruhat decomposition](../../22-Algebraic%20geometry/11-Algebraic%20Groups/08-weyl-group-and-bruhat-decomposition.md): GL_n over a field is the disjoint union of the double cosets B w B, one for each permutation matrix w.
 
 The staircase is thrown away once these days are answered; keeping the moves, so tomorrow's takings cost one multiplication, is [The inverse matrix](03-inverse-matrix.md).
 

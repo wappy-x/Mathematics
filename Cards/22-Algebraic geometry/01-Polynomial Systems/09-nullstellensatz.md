@@ -830,6 +830,7 @@ The other cards on this shelf supply the language and the tools: [Ideals and var
 
 - [Affine varieties](../02-Affine%20and%20Projective%20Varieties/01-affine-varieties-and-coordinate-rings.md): the dictionary in use. A variety's ring of polynomial functions is the polynomial ring collapsed by its radical ideal.
 - [Sums of squares and the Positivstellensatz](11-sums-of-squares-and-the-positivstellensatz.md): certificates that a polynomial is never negative, or that a system has no real point.
+- [Reductive groups and invariant theory](../11-Algebraic%20Groups/10-reductive-groups-and-invariant-theory.md): in characteristic 0 every representation of a reductive group splits, so its invariant rings are finitely generated and its closed orbits are told apart by invariants.
 
 The question this card leaves open: the dictionary matches shapes to radical ideals, so what extra geometry, such as the touching in system 2, do the non-radical ideals record?
 

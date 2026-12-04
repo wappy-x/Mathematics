@@ -516,6 +516,8 @@ example : ((Finset.univ : Finset (ZMod 9)).filter (fun a => a ≠ 0 ∧ ∃ b, a
 - [Affine varieties](../../22-Algebraic%20geometry/02-Affine%20and%20Projective%20Varieties/01-affine-varieties-and-coordinate-rings.md): that quotient ring as functions on a shape.
 - [The spectrum of a ring](../../22-Algebraic%20geometry/06-Schemes%20and%20Modern%20Language/02-spectrum-of-a-ring-and-schemes.md): prime ideals gathered into a geometric space, turning any commutative ring into geometry.
 - [Two algebra questions](../../25-Frontier/05-Analysis%20and%20Dynamics/05-sofic-groups-and-kothe.md): one-sided absorbing sets, and groups approximated by finite shuffles ("sofic"); both have unrefereed 2026 "no" claims.
+- [Two-sided ideals and simple rings](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/02-two-sided-ideals-simple-rings-and-primitive-ideals.md): a matrix ring over a field has no ideals but 0 and itself, and primitive ideals are the annihilators of simple modules.
+- [Noetherian rings without commutativity](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/11-noetherian-rings-and-hopkins-levitzki.md): left and right chain conditions differ, and a left Artinian ring is always left Noetherian (Hopkins-Levitzki).
 
 This collapse kept addition and multiplication and lost division. Which ideals leave a world where division works? The next card.
 

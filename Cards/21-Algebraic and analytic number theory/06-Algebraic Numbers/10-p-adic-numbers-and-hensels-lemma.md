@@ -838,6 +838,8 @@ See also [Splitting and ramification](08-splitting-and-ramification.md), earlier
 - [Exact functors](../../22-Algebraic%20geometry/10-Derived%20Functors%20and%20Derived%20Categories/02-exact-functors-limits-and-the-embedding-theorem.md): which constructions keep exact sequences, why left adjoints keep cokernels, and the embedding that licenses diagram chases.
 - [Topological groups](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/01-topological-groups.md): a group whose multiplication and inverse are continuous, where every open subgroup is also closed and the identity's connected piece is a normal subgroup.
 - [Arithmetic groups](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/15-arithmetic-groups-and-congruence-subgroups.md): SL(n, Z) is a lattice in SL(n, R), the congruence subgroup Gamma(N) has index N^3 x product over p | N of (1 - 1/p^2) in SL(2, Z), and Margulis's arithmeticity theorem (stated).
+- [Divisible abelian groups](../10-Finite%20and%20Abelian%20Groups%20in%20Depth/07-divisible-abelian-groups.md): each one is a direct sum of copies of Q and of Prufer groups, and it splits off from any abelian group that contains it.
+- [Semiperfect rings and projective covers](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/10-semiperfect-rings-and-projective-covers.md): rings in which idempotents lift modulo the Jacobson radical, so every finitely generated module has a smallest projective mapping onto it.
 
 The lemma lifts a root once it exists mod $`p`$, but it leaves open which $`p`$ give a starting root, a question about primes that the splitting laws answer.
 

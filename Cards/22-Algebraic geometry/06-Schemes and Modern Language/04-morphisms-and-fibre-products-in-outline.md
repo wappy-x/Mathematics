@@ -725,6 +725,7 @@ example : (-432 : ℤ) * (-2) ^ 2 = -1728 := by norm_num
 - [Pullbacks and pushouts](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/05-pullbacks-pushouts-and-gluing.md): the fibre product as a universal property in any category.
 - [Separated and proper](12-separated-and-proper-morphisms.md): no doubled points, and nothing escapes to infinity.
 - [Flat, smooth and etale](../08-Sheaf%20Cohomology%20and%20Differentials/03-flat-smooth-and-etale-morphisms.md): families without jumps, and maps that look locally like isomorphisms.
+- [Group schemes](../11-Algebraic%20Groups/02-group-schemes-and-the-functor-of-points.md): a group-valued functor on rings, and why mu_p over a field of characteristic p has one point yet is not the trivial group.
 
 The question this card leaves open: which families hold together, so that degree and arithmetic genus stay constant even where one fibre turns singular? That is the question of flat families (Hartshorne III.9; [Flat, smooth and etale](../08-Sheaf%20Cohomology%20and%20Differentials/03-flat-smooth-and-etale-morphisms.md)). This family is flat, yet its fibre over 0 is a cusp and its counts over $`\mathbb{F}_7`$ vary.
 

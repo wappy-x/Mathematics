@@ -777,6 +777,7 @@ example : (2 + 1) * 3 = 9 ∧ 2 * (2 + 2) = 8 := by decide
 - [Equivalence of categories](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/10-equivalence-of-categories.md): the precise meaning of "the same category" used in Serre's theorem.
 - [Adjunctions](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/06-adjunctions.md): for all graded modules, not only finitely generated ones, $`\Gamma_*`$ summed over every twist $`n \in \mathbb{Z}`$ is the right adjoint of $`T`$ (arrows from $`T(M)`$ to a sheaf $`\mathcal{F}`$ match module maps from M to $`\Gamma_*(\mathcal{F})`$ one for one), which is why each sheaf has a best module behind it.
 - [Universal properties](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/04-universal-properties-limits-and-colimits.md): the general form of Step 4, an object fixed by the arrows out of it.
+- [Morita equivalence](../12-Noncommutative%20Rings/05-morita-equivalence.md): a ring and its n by n matrix ring have the same modules, and every such equivalence comes from a finitely generated projective generator.
 
 Serre's theorem matches sheaves with modules up to torsion; which homological questions about sheaves, such as their cohomology, can then be asked and answered on the module side?
 

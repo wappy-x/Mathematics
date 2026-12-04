@@ -955,6 +955,7 @@ example : ((0 : ZMod 3) ^ 2 = 2 ^ 3 - 2 ∧ 2 * (0 : ZMod 3) = 0 ∧ 3 * (2 : ZM
 - [Isogenies](11-isogenies-and-the-dual-isogeny.md): maps between elliptic curves that respect addition, and the dual that undoes them up to a multiple.
 - [Complex multiplication](12-complex-multiplication.md): curves with extra symmetries, and point counts read from p = a^2 + b^2.
 - [The Weil conjectures](../08-Sheaf%20Cohomology%20and%20Differentials/07-weil-conjectures-and-etale-cohomology.md): point counts over every F_(q^n) packed into one rational function, explained by etale cohomology.
+- [Complete group varieties are commutative](../11-Algebraic%20Groups/04-complete-group-varieties-are-commutative.md): the rigidity lemma, and Chevalley's theorem splitting a connected group into a linear part and an abelian variety.
 
 The traces $`a_p`$ zigzag inside Hasse's window with no visible pattern; how they are spread across it, prime after prime, this card leaves open.
 

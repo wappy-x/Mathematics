@@ -1179,6 +1179,8 @@ example : Matrix.det !![(3 : ℤ), 4, 5; 4, 3, 5; -3, 4, 5] = -30 := by
 - [Tangent space and differential](../../23-Differential%20geometry%20and%20Lie%20groups/03-Manifolds/03-tangent-spaces-and-differentials.md): the tangent space of a smooth manifold and the derivative of a map between tangent spaces.
 - [Nakayama's lemma](../07-Exact%20Sequences%2C%20Ext%20and%20Tor/03-nakayamas-lemma.md): over a local ring, generators can be checked modulo the maximal ideal.
 - [Kahler differentials](../08-Sheaf%20Cohomology%20and%20Differentials/01-kahler-differentials.md): derivatives built from algebra alone.
+- [The Lie algebra of an algebraic group](../11-Algebraic%20Groups/03-lie-algebra-of-an-algebraic-group.md): tangent vectors at the identity found with dual numbers, so the Lie algebra of SL_n is the matrices of trace zero.
+- [Gelfand-Kirillov dimension](../12-Noncommutative%20Rings/13-gelfand-kirillov-dimension.md): measuring a finitely generated algebra over a field by how fast its words grow, so a polynomial ring in n variables has dimension n.
 
 The question this card leaves open: the apex has one extra tangent direction, but how bad is it, and can a change of the variety smooth it away?
 

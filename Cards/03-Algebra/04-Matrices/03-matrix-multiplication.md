@@ -539,6 +539,8 @@ example : vecMulVec (fun i => (recipe * schedule) i 1) (fun j => month 1 j) = !!
 - [Tensor products](../11-Duals%2C%20Quotients%20and%20Tensors/03-tensor-products.md): two spaces paired into a bigger one, where two matrices multiply block by block and order matters again.
 - [Two-ports](../../13-Engineering%20mathematics/06-Circuits%20and%20Electromagnetism/13-two-port-networks-and-s-parameters.md): four numbers describe a box with an input and an output, and two boxes in a chain multiply their matrices.
 - [Attention](../../14-Applied%20and%20computational/09-Deep%20Networks/04-attention-and-transformers.md): one matrix product scores every word against every other, and a second mixes their values using weights that add to 1.
+- [Linear algebraic groups](../../22-Algebraic%20geometry/11-Algebraic%20Groups/01-linear-algebraic-groups.md): groups cut out by polynomial equations in matrices, and why every affine one over a field sits inside some GL_n.
+- [The Lie algebra of an algebraic group](../../22-Algebraic%20geometry/11-Algebraic%20Groups/03-lie-algebra-of-an-algebraic-group.md): tangent vectors at the identity found with dual numbers, so the Lie algebra of SL_n is the matrices of trace zero.
 
 This card got row-by-column from chaining two tables. Why every rule that keeps lines straight and evenly spaced, with the origin fixed, is a table at all, and why chaining two such rules forces this product, is the next card: [Linear maps](04-linear-maps-as-matrices.md).
 

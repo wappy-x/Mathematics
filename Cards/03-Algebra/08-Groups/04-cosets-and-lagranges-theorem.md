@@ -510,6 +510,7 @@ example : 2 ^ 12 % 12 = 4 := by norm_num
 - [Hecke operators](../../21-Algebraic%20and%20analytic%20number%20theory/07-Diophantine%20and%20Modular/11-hecke-operators-and-eigenforms.md): the index of a subgroup of matrices, and the matrices of determinant n split into cosets, one sum per block.
 - [Small doubling](../../21-Algebraic%20and%20analytic%20number%20theory/08-Additive%20Combinatorics%20and%20Probabilistic%20Number%20Theory/10-plunnecke-ruzsa-and-freiman.md): a subgroup is a set that does not grow when added to itself, and sets that barely grow sit inside a few of its slid copies.
 - [Topological groups](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/01-topological-groups.md): a group whose multiplication and inverse are continuous, where every open subgroup is also closed and the identity's connected piece is a normal subgroup.
+- [The Schreier-Sims algorithm](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/05-schreier-sims-algorithm.md): the order of a permutation group from its generators, by a chain of point stabilisers.
 
 The blocks are so far a list of sets with no way to combine two of them. The next card, [Homomorphisms and isomorphisms](05-homomorphisms-and-isomorphisms.md), meets them as the sets a map sends to one value. When they form a group of their own is [Normal subgroups and quotient groups](06-normal-subgroups-and-quotient-groups.md).
 

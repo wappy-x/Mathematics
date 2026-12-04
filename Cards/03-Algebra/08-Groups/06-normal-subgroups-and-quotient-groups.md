@@ -524,6 +524,8 @@ example : (24 : ℕ) / 2 = 12 := by norm_num
 - [Direct sums and quotient spaces](../11-Duals%2C%20Quotients%20and%20Tensors/01-direct-sums-and-quotient-spaces.md): split a space into independent pieces, or blur a subspace to a point and count what is left.
 - [Decomposition and inertia groups](../../21-Algebraic%20and%20analytic%20number%20theory/09-Local%20Fields%20and%20Class%20Field%20Theory/02-decomposition-and-inertia-groups.md): how a prime number's splitting appears as normal subgroups and quotients inside a root-shuffle group.
 - [Group extensions](../../22-Algebraic%20geometry/10-Derived%20Functors%20and%20Derived%20Categories/12-group-extensions-and-second-cohomology.md): when the normal subgroup is abelian, the ways to build a group from it and a quotient are counted by H^2.
+- [Transfer](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/03-transfer-and-burnsides-normal-complement-theorem.md): multiplying coset representatives gives a homomorphism from a finite group to an abelian quotient of a subgroup, and Burnside's test for a normal p-complement.
+- [Divisible abelian groups](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/07-divisible-abelian-groups.md): each one is a direct sum of copies of Q and of Prufer groups, and it splits off from any abelian group that contains it.
 
 Collapsing breaks a group down; the next card, [Direct products](07-direct-products.md), goes the other way and builds one up from parts. Both collapses here run on one operation. What a subgroup must satisfy when a second operation appears is [Ideals and quotient rings](../09-Rings%20and%20Fields/04-ideals-and-quotient-rings.md).
 

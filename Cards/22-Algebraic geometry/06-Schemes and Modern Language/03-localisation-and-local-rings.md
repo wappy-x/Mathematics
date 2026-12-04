@@ -765,6 +765,9 @@ example : (3 : ℕ) ^ 3 = 27 ∧ (3 : ℕ) ^ 2 * 3 ^ 1 = 27 := by norm_num
 - [Nakayama's lemma](../07-Exact%20Sequences%2C%20Ext%20and%20Tor/03-nakayamas-lemma.md): over a local ring, generators can be checked modulo the maximal ideal.
 - [Kahler differentials](../08-Sheaf%20Cohomology%20and%20Differentials/01-kahler-differentials.md): derivatives built from algebra alone.
 - [Derived categories](../10-Derived%20Functors%20and%20Derived%20Categories/09-derived-categories.md): complexes with quasi-isomorphisms made invertible, where Ext becomes an ordinary Hom.
+- [The Jacobson radical](../12-Noncommutative%20Rings/07-jacobson-radical.md): the elements that every simple module ignores, why it is nilpotent for an Artinian ring, and Nakayama's lemma without commutativity.
+- [Local rings and Krull-Schmidt](../12-Noncommutative%20Rings/09-noncommutative-local-rings-and-krull-schmidt.md): a module of finite length splits into indecomposable pieces that are unique up to order, because each piece has a local endomorphism ring.
+- [Ore localisation and Goldie's theorem](../12-Noncommutative%20Rings/12-ore-localisation-and-goldies-theorem.md): when a noncommutative ring can be given fractions, and why a semiprime left Noetherian ring has a semisimple ring of fractions.
 
 Every nonzero ideal of $`\mathbb{Q}[x]_{\mathfrak{m}}`$ is a power of one element; which local rings of curves and surfaces keep that property, and which fail at a singular point, is the question this card leaves open.
 

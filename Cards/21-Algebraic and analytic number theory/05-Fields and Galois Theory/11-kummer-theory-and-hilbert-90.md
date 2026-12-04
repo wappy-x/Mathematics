@@ -982,6 +982,7 @@ example : ∀ x c : ZMod 3, (x - c) ^ 3 = x ^ 3 - c := by decide
 - [Two squares](../07-Diophantine%20and%20Modular/02-sums-of-squares-and-gaussian-integers.md): the norm $`u^2 + v^2`$ of $`\mathbb{Q}(i)`$, factored prime by prime.
 - [Fermat's last theorem](../07-Diophantine%20and%20Modular/04-fermats-last-theorem-history-and-descent.md): the cyclotomic setting where Kummer first used these ideas.
 - [Group cohomology](../../22-Algebraic%20geometry/10-Derived%20Functors%20and%20Derived%20Categories/11-group-cohomology-and-the-bar-resolution.md): Ext over the group ring, computed by the bar resolution, and periodic for a finite cyclic group.
+- [Central simple algebras and the Brauer group](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/06-central-simple-algebras-and-the-brauer-group.md): algebras that become matrix rings over a larger field, multiplied by tensor product, with Br(R) = Z/2 and Br(F_q) = 0.
 
 The card describes one cyclic extension at a time; it leaves open how to list all abelian extensions of a field such as $`\mathbb{Q}`$ that lacks the roots of 1.
 

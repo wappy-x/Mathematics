@@ -519,6 +519,8 @@ example : IsPrimePow 4 ∧ ¬ IsPrimePow 6 ∧ ¬ IsPrimePow 10 := by decide
 - [Secret sharing](../../14-Applied%20and%20computational/04-Cryptography/12-shamir-secret-sharing.md): hide a number in a polynomial, and any k shares bring it back.
 - [The Jacobian](../../22-Algebraic%20geometry/03-Plane%20Curves/11-jacobians-and-abel-jacobi.md): turning combinations of points on a curve into a smooth geometric group.
 - [Kloosterman sums](../../21-Algebraic%20and%20analytic%20number%20theory/03-Characters%20and%20L-functions/11-kloosterman-sums.md): wave sums from a prime clock's numbers and reciprocals, and why they stay small.
+- [Finite simple groups in outline](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/06-finite-simple-groups-in-outline.md): cyclic, alternating, Lie type and 26 sporadic, with Iwasawa's proof that PSL(2, q) is simple for q at least 4.
+- [Division rings](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/04-division-rings-wedderburn-and-frobenius.md): Wedderburn's little theorem that every finite one is a field, and Frobenius's theorem that over the reals only R, C and the quaternions occur.
 
 Degree two over GF(2) was easy by hand. Whether an irreducible polynomial of every degree exists is settled in wing 21's [Finite fields](../../21-Algebraic%20and%20analytic%20number%20theory/05-Fields%20and%20Galois%20Theory/09-finite-fields-and-frobenius.md): it does. The next shelf turns to the opposite world: over the complex numbers, does any polynomial above degree one stay unfactored? [The fundamental theorem of algebra](../10-For%20the%20Curious/01-fundamental-theorem-of-algebra.md) answers no.
 

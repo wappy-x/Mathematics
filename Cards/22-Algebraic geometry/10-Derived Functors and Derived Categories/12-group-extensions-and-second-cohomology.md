@@ -1486,8 +1486,9 @@ example : (Finset.univ.image (fun a : ZMod 3 =>
 - [The Grothendieck spectral sequence](14-grothendieck-spectral-sequence-and-lyndon-hochschild-serre.md): the cohomology of E computed from that of A and G, with the extension class appearing as a differential.
 - [Rotation group](../../23-Differential%20geometry%20and%20Lie%20groups/06-Lie%20Groups/04-rotations-so3-and-quaternions.md): the turns of space and the quaternions, where the Q8 class lives inside a continuous group.
 - [Lie's theorems](../../23-Differential%20geometry%20and%20Lie%20groups/06-Lie%20Groups/11-lies-theorems-and-covering-groups.md): covering groups, the continuous version of central extensions.
-- Schur–Zassenhaus in full (planned, wing 21, Finite Groups in Depth): the case where the normal subgroup is not abelian.
+- [Hall subgroups and Schur-Zassenhaus](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/02-hall-subgroups-and-schur-zassenhaus.md): Schur–Zassenhaus in full, including the case where the normal subgroup is not abelian.
 - [Lie algebra cohomology](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/04-lie-algebra-cohomology-and-whitehead-lemmas.md): H^1 counts derivations that are not brackets, H^2 counts central extensions, and over the complex numbers both vanish for a semisimple algebra.
+- [Central simple algebras and the Brauer group](../12-Noncommutative%20Rings/06-central-simple-algebras-and-the-brauer-group.md): algebras that become matrix rings over a larger field, multiplied by tensor product, with Br(R) = Z/2 and Br(F_q) = 0.
 
 Open: when A is not abelian, there is no single action and no $`H^2`$ to count with. How are those extensions classified?
 

@@ -915,6 +915,7 @@ example : (7 - 1) ^ 2 + 3 * (7 - 1) + 3 = 57 ∧ 7 ^ 2 + 7 + 1 = 57 := by norm_n
 
 - [Quotients by group actions](14-geometric-invariant-theory-in-outline.md): $`\mathbb{P}^2`$ as the quotient of 3-space minus the origin by scaling, and the wide cone's chart as the plane modulo $`\pm 1`$, both toric examples of a quotient.
 - [The Chow ring](../09-Intersection%20Theory%20and%20Surfaces/01-chow-rings-and-intersection-products.md): intersection numbers on toric surfaces, such as the Hirzebruch surfaces, read off the fan.
+- [Tori](../11-Algebraic%20Groups/06-tori-characters-and-cocharacters.md): products of copies of the multiplicative group, read completely from their characters, which form a lattice Z^n.
 
 What this card leaves open is how the fan computes more than smoothness and sections: the full cohomology ring, and which toric varieties are projective.
 

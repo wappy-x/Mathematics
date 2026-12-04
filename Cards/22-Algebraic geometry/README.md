@@ -6,7 +6,7 @@
 
 Compute with polynomial systems: choose a term order, run Buchberger's algorithm, eliminate variables, and count the solutions of a finite system. Read a variety in affine and projective space, work with a plane curve and its singularities, do arithmetic on an elliptic curve up to the statements of Mordell-Weil and Birch-Swinnerton-Dyer, and state the Hodge conjecture precisely.
 
-10 shelves · **97 of 97 cards ready to read**
+12 shelves · **120 of 120 cards ready to read**
 
 Click a shelf to jump to its cards, then click a card's title to read it.
 
@@ -22,6 +22,8 @@ Click a shelf to jump to its cards, then click a card's title to read it.
 | [08 · Sheaf Cohomology and Differentials](#s08) | 7 |
 | [09 · Intersection Theory and Surfaces](#s09) | 4 |
 | [10 · Derived Functors and Derived Categories](#s10) | 14 |
+| [11 · Algebraic Groups](#s11) | 10 |
+| [12 · Noncommutative Rings](#s12) | 13 |
 
 <a name="s01"></a>
 
@@ -207,6 +209,47 @@ Click a shelf to jump to its cards, then click a card's title to read it.
 12. [Group extensions: when the normal subgroup is abelian, the ways to build a group from it and a quotient are counted by H^2](10-Derived%20Functors%20and%20Derived%20Categories/12-group-extensions-and-second-cohomology.md)
 13. [Group homology and the Schur multiplier: H_1 is the abelianisation, and H_2 is computed from a presentation by Hopf's formula](10-Derived%20Functors%20and%20Derived%20Categories/13-group-homology-and-the-schur-multiplier.md)
 14. [The Grothendieck spectral sequence: derived functors of a composite, with the Lyndon-Hochschild-Serre sequence for a normal subgroup as the main case](10-Derived%20Functors%20and%20Derived%20Categories/14-grothendieck-spectral-sequence-and-lyndon-hochschild-serre.md)
+
+[↑ Back to the shelves](#top)
+
+<a name="s11"></a>
+
+## 11 · Algebraic Groups · 10 cards
+
+*Groups cut out by polynomial equations: group schemes and their Lie algebras, complete groups and abelian varieties, Jordan decomposition, tori and Borel subgroups, the Bruhat decomposition, root data, and the invariants of reductive groups*
+
+1. [Linear algebraic groups: groups cut out by polynomial equations in matrices, and why every affine one over a field sits inside some GL_n](11-Algebraic%20Groups/01-linear-algebraic-groups.md)
+2. [Group schemes: a group-valued functor on rings, and why mu_p over a field of characteristic p has one point yet is not the trivial group](11-Algebraic%20Groups/02-group-schemes-and-the-functor-of-points.md)
+3. [The Lie algebra of an algebraic group: tangent vectors at the identity found with dual numbers, so the Lie algebra of SL_n is the matrices of trace zero](11-Algebraic%20Groups/03-lie-algebra-of-an-algebraic-group.md)
+4. [Complete group varieties are commutative: the rigidity lemma, and Chevalley's theorem splitting a connected group into a linear part and an abelian variety](11-Algebraic%20Groups/04-complete-group-varieties-are-commutative.md)
+5. [Jordan decomposition in an algebraic group: every element is a commuting product of a semisimple and a unipotent element, and Kolchin's theorem puts a unipotent group in upper unitriangular form](11-Algebraic%20Groups/05-jordan-decomposition-and-unipotent-groups.md)
+6. [Tori: products of copies of the multiplicative group, read completely from their characters, which form a lattice Z^n](11-Algebraic%20Groups/06-tori-characters-and-cocharacters.md)
+7. [Borel subgroups: a connected solvable matrix group can be put in upper triangular form, and the maximal ones are all conjugate with a projective quotient, the flag variety](11-Algebraic%20Groups/07-borel-subgroups-and-the-flag-variety.md)
+8. [The Weyl group and the Bruhat decomposition: GL_n over a field is the disjoint union of the double cosets B w B, one for each permutation matrix w](11-Algebraic%20Groups/08-weyl-group-and-bruhat-decomposition.md)
+9. [Root data: the lattices, roots and coroots of a reductive group, which tell SL_2 from PGL_2 and classify connected reductive groups over an algebraically closed field](11-Algebraic%20Groups/09-root-data-and-reductive-groups.md)
+10. [Reductive groups and invariant theory: in characteristic 0 every representation of a reductive group splits, so its invariant rings are finitely generated and its closed orbits are told apart by invariants](11-Algebraic%20Groups/10-reductive-groups-and-invariant-theory.md)
+
+[↑ Back to the shelves](#top)
+
+<a name="s12"></a>
+
+## 12 · Noncommutative Rings · 13 cards
+
+*Rings where ab and ba differ: bimodules and two-sided ideals, Artin-Wedderburn and division rings, Morita equivalence and the Brauer group, the Jacobson and nil radicals, local and semiperfect rings, and Noetherian rings with Goldie's theorem and growth*
+
+1. [Modules over a noncommutative ring: left and right are different, bimodules carry both, and a right module tensored with a left one gives an abelian group](12-Noncommutative%20Rings/01-bimodules-and-tensor-products-over-noncommutative-rings.md)
+2. [Two-sided ideals and simple rings: a matrix ring over a field has no ideals but 0 and itself, and primitive ideals are the annihilators of simple modules](12-Noncommutative%20Rings/02-two-sided-ideals-simple-rings-and-primitive-ideals.md)
+3. [Semisimple rings and Artin-Wedderburn: a ring over which every module splits into simple pieces is a finite product of matrix rings over division rings](12-Noncommutative%20Rings/03-semisimple-rings-and-artin-wedderburn.md)
+4. [Division rings: Wedderburn's little theorem that every finite one is a field, and Frobenius's theorem that over the reals only R, C and the quaternions occur](12-Noncommutative%20Rings/04-division-rings-wedderburn-and-frobenius.md)
+5. [Morita equivalence: a ring and its n by n matrix ring have the same modules, and every such equivalence comes from a finitely generated projective generator](12-Noncommutative%20Rings/05-morita-equivalence.md)
+6. [Central simple algebras and the Brauer group: algebras that become matrix rings over a larger field, multiplied by tensor product, with Br(R) = Z/2 and Br(F_q) = 0](12-Noncommutative%20Rings/06-central-simple-algebras-and-the-brauer-group.md)
+7. [The Jacobson radical: the elements that every simple module ignores, why it is nilpotent for an Artinian ring, and Nakayama's lemma without commutativity](12-Noncommutative%20Rings/07-jacobson-radical.md)
+8. [Nil and prime radicals: ideals made of nilpotent elements, the lower and upper nilradicals, and Kothe's question whether a sum of nil one-sided ideals is nil](12-Noncommutative%20Rings/08-nil-and-prime-radicals.md)
+9. [Local rings and Krull-Schmidt: a module of finite length splits into indecomposable pieces that are unique up to order, because each piece has a local endomorphism ring](12-Noncommutative%20Rings/09-noncommutative-local-rings-and-krull-schmidt.md)
+10. [Semiperfect rings and projective covers: rings in which idempotents lift modulo the Jacobson radical, so every finitely generated module has a smallest projective mapping onto it](12-Noncommutative%20Rings/10-semiperfect-rings-and-projective-covers.md)
+11. [Noetherian rings without commutativity: left and right chain conditions differ, and a left Artinian ring is always left Noetherian (Hopkins-Levitzki)](12-Noncommutative%20Rings/11-noetherian-rings-and-hopkins-levitzki.md)
+12. [Ore localisation and Goldie's theorem: when a noncommutative ring can be given fractions, and why a semiprime left Noetherian ring has a semisimple ring of fractions](12-Noncommutative%20Rings/12-ore-localisation-and-goldies-theorem.md)
+13. [Gelfand-Kirillov dimension: measuring a finitely generated algebra over a field by how fast its words grow, so a polynomial ring in n variables has dimension n](12-Noncommutative%20Rings/13-gelfand-kirillov-dimension.md)
 
 [↑ Back to the shelves](#top)
 

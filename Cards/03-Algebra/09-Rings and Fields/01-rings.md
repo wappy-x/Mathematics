@@ -532,6 +532,8 @@ example : !![(1 : ℤ), 0; 0, 0] * !![0, 0; 0, 1] = 0 := by decide
 - [Algebraic integers](../../21-Algebraic%20and%20analytic%20number%20theory/06-Algebraic%20Numbers/01-algebraic-integers-and-number-fields.md): numbers beyond the whole numbers that still form a ring.
 - [Rings of integers](../../21-Algebraic%20and%20analytic%20number%20theory/06-Algebraic%20Numbers/03-rings-of-integers-and-integral-bases.md): the algebraic integers inside one larger number system.
 - [Domains, principal ideals and unique factorisation](../../22-Algebraic%20geometry/06-Schemes%20and%20Modern%20Language/01-integral-domains-pids-and-unique-factorisation.md): which integral domains let every nonzero non-unit factor uniquely into prime-like pieces.
+- [Modules over a noncommutative ring](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/01-bimodules-and-tensor-products-over-noncommutative-rings.md): left and right are different, bimodules carry both, and a right module tensored with a left one gives an abelian group.
+- [Two-sided ideals and simple rings](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/02-two-sided-ideals-simple-rings-and-primitive-ideals.md): a matrix ring over a field has no ideals but 0 and itself, and primitive ideals are the annihilators of simple modules.
 
 Dividing stays a privilege of the few here, which is the next card's question: what changes when every nonzero member has an undo.
 

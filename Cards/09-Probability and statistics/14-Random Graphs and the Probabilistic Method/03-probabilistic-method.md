@@ -901,6 +901,8 @@ example : 2 ^ 10 = 1024 ∧ 460 + 564 = 1024 := by decide
 
 - [First and second moments](04-first-and-second-moment-methods.md): E[X] small forces X = 0 usually, and the variance decides when E[X] large forces X > 0 usually.
 - [Long progressions](../../21-Algebraic%20and%20analytic%20number%20theory/08-Additive%20Combinatorics%20and%20Probabilistic%20Number%20Theory/05-szemeredi-and-green-tao-in-outline.md): random-looking structure inside the primes, where comparing with a random model is the central move.
+- [Commuting probability and random generation](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/09-commuting-probability-and-random-generation.md): two random elements of a finite nonabelian group commute with probability at most 5/8, and two random permutations generate A_n or S_n with probability tending to 1.
+- [Product-free sets and quasirandom groups](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/10-product-free-sets-and-quasirandom-groups.md): the cyclic group of order n has a sum-free set of about n/3 members, but in PSL(2, p) every product-free set is a vanishing fraction of the group.
 
 This card shows that some choice does at least as well as the average; when the average is large, whether most random choices hold at least one bad set, or only a few do, is the question [First and second moments](04-first-and-second-moment-methods.md) answers with the variance.
 

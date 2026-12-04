@@ -765,6 +765,9 @@ example : (Finset.univ.image fun x : ZMod 6 => 4 * x).card = 3 := by decide
 - [Injective envelopes](../10-Derived%20Functors%20and%20Derived%20Categories/03-injective-envelopes-and-enough-injectives.md): the smallest injective module around a given one, and why sheaves always have injective resolutions.
 - [Derived functors](../10-Derived%20Functors%20and%20Derived%20Categories/06-derived-functors-and-delta-functors.md): one recipe behind Ext, Tor and sheaf cohomology, and what makes the answer unique.
 - [Model categories](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/09-model-categories.md): weak equivalences, fibrations and cofibrations, and the homotopy category they build.
+- [Modules over a noncommutative ring](../12-Noncommutative%20Rings/01-bimodules-and-tensor-products-over-noncommutative-rings.md): left and right are different, bimodules carry both, and a right module tensored with a left one gives an abelian group.
+- [Morita equivalence](../12-Noncommutative%20Rings/05-morita-equivalence.md): a ring and its n by n matrix ring have the same modules, and every such equivalence comes from a finitely generated projective generator.
+- [Semiperfect rings and projective covers](../12-Noncommutative%20Rings/10-semiperfect-rings-and-projective-covers.md): rings in which idempotents lift modulo the Jacobson radical, so every finitely generated module has a smallest projective mapping onto it.
 
 The projective modules over a ring form a group under direct sum once differences are allowed, called $`K_0`$, which this card leaves open: how far is each projective from free?
 

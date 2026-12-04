@@ -770,6 +770,8 @@ example : (List.range 7).map (fun c => ((Finset.univ : Finset (ZMod 7)).filter
 - [Toric varieties](13-toric-varieties.md): spaces built from cones, where the limit test becomes a question about which directions the cones cover.
 - [Quotients by group actions](14-geometric-invariant-theory-in-outline.md): quotients built by Proj, which are proper over the affine quotient, so limits in families of orbits exist.
 - [Flat, smooth and etale](../08-Sheaf%20Cohomology%20and%20Differentials/03-flat-smooth-and-etale-morphisms.md): the other properties of maps, which need Tor and differentials.
+- [Complete group varieties are commutative](../11-Algebraic%20Groups/04-complete-group-varieties-are-commutative.md): the rigidity lemma, and Chevalley's theorem splitting a connected group into a linear part and an abelian variety.
+- [Borel subgroups](../11-Algebraic%20Groups/07-borel-subgroups-and-the-flag-variety.md): a connected solvable matrix group can be put in upper triangular form, and the maximal ones are all conjugate with a projective quotient, the flag variety.
 
 This card leaves open how to make a space proper when it is not: whether every variety sits as an open part of a proper one, and how to choose the points to add.
 

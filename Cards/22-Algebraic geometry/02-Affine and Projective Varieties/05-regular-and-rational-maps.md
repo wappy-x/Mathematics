@@ -823,6 +823,7 @@ example : ((Finset.univ : Finset (ZMod 13 × ZMod 13)).filter
 - [The Jacobian conjecture](../../25-Frontier/05-Analysis%20and%20Dynamics/04-jacobian-conjecture.md): a regular map from the plane to itself whose Jacobian determinant (the determinant of its matrix of partial derivatives) is a nonzero constant, and whether its inverse must also be regular.
 - [Hyperelliptic curves and the canonical map](../03-Plane%20Curves/10-hyperelliptic-curves-and-the-canonical-map.md): a curve's differentials embed it, unless it doubles over the line.
 - [Isogenies](../04-Elliptic%20Curves/11-isogenies-and-the-dual-isogeny.md): maps between elliptic curves that respect addition, and the dual that undoes them up to a multiple.
+- [Linear algebraic groups](../11-Algebraic%20Groups/01-linear-algebraic-groups.md): groups cut out by polynomial equations in matrices, and why every affine one over a field sits inside some GL_n.
 
 This card finds where one map fails; when two varieties are the same once each side's bad set is removed is the question it leaves open.
 

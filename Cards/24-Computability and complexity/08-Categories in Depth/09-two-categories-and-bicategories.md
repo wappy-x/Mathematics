@@ -745,7 +745,7 @@ example : Fintype.card (Fin 4 × Fin 4) = 16 := by decide
 
 - [Fibrations](10-grothendieck-fibrations.md): the next card; a family of categories indexed by another category, glued into one, where the gluing holds only up to isomorphism, as composition does in a bicategory.
 - [Kan extensions](../07-Category%20Theory%20in%20Outline/12-kan-extensions.md): met earlier in Cat; they are defined by a universal 2-cell, so with this card's 2-cells the same definition works inside any 2-category.
-- Morita equivalence (planned, on wing 22's Noncommutative Rings shelf): rings, bimodules and their maps form a bicategory, and two rings are Morita equivalent when they are equivalent inside it.
+- [Morita equivalence](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/05-morita-equivalence.md): rings, bimodules and their maps form a bicategory, and two rings are Morita equivalent when they are equivalent inside it.
 
 This card composes arrows between arrows; it leaves open what happens one level up, where the pentagon itself holds only up to a further arrow, and how far that tower goes.
 

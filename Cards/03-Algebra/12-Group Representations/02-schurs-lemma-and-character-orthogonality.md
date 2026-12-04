@@ -625,6 +625,8 @@ end SchursLemmaAndCharacterOrthogonality
 - [Weyl's character formula, proved](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/02-weyl-character-formula-proved.md): for a compact connected Lie group, the integration formula turns orthogonality of characters into a ratio of alternating sums.
 - [Induced representations](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/10-induced-representations-and-the-mackey-machine.md): build a representation of a group from one of a subgroup, with Frobenius reciprocity, and Mackey's method that finds every irreducible unitary representation of the ax + b group.
 - [The Heisenberg group and Stone-von Neumann](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/11-heisenberg-group-and-stone-von-neumann.md): for each nonzero value of Planck's constant, position and momentum have exactly one irreducible unitary representation.
+- [Product-free sets and quasirandom groups](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/10-product-free-sets-and-quasirandom-groups.md): the cyclic group of order n has a sum-free set of about n/3 members, but in PSL(2, p) every product-free set is a vanishing fraction of the group.
+- [Semisimple rings and Artin-Wedderburn](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/03-semisimple-rings-and-artin-wedderburn.md): a ring over which every module splits into simple pieces is a finite product of matrix rings over division rings.
 
 The tile has five irreducible characters and five classes: does every group have as many irreducible pieces as classes?
 

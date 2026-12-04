@@ -1018,6 +1018,8 @@ example : ((Finset.univ : Finset (ZMod 12)).filter (fun j => 3 * j = 0)) = {0, 4
 - [Interactive proofs](../../24-Computability%20and%20complexity/05-Algebraic%2C%20Interactive%20and%20Quantum/04-interactive-proofs-ip-pspace-and-the-pcp-theorem.md): proofs checked by a few spot tests, where tests like the linearity test do the work.
 - [Boolean functions](../../24-Computability%20and%20complexity/04-Beyond%20Worst%20Case/12-boolean-functions-fourier-and-sensitivity.md): decision trees, Fourier coefficients, and Huang's sensitivity theorem.
 - [Pontryagin duality as a dictionary](../../23-Differential%20geometry%20and%20Lie%20groups/10-Lie%20and%20Topological%20Groups%20in%20Depth/04-duality-for-locally-compact-abelian-groups-and-the-solenoid.md): for a compact abelian group, connected means a torsion-free dual and totally disconnected means a torsion dual, and the solenoid is the dual of Z[1/2].
+- [Product-free sets and quasirandom groups](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/10-product-free-sets-and-quasirandom-groups.md): the cyclic group of order n has a sum-free set of about n/3 members, but in PSL(2, p) every product-free set is a vanishing fraction of the group.
+- [Tori](../../22-Algebraic%20geometry/11-Algebraic%20Groups/06-tori-characters-and-cocharacters.md): products of copies of the multiplicative group, read completely from their characters, which form a lattice Z^n.
 
 The question this card leaves open: the circle has infinitely many members, so what average replaces $`1/\lvert G\rvert`$ and keeps Steps 3 to 5 true?
 

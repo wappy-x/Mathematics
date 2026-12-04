@@ -80,7 +80,7 @@ Here $`\mathbb{F}_2`$ is arithmetic on 0 and 1 with 1 + 1 = 0.
 - **Finite pieces only.** Soficity asks nothing about the whole group at once. Ask for one exact finite copy of all of SL(2, Z) and it fails, since the group is infinite.
 - **The moving rule is not optional.** Drop "moves almost every point" and the map sending everything to the identity on 1 point passes for every group. The test then says nothing.
 - **Residually finite is enough, not needed.** The rationals $`\mathbb{Q}`$ under addition are not residually finite: any map to Z/n that respects addition sends 1 = n × (1/n) to 0, so 1 never survives. Yet $`\mathbb{Q}`$ is sofic, because it is amenable (a group with good averages, defined in the survey below).
-- **Nil is not nilpotent.** A nil ideal lets each element need its own power. When one power kills every product, as $`N^3 = 0`$ here, Köthe's statement holds at once. The 2026 claims need nil rings with no such bound.
+- **Nil is not nilpotent.** A nil ideal ([Nil and prime radicals](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/08-nil-and-prime-radicals.md)) lets each element need its own power. When one power kills every product, as $`N^3 = 0`$ here, Köthe's statement holds at once. The 2026 claims need nil rings with no such bound.
 - **Commutative rings always pass.** If $`ab = ba`$, sums of nilpotents are nilpotent (Step 4). Only rings where order of multiplication matters can fail.
 
 ---

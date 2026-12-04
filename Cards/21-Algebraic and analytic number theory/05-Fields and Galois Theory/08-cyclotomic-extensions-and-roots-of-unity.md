@@ -817,6 +817,7 @@ example : ([5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71
 - [The inverse Galois problem](../../25-Frontier/06-Algebra%2C%20Logic%20and%20Computation/01-inverse-galois-problem.md): every finite abelian group is a symmetry group over the rationals, cut out of a cyclotomic field; whether every finite group is one is open as of 2026-11-15.
 - [Kummer and Artin-Schreier](11-kummer-theory-and-hilbert-90.md): every cyclic extension is a root extraction, once the roots of unity are there.
 - [Kronecker-Weber](../09-Local%20Fields%20and%20Class%20Field%20Theory/04-kronecker-weber-theorem.md): every abelian extension of Q sits inside a cyclotomic field.
+- [Division rings](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/04-division-rings-wedderburn-and-frobenius.md): Wedderburn's little theorem that every finite one is a field, and Frobenius's theorem that over the reals only R, C and the quaternions occur.
 
 The question this card leaves open: which fields with non-commuting symmetries, like the eight of $`x^4 - 2`$, can still be described by something as explicit as roots of unity?
 

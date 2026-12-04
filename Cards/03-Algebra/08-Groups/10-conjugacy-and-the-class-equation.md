@@ -546,6 +546,9 @@ example : (Finset.univ.image (fun x : Equiv.Perm (Fin 3) =>
 - [The Sylow theorems](11-sylow-theorems.md): the class equation and the prime-power centre, used to find subgroups of the largest prime-power size dividing a finite group's size.
 - [A_n is simple for n at least 5](13-simplicity-of-alternating-groups.md): a normal subgroup is a union of whole classes, and in A5 the class sizes rule out all but the trivial two.
 - [Composition series](14-composition-series-and-jordan-holder.md): breaking a finite group down by chains of normal subgroups, like the fold's climb out of the centre.
+- [p-groups and nilpotent groups](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/01-p-groups-nilpotent-groups-and-the-frattini-subgroup.md): a finite group of prime-power order is nilpotent, and its Frattini quotient counts the generators it needs.
+- [Commuting probability and random generation](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/09-commuting-probability-and-random-generation.md): two random elements of a finite nonabelian group commute with probability at most 5/8, and two random permutations generate A_n or S_n with probability tending to 1.
+- [Division rings](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/04-division-rings-wedderburn-and-frobenius.md): Wedderburn's little theorem that every finite one is a field, and Frobenius's theorem that over the reals only R, C and the quaternions occur.
 
 In a prime-power group the class equation forces a centre. The next card, [The Sylow theorems](11-sylow-theorems.md), turns the same counting on any finite group, to find subgroups of the largest prime-power size dividing its size.
 

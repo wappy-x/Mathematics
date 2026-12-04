@@ -867,6 +867,7 @@ example : (1 : ℤ) ^ 2 - (-2) * 1 * (-1) + 5 * (-1) ^ 2 = 4 ∧ (8 : ℤ) * 4 =
 
 - [Complex multiplication](12-complex-multiplication.md): once a square root i of −1 is allowed, E′ becomes E itself, and φ becomes, up to a symmetry of E, the map "multiply by 1 + i", of degree 2 = (1 + i)(1 − i). Curves with such extra maps are that card's subject.
 - [The Weil pairing](13-weil-pairing.md): a pairing on the m-by-m grid $`E[m]`$ of Step 5, which moves a discrete logarithm from a curve into a finite field.
+- [Group schemes](../11-Algebraic%20Groups/02-group-schemes-and-the-functor-of-points.md): a group-valued functor on rings, and why mu_p over a field of characteristic p has one point yet is not the trivial group.
 
 Every finite subgroup is the kernel of some isogeny, by Vélu; which curves can be reached from a given one by isogenies of degree 2, and how that web of curves is shaped, this card leaves open.
 

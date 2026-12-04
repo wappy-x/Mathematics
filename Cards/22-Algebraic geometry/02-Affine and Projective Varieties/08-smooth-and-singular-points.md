@@ -811,6 +811,7 @@ example : (0 : ℤ) ^ 2 + 0 ^ 2 - 0 ^ 2 - 1 = -1 := by norm_num
 - [Regular value theorem](../../23-Differential%20geometry%20and%20Lie%20groups/03-Manifolds/06-submanifolds-and-the-regular-value-theorem.md): when every point of a level set has full rank, the whole set is a smooth manifold, the global version of this card's local test.
 - [Toric varieties](../06-Schemes%20and%20Modern%20Language/13-toric-varieties.md): a fan of cones glues into a variety, and a polytope counts its sections.
 - [Kahler differentials](../08-Sheaf%20Cohomology%20and%20Differentials/01-kahler-differentials.md): derivatives built from algebra alone.
+- [The Lie algebra of an algebraic group](../11-Algebraic%20Groups/03-lie-algebra-of-an-algebraic-group.md): tangent vectors at the identity found with dual numbers, so the Lie algebra of SL_n is the matrices of trace zero.
 
 The question this card leaves open: the apex of the cone and the crossing of two lines are both singular, so how is one singular point told from another, and can a singular point be pulled apart into smooth ones?
 

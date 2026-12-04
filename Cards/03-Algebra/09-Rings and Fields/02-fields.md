@@ -62,7 +62,7 @@ ax = b,\ a \ne 0 \qquad\Longrightarrow\qquad x = a^{-1}b
 A field is a definition; these conditions belong to the two theorems, which cover one equation in one unknown.
 
 - **A nonzero coefficient.** At a = 0 it is void: 0x ≡ 1 (mod 7) has no answer, 0x ≡ 0 (mod 7) all seven.
-- **Commutative multiplication.** Without it, dividing from the left and the right come apart: a division ring.
+- **Commutative multiplication.** Without it, dividing from the left and the right come apart: a division ring ([Division rings](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/04-division-rings-wedderburn-and-frobenius.md)).
 - **Prime size, for a cycle.** On the twelve-hour clock seven of eleven nonzero labels have no reciprocal.
 
 ---
@@ -505,6 +505,7 @@ example : (Finset.Icc 2 12).filter Nat.Prime = {2, 3, 5, 7, 11} := by decide
 - [Ruler and compass](../../05-Geometry%20and%20trig/06-Beyond%20Euclid/03-ruler-and-compass-constructions.md): what a ruler and compass reach, settled by fields.
 - [Field extensions](../../21-Algebraic%20and%20analytic%20number%20theory/05-Fields%20and%20Galois%20Theory/01-field-extensions-and-degree.md): one field inside another, and the step's size.
 - [The Nullstellensatz](../../22-Algebraic%20geometry/01-Polynomial%20Systems/09-nullstellensatz.md): solution sets once the field holds every root.
+- [Division rings](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/04-division-rings-wedderburn-and-frobenius.md): Wedderburn's little theorem that every finite one is a field, and Frobenius's theorem that over the reals only R, C and the quaternions occur.
 
 One equation in one unknown is settled over any field. What about polynomials, where long division divides by a leading coefficient? Over a field that is always legal, and the next card shows polynomials then behave like the whole numbers.
 

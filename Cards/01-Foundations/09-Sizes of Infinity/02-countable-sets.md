@@ -389,6 +389,7 @@ example : (fractionQueue 4).tail[1]? = some (1, 2) ∧ (fractionQueue 4).tail[2]
 - [Cantor's diagonal](03-cantors-diagonal-argument.md): the guests who cannot be queued at all. Every list of the real numbers misses one, built out of the list itself.
 - [Cardinal arithmetic](09-cardinal-arithmetic.md): adding and multiplying infinite sizes, where countable stays countable and powers reach the real line.
 - [Godel's completeness theorem](../../24-Computability%20and%20complexity/02-Computability%20and%20Logic/12-godels-completeness-theorem.md): in first-order logic, every statement true in every model (setting fitting the rules) has a formal proof.
+- [Torsion-free abelian groups](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/08-torsion-free-abelian-groups-and-baer-specker.md): rank-one groups are classified by their types, and the group of all integer sequences is not free.
 
 Left open: does every infinite set fit in one queue?
 

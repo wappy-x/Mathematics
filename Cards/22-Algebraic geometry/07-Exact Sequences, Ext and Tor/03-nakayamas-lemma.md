@@ -792,6 +792,7 @@ end NakayamaCard
 
 - [Tor](04-free-resolutions-and-tor.md): over a Noetherian local ring, a finitely generated module is free exactly when it is flat, since $`\mathrm{Tor}_1(M, k) = 0`$ forces the kernel to vanish by Nakayama.
 - [Hilbert's syzygy theorem](06-hilbert-syzygy-theorem.md): minimal free resolutions, whose ranks (the Betti numbers) are the dimensions Nakayama counts, generator by generator and relation by relation.
+- [The Jacobson radical](../12-Noncommutative%20Rings/07-jacobson-radical.md): the elements that every simple module ignores, why it is nilpotent for an Artinian ring, and Nakayama's lemma without commutativity.
 
 The lemma counts generators near one point; how the count can jump from point to point, and what that says about the shape, is the question it leaves open.
 

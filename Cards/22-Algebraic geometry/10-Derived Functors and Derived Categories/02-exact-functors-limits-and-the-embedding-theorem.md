@@ -778,6 +778,8 @@ example : ((Finset.range 4).filter (fun t => 6 * t % 4 = 0)).card = 2 := by deci
 - [Group cohomology](11-group-cohomology-and-the-bar-resolution.md): the derived functors of "take the fixed points", which is left exact.
 - [Adjunctions](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/06-adjunctions.md): adjoint functors in general, beyond abelian categories.
 - [Universal properties](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/04-universal-properties-limits-and-colimits.md): limits and colimits of any shape, and why right adjoints keep all limits.
+- [Modules over a noncommutative ring](../12-Noncommutative%20Rings/01-bimodules-and-tensor-products-over-noncommutative-rings.md): left and right are different, bimodules carry both, and a right module tensored with a left one gives an abelian group.
+- [Morita equivalence](../12-Noncommutative%20Rings/05-morita-equivalence.md): a ring and its n by n matrix ring have the same modules, and every such equivalence comes from a finitely generated projective generator.
 
 The question this card leaves open: a left exact functor loses information on the right, so is there a systematic list of correction groups, one in each degree as lim¹ is for the limit, that recovers it?
 

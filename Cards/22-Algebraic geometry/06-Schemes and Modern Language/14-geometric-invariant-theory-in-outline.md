@@ -122,7 +122,7 @@ For a reductive group G acting on an affine variety X over ℂ:
 2. Each point of $`X /\!\!/ G`$ comes from exactly one closed orbit. Every other orbit sent to that point has that closed orbit inside its closure.
 3. A point is **stable** when its orbit is closed and its stabiliser (the group elements fixing it) is finite. On stable points the quotient really is the space of orbits.
 
-These are stated, not proved. Mumford, Fogarty and Kirwan prove them in chapter 1. Algebraic groups, needed for the proofs, are left to a planned card in outline.
+These are stated, not proved. Mumford, Fogarty and Kirwan prove them in chapter 1. Algebraic groups, needed for the proofs, have a shelf of their own: [Reductive groups and invariant theory](../11-Algebraic%20Groups/10-reductive-groups-and-invariant-theory.md) proves the first two in characteristic 0.
 
 ### Step 5: the Hilbert–Mumford test
 
@@ -843,9 +843,9 @@ example : quarticI (0 : ℚ) (-1 / 4) (1 / 6) 0 0 = 1 / 12 ∧
 
 ## Where this goes next
 
-- Algebraic groups in outline (planned): reductive groups, with the proofs of Step 4 and of the Hilbert–Mumford criterion.
+- [Reductive groups and invariant theory](../11-Algebraic%20Groups/10-reductive-groups-and-invariant-theory.md): reductive groups, with proofs of the first two parts of Step 4 in characteristic 0; the Hilbert–Mumford criterion is stated there with its source.
 
-What remains open on this card is the proof of Step 4 and the Hilbert–Mumford criterion, which need algebraic groups.
+What remains open on this card is the proof of Step 4 and the Hilbert–Mumford criterion, which need algebraic groups. [Reductive groups and invariant theory](../11-Algebraic%20Groups/10-reductive-groups-and-invariant-theory.md) proves the first two parts of Step 4 in characteristic 0 and states Hilbert–Mumford with its source.
 
 ---
 

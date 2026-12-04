@@ -631,6 +631,7 @@ example : (!![1, 1, 0; 0, 1, 0; 1, 0, 0] : Matrix (Fin 3) (Fin 3) ℤ) *ᵥ ![3,
 - [Jordan form](10-jordan-canonical-form.md): inside each generalised eigenspace, chains like (1, 1, 0) → (1, 0, 1) → 0 give a basis where A is almost diagonal.
 - [The matrix exponential](../../08-Differential%20equations%20and%20dynamics/04-Systems%20and%20the%20Matrix%20Exponential/04-the-matrix-exponential.md): the same split, in continuous time, where it produces the factor t.
 - [Polynomials behave like integers](../09-Rings%20and%20Fields/03-polynomials-behave-like-integers.md): Euclid's algorithm proved for polynomials.
+- [Jordan decomposition in an algebraic group](../../22-Algebraic%20geometry/11-Algebraic%20Groups/05-jordan-decomposition-and-unipotent-groups.md): every element is a commuting product of a semisimple and a unipotent element, and Kolchin's theorem puts a unipotent group in upper unitriangular form.
 
 Left open: how are the chains inside one piece arranged?
 

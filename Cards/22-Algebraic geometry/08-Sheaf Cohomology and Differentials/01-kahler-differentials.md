@@ -1128,6 +1128,8 @@ example : (3 - 1) * (3 - 2) / 2 = 1 ∧ (3 : ℤ) - 3 = 0 := by decide
 - [Flat, smooth and etale](03-flat-smooth-and-etale-morphisms.md): smoothness of a map, defined by its relative differentials.
 - [Serre duality](06-serre-duality-and-riemann-roch.md): the canonical bundle built from Ω as the dualising sheaf, which turns the genus into a count of differentials.
 - [Differential form](../../23-Differential%20geometry%20and%20Lie%20groups/04-Differential%20Forms/01-forms-and-the-wedge-product.md): the same dx and dy on a manifold, with the wedge product for higher degrees.
+- [Group schemes](../11-Algebraic%20Groups/02-group-schemes-and-the-functor-of-points.md): a group-valued functor on rings, and why mu_p over a field of characteristic p has one point yet is not the trivial group.
+- [The Lie algebra of an algebraic group](../11-Algebraic%20Groups/03-lie-algebra-of-an-algebraic-group.md): tangent vectors at the identity found with dual numbers, so the Lie algebra of SL_n is the matrices of trace zero.
 
 The question this card leaves open: on a projective curve, how many global differentials are there, and why does that number equal the genus?
 

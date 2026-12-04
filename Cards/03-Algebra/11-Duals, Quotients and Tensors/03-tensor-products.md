@@ -552,6 +552,10 @@ example : vecMulVec ![(1 : ℤ), 1] ![1, 1, 0] = !![1, 1, 0; 1, 1, 0] ∧
 - [Exact functors](../../22-Algebraic%20geometry/10-Derived%20Functors%20and%20Derived%20Categories/02-exact-functors-limits-and-the-embedding-theorem.md): which constructions keep exact sequences, why left adjoints keep cokernels, and the embedding that licenses diagram chases.
 - [Braided monoidal categories](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/05-braided-monoidal-categories-and-yang-baxter.md): a swap whose over and under crossings differ, and the Yang-Baxter equation it must satisfy.
 - [Duals in a monoidal category](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/06-duals-and-traces-in-monoidal-categories.md): wires that bend back, and the trace and dimension they define.
+- [Torsion-free abelian groups](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/08-torsion-free-abelian-groups-and-baer-specker.md): rank-one groups are classified by their types, and the group of all integer sequences is not free.
+- [Group schemes](../../22-Algebraic%20geometry/11-Algebraic%20Groups/02-group-schemes-and-the-functor-of-points.md): a group-valued functor on rings, and why mu_p over a field of characteristic p has one point yet is not the trivial group.
+- [Modules over a noncommutative ring](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/01-bimodules-and-tensor-products-over-noncommutative-rings.md): left and right are different, bimodules carry both, and a right module tensored with a left one gives an abelian group.
+- [Central simple algebras and the Brauer group](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/06-central-simple-algebras-and-the-brauer-group.md): algebras that become matrix rings over a larger field, multiplied by tensor product, with Br(R) = Z/2 and Br(F_q) = 0.
 
 A weeks-by-goods-by-shops table has three indices and no row rank; what replaces rank there is left open. The next shelf, [Representations](../12-Group%20Representations/01-representations-and-maschkes-theorem.md), starts a new thread instead: groups acting by matrices.
 
