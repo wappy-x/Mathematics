@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 370" width="420" height="370" font-family="Helvetica, Arial, sans-serif">
+<title>The character lattice of the diagonal torus of SL_3, with the weights of conjugation on 3 by 3 matrices: weight 0 three times and six roots e_i - e_j on a hexagon</title>
+<rect x="0" y="0" width="420" height="370" fill="#ffffff"/>
+<circle cx="210.00" cy="300.47" r="2.5" fill="#9a9a9a"/>
+<circle cx="160.00" cy="271.60" r="2.5" fill="#9a9a9a"/>
+<circle cx="110.00" cy="242.74" r="2.5" fill="#9a9a9a"/>
+<circle cx="260.00" cy="271.60" r="2.5" fill="#9a9a9a"/>
+<circle cx="210.00" cy="242.74" r="2.5" fill="#9a9a9a"/>
+<circle cx="160.00" cy="213.87" r="2.5" fill="#9a9a9a"/>
+<circle cx="110.00" cy="185.00" r="2.5" fill="#9a9a9a"/>
+<circle cx="310.00" cy="242.74" r="2.5" fill="#9a9a9a"/>
+<circle cx="260.00" cy="213.87" r="2.5" fill="#9a9a9a"/>
+<circle cx="210.00" cy="185.00" r="2.5" fill="#9a9a9a"/>
+<circle cx="160.00" cy="156.13" r="2.5" fill="#9a9a9a"/>
+<circle cx="110.00" cy="127.26" r="2.5" fill="#9a9a9a"/>
+<circle cx="310.00" cy="185.00" r="2.5" fill="#9a9a9a"/>
+<circle cx="260.00" cy="156.13" r="2.5" fill="#9a9a9a"/>
+<circle cx="210.00" cy="127.26" r="2.5" fill="#9a9a9a"/>
+<circle cx="160.00" cy="98.40" r="2.5" fill="#9a9a9a"/>
+<circle cx="310.00" cy="127.26" r="2.5" fill="#9a9a9a"/>
+<circle cx="260.00" cy="98.40" r="2.5" fill="#9a9a9a"/>
+<circle cx="210.00" cy="69.53" r="2.5" fill="#9a9a9a"/>
+<polygon points="310.00,185.00 260.00,98.40 160.00,98.40 110.00,185.00 160.00,271.60 260.00,271.60" fill="none" stroke="#1d1d1d" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="210" y1="185" x2="310.00" y2="185.00" stroke="#1d1d1d" stroke-width="1.5"/>
+<circle cx="310.00" cy="185.00" r="6" fill="#1d1d1d"/>
+<text x="342.00" y="190.00" font-size="14" text-anchor="middle" fill="#1d1d1d">e1 − e2</text>
+<line x1="210" y1="185" x2="110.00" y2="185.00" stroke="#1d1d1d" stroke-width="1.5"/>
+<circle cx="110.00" cy="185.00" r="6" fill="#1d1d1d"/>
+<text x="78.00" y="190.00" font-size="14" text-anchor="middle" fill="#1d1d1d">e2 − e1</text>
+<line x1="210" y1="185" x2="260.00" y2="98.40" stroke="#1d1d1d" stroke-width="1.5"/>
+<circle cx="260.00" cy="98.40" r="6" fill="#1d1d1d"/>
+<text x="276.00" y="75.68" font-size="14" text-anchor="middle" fill="#1d1d1d">e1 − e3</text>
+<line x1="210" y1="185" x2="160.00" y2="98.40" stroke="#1d1d1d" stroke-width="1.5"/>
+<circle cx="160.00" cy="98.40" r="6" fill="#1d1d1d"/>
+<text x="144.00" y="75.68" font-size="14" text-anchor="middle" fill="#1d1d1d">e2 − e3</text>
+<line x1="210" y1="185" x2="160.00" y2="271.60" stroke="#1d1d1d" stroke-width="1.5"/>
+<circle cx="160.00" cy="271.60" r="6" fill="#1d1d1d"/>
+<text x="144.00" y="304.32" font-size="14" text-anchor="middle" fill="#1d1d1d">e3 − e1</text>
+<line x1="210" y1="185" x2="260.00" y2="271.60" stroke="#1d1d1d" stroke-width="1.5"/>
+<circle cx="260.00" cy="271.60" r="6" fill="#1d1d1d"/>
+<text x="276.00" y="304.32" font-size="14" text-anchor="middle" fill="#1d1d1d">e3 − e2</text>
+<rect x="255.00" y="151.13" width="10" height="10" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.5"/>
+<text x="269.00" y="149.13" font-size="13" fill="#1d1d1d">e1</text>
+<rect x="155.00" y="151.13" width="10" height="10" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.5"/>
+<text x="169.00" y="149.13" font-size="13" fill="#1d1d1d">e2</text>
+<rect x="205.00" y="237.74" width="10" height="10" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.5"/>
+<text x="219.00" y="235.74" font-size="13" fill="#1d1d1d">e3</text>
+<circle cx="210" cy="185" r="9" fill="#ffffff" stroke="#1d1d1d" stroke-width="2"/>
+<text x="210" y="189.5" font-size="12" text-anchor="middle" fill="#1d1d1d">3</text>
+<text x="210" y="360" font-size="12" text-anchor="middle" fill="#1d1d1d">grey dots: X*(T) = Z^3 / Z(1, 1, 1); black: the six roots; squares: weights of k^3</text>
+</svg>
