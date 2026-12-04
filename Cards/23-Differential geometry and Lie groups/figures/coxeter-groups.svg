@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 400" width="420" height="400" font-family="Helvetica, Arial, sans-serif">
+  <title>The six chambers of A2: three mirrors through one point, each chamber labelled by its shortest word and its length</title>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#b5402a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="420" height="400" fill="#ffffff"/>
+  <!-- the chamber C, between the mirrors at 30 and 90 degrees; 1 unit = 150 px, centre (210, 200) -->
+  <path d="M210,200 L365.9,110 A180,180 0 0,0 210,20 Z" fill="#e8eef6"/>
+  <!-- the three mirrors: square to (1, 0), to (-0.5, 0.866) and to (0.5, 0.866) -->
+  <line x1="210" y1="20" x2="210" y2="380" stroke="#1d1d1d" stroke-width="2"/>
+  <line x1="365.9" y1="110" x2="54.1" y2="290" stroke="#1d1d1d" stroke-width="2"/>
+  <line x1="365.9" y1="290" x2="54.1" y2="110" stroke="#1d1d1d" stroke-width="2"/>
+  <text x="214" y="34" font-size="12" fill="#1d1d1d">mirror of s1</text>
+  <text x="300" y="132" font-size="12" fill="#1d1d1d">mirror of s2</text>
+  <text x="300" y="280" font-size="12" fill="#1d1d1d">third mirror</text>
+  <!-- a route from C to the chamber s1 s2 s1, crossing three walls, radius 110 px -->
+  <path d="M265,104.7 A110,110 0 0,0 114.7,145 A110,110 0 0,0 155,295.3" fill="none" stroke="#b5402a" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#tip)"/>
+  <circle cx="265" cy="104.7" r="4" fill="#b5402a"/>
+  <!-- chamber labels at the printed centres, radius 1 unit = 150 px -->
+  <g font-size="14" fill="#1d1d1d" text-anchor="middle">
+    <text x="285" y="66"><tspan font-weight="bold">C = e</tspan></text><text x="285" y="82">length 0</text>
+    <text x="135" y="66">s1</text><text x="135" y="82">length 1</text>
+    <text x="365" y="196">s2</text><text x="365" y="212">length 1</text>
+    <text x="285" y="330">s2 s1</text><text x="285" y="346">length 2</text>
+    <text x="55" y="196">s1 s2</text><text x="55" y="212">length 2</text>
+    <text x="135" y="330">s1 s2 s1</text><text x="135" y="346">length 3</text>
+  </g>
+</svg>

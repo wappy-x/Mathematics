@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 360" width="380" height="360" font-family="Helvetica, Arial, sans-serif">
+<title>Van Kampen diagram for aaabbbAAABBB in the group of pairs of whole numbers: a 3 by 3 grid of 9 square cells</title>
+<rect x="0" y="0" width="380" height="360" fill="#ffffff"/>
+<line x1="60" y1="300" x2="60" y2="60" stroke="#1d1d1d" stroke-width="3"/>
+<line x1="60" y1="300" x2="300" y2="300" stroke="#1d1d1d" stroke-width="3"/>
+<line x1="140" y1="300" x2="140" y2="60" stroke="#1d1d1d" stroke-width="1.2"/>
+<line x1="60" y1="220" x2="300" y2="220" stroke="#1d1d1d" stroke-width="1.2"/>
+<line x1="220" y1="300" x2="220" y2="60" stroke="#1d1d1d" stroke-width="1.2"/>
+<line x1="60" y1="140" x2="300" y2="140" stroke="#1d1d1d" stroke-width="1.2"/>
+<line x1="300" y1="300" x2="300" y2="60" stroke="#1d1d1d" stroke-width="3"/>
+<line x1="60" y1="60" x2="300" y2="60" stroke="#1d1d1d" stroke-width="3"/>
+<path d="M 136 264 L 140 256 L 144 264 Z" fill="#1d1d1d"/>
+<path d="M 136 184 L 140 176 L 144 184 Z" fill="#1d1d1d"/>
+<path d="M 136 104 L 140 96 L 144 104 Z" fill="#1d1d1d"/>
+<path d="M 216 264 L 220 256 L 224 264 Z" fill="#1d1d1d"/>
+<path d="M 216 184 L 220 176 L 224 184 Z" fill="#1d1d1d"/>
+<path d="M 216 104 L 220 96 L 224 104 Z" fill="#1d1d1d"/>
+<path d="M 96 216 L 104 220 L 96 224 Z" fill="#1d1d1d"/>
+<path d="M 176 216 L 184 220 L 176 224 Z" fill="#1d1d1d"/>
+<path d="M 256 216 L 264 220 L 256 224 Z" fill="#1d1d1d"/>
+<path d="M 96 136 L 104 140 L 96 144 Z" fill="#1d1d1d"/>
+<path d="M 176 136 L 184 140 L 176 144 Z" fill="#1d1d1d"/>
+<path d="M 256 136 L 264 140 L 256 144 Z" fill="#1d1d1d"/>
+<path d="M 94 294 L 106 300 L 94 306 Z" fill="#1d1d1d"/>
+<text x="100" y="324" font-size="18" text-anchor="middle" fill="#1d1d1d">a</text>
+<path d="M 94 54 L 106 60 L 94 66 Z" fill="#1d1d1d"/>
+<text x="100" y="48" font-size="18" text-anchor="middle" fill="#1d1d1d">a</text>
+<path d="M 294 266 L 300 254 L 306 266 Z" fill="#1d1d1d"/>
+<text x="316" y="266" font-size="18" text-anchor="middle" fill="#1d1d1d">b</text>
+<path d="M 54 266 L 60 254 L 66 266 Z" fill="#1d1d1d"/>
+<text x="44" y="266" font-size="18" text-anchor="middle" fill="#1d1d1d">b</text>
+<path d="M 174 294 L 186 300 L 174 306 Z" fill="#1d1d1d"/>
+<text x="180" y="324" font-size="18" text-anchor="middle" fill="#1d1d1d">a</text>
+<path d="M 174 54 L 186 60 L 174 66 Z" fill="#1d1d1d"/>
+<text x="180" y="48" font-size="18" text-anchor="middle" fill="#1d1d1d">a</text>
+<path d="M 294 186 L 300 174 L 306 186 Z" fill="#1d1d1d"/>
+<text x="316" y="186" font-size="18" text-anchor="middle" fill="#1d1d1d">b</text>
+<path d="M 54 186 L 60 174 L 66 186 Z" fill="#1d1d1d"/>
+<text x="44" y="186" font-size="18" text-anchor="middle" fill="#1d1d1d">b</text>
+<path d="M 254 294 L 266 300 L 254 306 Z" fill="#1d1d1d"/>
+<text x="260" y="324" font-size="18" text-anchor="middle" fill="#1d1d1d">a</text>
+<path d="M 254 54 L 266 60 L 254 66 Z" fill="#1d1d1d"/>
+<text x="260" y="48" font-size="18" text-anchor="middle" fill="#1d1d1d">a</text>
+<path d="M 294 106 L 300 94 L 306 106 Z" fill="#1d1d1d"/>
+<text x="316" y="106" font-size="18" text-anchor="middle" fill="#1d1d1d">b</text>
+<path d="M 54 106 L 60 94 L 66 106 Z" fill="#1d1d1d"/>
+<text x="44" y="106" font-size="18" text-anchor="middle" fill="#1d1d1d">b</text>
+<text x="100" y="266" font-size="16" text-anchor="middle" fill="#555555">1</text>
+<text x="180" y="266" font-size="16" text-anchor="middle" fill="#555555">2</text>
+<text x="260" y="266" font-size="16" text-anchor="middle" fill="#555555">3</text>
+<text x="100" y="186" font-size="16" text-anchor="middle" fill="#555555">4</text>
+<text x="180" y="186" font-size="16" text-anchor="middle" fill="#555555">5</text>
+<text x="260" y="186" font-size="16" text-anchor="middle" fill="#555555">6</text>
+<text x="100" y="106" font-size="16" text-anchor="middle" fill="#555555">7</text>
+<text x="180" y="106" font-size="16" text-anchor="middle" fill="#555555">8</text>
+<text x="260" y="106" font-size="16" text-anchor="middle" fill="#555555">9</text>
+<circle cx="60" cy="300" r="6" fill="#e76f51" stroke="#1d1d1d" stroke-width="1.5"/>
+<text x="52" y="324" font-size="14" text-anchor="end" fill="#1d1d1d">start</text>
+</svg>

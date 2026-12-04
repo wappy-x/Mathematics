@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" width="560" height="360" style="color:#24292f">
+<title>Left: the Poincare disc with a hyperbolic equilateral triangle of side 2, its sides arcs that meet the rim at right angles, and its median of length 1.539 drawn from the top corner to the midpoint of the opposite side. Right: the flat comparison triangle with the same sides, whose median is the square root of 3, 1.732</title>
+<rect x="0" y="0" width="560" height="360" rx="8" fill="#ffffff"/>
+<circle cx="180" cy="180" r="150" fill="none" stroke="#24292f" stroke-width="2"/>
+<path d="M180.0 104.2 A341.1 341.1 0 0 1 114.4 217.9 A341.1 341.1 0 0 1 245.6 217.9 A341.1 341.1 0 0 1 180.0 104.2 Z" fill="#2a9d8f" fill-opacity="0.15" stroke="#24292f" stroke-width="2.2"/>
+<line x1="180.0" y1="104.2" x2="180.0" y2="211.5" stroke="#e76f51" stroke-width="2.2" stroke-dasharray="6 4"/>
+<circle cx="180.0" cy="104.2" r="3" fill="#24292f"/>
+<circle cx="114.4" cy="217.9" r="3" fill="#24292f"/>
+<circle cx="245.6" cy="217.9" r="3" fill="#24292f"/>
+<circle cx="180.0" cy="211.5" r="3" fill="#24292f"/>
+<text x="188.0" y="98.2" font-size="13" fill="#24292f">x</text>
+<text x="100.4" y="231.9" font-size="13" fill="#24292f">y</text>
+<text x="251.6" y="231.9" font-size="13" fill="#24292f">z</text>
+<text x="186.0" y="227.5" font-size="13" fill="#24292f">m</text>
+<text x="188.0" y="168.0" font-size="12" fill="#e76f51">median 1.539</text>
+<text x="180" y="350" font-size="13" text-anchor="middle" fill="#24292f">hyperbolic plane, Poincare disc: sides 2</text>
+<path d="M450.0 120.0 L390.0 223.9 L510.0 223.9 Z" fill="#2a9d8f" fill-opacity="0.15" stroke="#24292f" stroke-width="2.2"/>
+<line x1="450.0" y1="120.0" x2="450.0" y2="223.9" stroke="#e76f51" stroke-width="2.2" stroke-dasharray="6 4"/>
+<circle cx="450.0" cy="120.0" r="3" fill="#24292f"/>
+<circle cx="390.0" cy="223.9" r="3" fill="#24292f"/>
+<circle cx="510.0" cy="223.9" r="3" fill="#24292f"/>
+<circle cx="450.0" cy="223.9" r="3" fill="#24292f"/>
+<text x="458.0" y="190.0" font-size="12" fill="#e76f51">median 1.732</text>
+<text x="450" y="350" font-size="13" text-anchor="middle" fill="#24292f">flat comparison: sides 2</text>
+<text x="450" y="263.9" font-size="11" text-anchor="middle" fill="#24292f">60 px per unit</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 380" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<title>Slices of the Lorentz cone at heights 3 and 1, drawn to scale at 40 units per 1, with the point (1, 2) and the line through the centre that measures its two eigenvalues</title>
+<rect x="0" y="0" width="380" height="380" fill="#ffffff"/>
+<line x1="40" y1="175" x2="340" y2="175" stroke="#1d1d1d" stroke-width="0.8" stroke-opacity="0.5"/>
+<line x1="190" y1="25" x2="190" y2="305" stroke="#1d1d1d" stroke-width="0.8" stroke-opacity="0.5"/>
+<text x="344" y="179" fill="#1d1d1d">a</text>
+<text x="194" y="22" fill="#1d1d1d">b</text>
+<circle cx="190" cy="175" r="120" fill="#2a9d8f" fill-opacity="0.12" stroke="#1d1d1d" stroke-width="1.6"/>
+<circle cx="190" cy="175" r="40" fill="none" stroke="#1d1d1d" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="136.334" y1="282.331" x2="230" y2="95" stroke="#264653" stroke-width="2.4"/>
+<line x1="230" y1="95" x2="243.666" y2="67.669" stroke="#e76f51" stroke-width="3.2"/>
+<circle cx="190" cy="175" r="3" fill="#1d1d1d"/>
+<circle cx="230" cy="95" r="4.5" fill="#1d1d1d"/>
+<circle cx="243.666" cy="67.669" r="3" fill="#e76f51"/>
+<circle cx="136.334" cy="282.331" r="3" fill="#264653"/>
+<text x="222" y="99" text-anchor="end" fill="#1d1d1d">(a, b) = (1, 2)</text>
+<text x="250" y="64" font-size="11" fill="#e76f51">0.764 to the near rim</text>
+<text x="30" y="298" fill="#264653">5.236 to the far rim</text>
+<text x="20" y="328" font-size="11" fill="#1d1d1d">solid circle: the slice at height x0 = 3, radius 3</text>
+<text x="20" y="344" font-size="11" fill="#1d1d1d">dashed circle: the slice at height x0 = 1, radius 1</text>
+<text x="20" y="360" font-size="11" fill="#1d1d1d">(1, 2) is inside the solid circle and outside the dashed one</text>
+</svg>

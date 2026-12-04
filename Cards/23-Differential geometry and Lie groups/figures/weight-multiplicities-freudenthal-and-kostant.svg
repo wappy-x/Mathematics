@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 400" width="420" height="400" font-family="Helvetica, Arial, sans-serif">
+<title>Weight diagram of the 27-dimensional representation V(2,2) of sl(3), multiplicities 1, 2 and 3</title>
+<rect x="0" y="0" width="420" height="400" fill="#ffffff"/>
+<polygon points="330.0,200.0 270.0,96.1 150.0,96.1 90.0,200.0 150.0,303.9 270.0,303.9" fill="none" stroke="#1d1d1d" stroke-width="1.2"/>
+<polygon points="270.0,200.0 240.0,148.0 180.0,148.0 150.0,200.0 180.0,252.0 240.0,252.0" fill="none" stroke="#1d1d1d" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="150.0" cy="96.1" r="4" fill="#1d1d1d"/>
+<circle cx="120.0" cy="148.0" r="4" fill="#1d1d1d"/>
+<circle cx="210.0" cy="96.1" r="4" fill="#1d1d1d"/>
+<circle cx="90.0" cy="200.0" r="4" fill="#1d1d1d"/>
+<circle cx="180.0" cy="148.0" r="4" fill="#1d1d1d"/>
+<circle cx="180.0" cy="148.0" r="9" fill="none" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="270.0" cy="96.1" r="4" fill="#1d1d1d"/>
+<circle cx="150.0" cy="200.0" r="4" fill="#1d1d1d"/>
+<circle cx="150.0" cy="200.0" r="9" fill="none" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="240.0" cy="148.0" r="4" fill="#1d1d1d"/>
+<circle cx="240.0" cy="148.0" r="9" fill="none" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="120.0" cy="252.0" r="4" fill="#1d1d1d"/>
+<circle cx="210.0" cy="200.0" r="4" fill="#1d1d1d"/>
+<circle cx="210.0" cy="200.0" r="9" fill="none" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="210.0" cy="200.0" r="14" fill="none" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="300.0" cy="148.0" r="4" fill="#1d1d1d"/>
+<circle cx="180.0" cy="252.0" r="4" fill="#1d1d1d"/>
+<circle cx="180.0" cy="252.0" r="9" fill="none" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="270.0" cy="200.0" r="4" fill="#1d1d1d"/>
+<circle cx="270.0" cy="200.0" r="9" fill="none" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="150.0" cy="303.9" r="4" fill="#1d1d1d"/>
+<circle cx="240.0" cy="252.0" r="4" fill="#1d1d1d"/>
+<circle cx="240.0" cy="252.0" r="9" fill="none" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="330.0" cy="200.0" r="4" fill="#1d1d1d"/>
+<circle cx="210.0" cy="303.9" r="4" fill="#1d1d1d"/>
+<circle cx="300.0" cy="252.0" r="4" fill="#1d1d1d"/>
+<circle cx="270.0" cy="303.9" r="4" fill="#1d1d1d"/>
+<text x="278.0" y="88.1" font-size="13" fill="#1d1d1d">top weight (2, 2)</text>
+<text x="90.0" y="325.9" font-size="13" fill="#1d1d1d">lowest (-2, -2)</text>
+<text x="228.0" y="205.0" font-size="13" fill="#1d1d1d">0</text>
+<text x="210" y="352" font-size="13" text-anchor="middle" fill="#1d1d1d">dot = multiplicity 1, one ring = 2, two rings = 3</text>
+<text x="210" y="374" font-size="12" text-anchor="middle" fill="#1d1d1d">12 + 6 x 2 + 3 = 27; neighbouring dots are one root apart (60 px)</text>
+</svg>

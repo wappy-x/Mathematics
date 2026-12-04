@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 280" width="500" height="280">
+<title>The braid relation: sigma1 sigma2 sigma1 and sigma2 sigma1 sigma2 are the same braid on three strands</title>
+<rect x="0" y="0" width="500" height="280" fill="#ffffff"/>
+<g font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1d1d1d" stroke-width="5" stroke-linecap="round">
+<line x1="200" y1="50" x2="200" y2="110" stroke="#2e7d32"/>
+<line x1="140.0" y1="50.0" x2="118.4" y2="71.6" stroke="#1f5f9e"/>
+<line x1="101.6" y1="88.4" x2="80.0" y2="110.0" stroke="#1f5f9e"/>
+<line x1="80" y1="50" x2="140" y2="110" stroke="#b03a2e"/>
+<line x1="80" y1="110" x2="80" y2="170" stroke="#1f5f9e"/>
+<line x1="200.0" y1="110.0" x2="178.4" y2="131.6" stroke="#2e7d32"/>
+<line x1="161.6" y1="148.4" x2="140.0" y2="170.0" stroke="#2e7d32"/>
+<line x1="140" y1="110" x2="200" y2="170" stroke="#b03a2e"/>
+<line x1="200" y1="170" x2="200" y2="230" stroke="#b03a2e"/>
+<line x1="140.0" y1="170.0" x2="118.4" y2="191.6" stroke="#2e7d32"/>
+<line x1="101.6" y1="208.4" x2="80.0" y2="230.0" stroke="#2e7d32"/>
+<line x1="80" y1="170" x2="140" y2="230" stroke="#1f5f9e"/>
+<text x="80" y="36" text-anchor="middle">1</text>
+<text x="140" y="36" text-anchor="middle">2</text>
+<text x="200" y="36" text-anchor="middle">3</text>
+<text x="140" y="262" text-anchor="middle">σ1 σ2 σ1</text>
+<line x1="340" y1="50" x2="340" y2="110" stroke="#b03a2e"/>
+<line x1="460.0" y1="50.0" x2="438.4" y2="71.6" stroke="#2e7d32"/>
+<line x1="421.6" y1="88.4" x2="400.0" y2="110.0" stroke="#2e7d32"/>
+<line x1="400" y1="50" x2="460" y2="110" stroke="#1f5f9e"/>
+<line x1="460" y1="110" x2="460" y2="170" stroke="#1f5f9e"/>
+<line x1="400.0" y1="110.0" x2="378.4" y2="131.6" stroke="#2e7d32"/>
+<line x1="361.6" y1="148.4" x2="340.0" y2="170.0" stroke="#2e7d32"/>
+<line x1="340" y1="110" x2="400" y2="170" stroke="#b03a2e"/>
+<line x1="340" y1="170" x2="340" y2="230" stroke="#2e7d32"/>
+<line x1="460.0" y1="170.0" x2="438.4" y2="191.6" stroke="#1f5f9e"/>
+<line x1="421.6" y1="208.4" x2="400.0" y2="230.0" stroke="#1f5f9e"/>
+<line x1="400" y1="170" x2="460" y2="230" stroke="#b03a2e"/>
+<text x="340" y="36" text-anchor="middle">1</text>
+<text x="400" y="36" text-anchor="middle">2</text>
+<text x="460" y="36" text-anchor="middle">3</text>
+<text x="400" y="262" text-anchor="middle">σ2 σ1 σ2</text>
+<text x="250" y="146" text-anchor="middle" font-size="28">=</text>
+</g>
+</svg>

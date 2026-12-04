@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 380" width="420" height="380" font-family="Georgia, serif">
+<title>The Fano plane: the seven octonion units and the seven lines of the rule e_i e_(i+1) = e_(i+3)</title>
+<rect x="0" y="0" width="420" height="380" fill="#ffffff"/>
+<g stroke="#1d1d1d" stroke-width="2" fill="none">
+<line x1="210.00" y1="50.00" x2="60.00" y2="309.81"/>
+<line x1="60.00" y1="309.81" x2="360.00" y2="309.81"/>
+<line x1="360.00" y1="309.81" x2="210.00" y2="50.00"/>
+<line x1="60.00" y1="309.81" x2="285.00" y2="179.90"/>
+<line x1="360.00" y1="309.81" x2="135.00" y2="179.90"/>
+<line x1="210.00" y1="50.00" x2="210.00" y2="309.81"/>
+<circle cx="210.00" cy="223.21" r="86.60"/>
+</g>
+<path d="M255.0 127.9 L245.8 122.8 L255.2 117.4 Z" fill="#1d1d1d"/>
+<path d="M330.0 257.8 L320.8 252.8 L330.2 247.4 Z" fill="#1d1d1d"/>
+<path d="M270.0 309.8 L279.0 304.4 L279.0 315.2 Z" fill="#1d1d1d"/>
+<path d="M120.0 309.8 L129.0 304.4 L129.0 315.2 Z" fill="#1d1d1d"/>
+<path d="M105.0 231.9 L105.2 242.4 L95.8 237.0 Z" fill="#1d1d1d"/>
+<path d="M180.0 102.0 L180.2 112.5 L170.8 107.1 Z" fill="#1d1d1d"/>
+<path d="M180.3 240.4 L175.2 249.5 L169.8 240.2 Z" fill="#1d1d1d"/>
+<path d="M261.3 193.6 L256.2 202.8 L250.8 193.4 Z" fill="#1d1d1d"/>
+<path d="M239.7 240.4 L250.2 240.2 L244.8 249.5 Z" fill="#1d1d1d"/>
+<path d="M158.7 193.6 L169.2 193.4 L163.8 202.8 Z" fill="#1d1d1d"/>
+<path d="M210.0 188.9 L204.6 179.9 L215.4 179.9 Z" fill="#1d1d1d"/>
+<path d="M210.0 282.4 L204.6 273.4 L215.4 273.4 Z" fill="#1d1d1d"/>
+<path d="M158.9 293.7 L169.4 293.5 L164.0 302.9 Z" fill="#1d1d1d"/>
+<path d="M174.5 143.7 L169.4 152.9 L164.0 143.5 Z" fill="#1d1d1d"/>
+<path d="M296.6 232.2 L291.2 223.2 L302.0 223.2 Z" fill="#1d1d1d"/>
+<circle cx="210.00" cy="50.00" r="6" fill="#ffffff" stroke="#1d1d1d" stroke-width="2"/>
+<text x="210.00" y="36.00" font-size="18" text-anchor="middle" fill="#1d1d1d">e<tspan font-size="13" dy="4">3</tspan></text>
+<circle cx="60.00" cy="309.81" r="6" fill="#ffffff" stroke="#1d1d1d" stroke-width="2"/>
+<text x="38.00" y="329.81" font-size="18" text-anchor="middle" fill="#1d1d1d">e<tspan font-size="13" dy="4">5</tspan></text>
+<circle cx="360.00" cy="309.81" r="6" fill="#ffffff" stroke="#1d1d1d" stroke-width="2"/>
+<text x="382.00" y="329.81" font-size="18" text-anchor="middle" fill="#1d1d1d">e<tspan font-size="13" dy="4">6</tspan></text>
+<circle cx="210.00" cy="223.21" r="6" fill="#ffffff" stroke="#1d1d1d" stroke-width="2"/>
+<text x="234.00" y="229.21" font-size="18" text-anchor="middle" fill="#1d1d1d">e<tspan font-size="13" dy="4">7</tspan></text>
+<circle cx="135.00" cy="179.90" r="6" fill="#ffffff" stroke="#1d1d1d" stroke-width="2"/>
+<text x="111.00" y="181.90" font-size="18" text-anchor="middle" fill="#1d1d1d">e<tspan font-size="13" dy="4">2</tspan></text>
+<circle cx="285.00" cy="179.90" r="6" fill="#ffffff" stroke="#1d1d1d" stroke-width="2"/>
+<text x="309.00" y="181.90" font-size="18" text-anchor="middle" fill="#1d1d1d">e<tspan font-size="13" dy="4">4</tspan></text>
+<circle cx="210.00" cy="309.81" r="6" fill="#ffffff" stroke="#1d1d1d" stroke-width="2"/>
+<text x="210.00" y="339.81" font-size="18" text-anchor="middle" fill="#1d1d1d">e<tspan font-size="13" dy="4">1</tspan></text>
+<text x="210" y="368" font-size="13" text-anchor="middle" fill="#1d1d1d">Read each line along its arrows: a b = c, as in e1 e2 = e4</text>
+</svg>

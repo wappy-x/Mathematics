@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" width="440" height="290" font-family="Helvetica, Arial, sans-serif" font-size="12">
+  <title>The axis of g = [[2, 1], [1, 1]] in the upper half-plane: a half-circle from -0.618034 to 1.618034, with the orbit of i and the off-axis point 2i</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1d1d1d"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="440" height="290" fill="#ffffff"/>
+  <!-- scale: 100 units per 1, origin (0, 0) of the half-plane at (170, 250) -->
+  <line x1="20" y1="250" x2="430" y2="250" stroke="#1d1d1d" stroke-width="1.5"/>
+  <line x1="170" y1="250" x2="170" y2="20" stroke="#888888" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="170" y1="246" x2="170" y2="254" stroke="#1d1d1d"/>
+  <line x1="270" y1="246" x2="270" y2="254" stroke="#1d1d1d"/>
+  <text x="170" y="268" text-anchor="middle">0</text>
+  <text x="270" y="268" text-anchor="middle">1</text>
+  <text x="430" y="266" text-anchor="end">real line, y = 0</text>
+  <!-- the axis of g: centre 0.5, radius 1.118034 -->
+  <path d="M 108.1966 250 A 111.8034 111.8034 0 0 1 331.8034 250" fill="none" stroke="#1d1d1d" stroke-width="2"/>
+  <path d="M 196.0 140.8 A 111.8034 111.8034 0 0 1 244.0 140.8" fill="none" stroke="#1d1d1d" stroke-width="1" marker-end="url(#arr)" transform="translate(0 -14)"/>
+  <text x="430" y="24" text-anchor="end">on the axis every point moves 1.924847</text>
+  <text x="430" y="40" text-anchor="end">2i, off the axis, moves 2.212726</text>
+  <!-- fixed points -->
+  <circle cx="108.1966" cy="250" r="4" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.5"/>
+  <circle cx="331.8034" cy="250" r="4" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.5"/>
+  <text x="108.2" y="284" text-anchor="middle">-0.618034 (repels)</text>
+  <text x="340" y="284" text-anchor="middle">1.618034 (attracts)</text>
+  <!-- orbit of i -->
+  <circle cx="110" cy="230" r="3.5" fill="#1d1d1d"/>
+  <text x="98" y="226" text-anchor="end">g⁻¹i</text>
+  <circle cx="170" cy="150" r="3.5" fill="#1d1d1d"/>
+  <text x="162" y="146" text-anchor="end">i</text>
+  <circle cx="320" cy="200" r="3.5" fill="#1d1d1d"/>
+  <text x="312" y="216" text-anchor="end">g i</text>
+  <circle cx="331.5385" cy="242.3077" r="3" fill="#1d1d1d"/>
+  <text x="340" y="236">g² i</text>
+  <!-- an off-axis point and its image -->
+  <circle cx="170" cy="50" r="3.5" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.5"/>
+  <text x="178" y="46">2i</text>
+  <circle cx="350" cy="210" r="3.5" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.5"/>
+  <text x="358" y="206">g(2i)</text>
+</svg>

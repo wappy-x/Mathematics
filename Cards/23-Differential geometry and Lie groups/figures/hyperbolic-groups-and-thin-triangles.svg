@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<title>Left: a triangle in the grid Z^2 with corners (0,0), (8,0), (0,8) and a staircase third side; the staircase point (4,4) is 4 steps from both other sides. Right: the ideal triangle with corners -1, 1 and infinity in the half-plane; its top point i is 0.881 from the side Re z = 1.</title>
+<rect x="0" y="0" width="840" height="420" fill="#ffffff"/>
+<line x1="40" y1="360" x2="40" y2="72" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="40" y1="360" x2="328" y2="360" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="76" y1="360" x2="76" y2="72" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="40" y1="324" x2="328" y2="324" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="112" y1="360" x2="112" y2="72" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="40" y1="288" x2="328" y2="288" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="148" y1="360" x2="148" y2="72" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="40" y1="252" x2="328" y2="252" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="184" y1="360" x2="184" y2="72" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="40" y1="216" x2="328" y2="216" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="220" y1="360" x2="220" y2="72" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="40" y1="180" x2="328" y2="180" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="256" y1="360" x2="256" y2="72" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="40" y1="144" x2="328" y2="144" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="292" y1="360" x2="292" y2="72" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="40" y1="108" x2="328" y2="108" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="328" y1="360" x2="328" y2="72" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="40" y1="72" x2="328" y2="72" stroke="#d9d9d9" stroke-width="1"/>
+<polyline points="328,360 328,324 292,324 292,288 256,288 256,252 220,252 220,216 184,216 184,180 148,180 148,144 112,144 112,108 76,108 76,72 40,72" fill="none" stroke="#1d1d1d" stroke-width="3"/>
+<line x1="40" y1="360" x2="328" y2="360" stroke="#1d1d1d" stroke-width="3"/>
+<line x1="40" y1="360" x2="40" y2="72" stroke="#1d1d1d" stroke-width="3"/>
+<line x1="184" y1="216" x2="184" y2="360" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="6 4"/>
+<line x1="184" y1="216" x2="40" y2="216" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="184" cy="216" r="5" fill="#c0392b"/>
+<text x="192" y="208" fill="#1d1d1d">(4, 4)</text>
+<text x="190" y="288" fill="#c0392b">4</text><text x="108" y="210" fill="#c0392b">4</text>
+<text x="10" y="380" fill="#1d1d1d">(0, 0)</text>
+<text x="312" y="380" fill="#1d1d1d">(8, 0)</text>
+<text x="10" y="64" fill="#1d1d1d">(0, 8)</text>
+<text x="40" y="410" fill="#1d1d1d">Grid Z², n = 8: slimness 4 = n/2</text>
+<line x1="426.0" y1="360" x2="834.0" y2="360" stroke="#7f7f7f" stroke-width="1.5"/>
+<line x1="510" y1="360" x2="510" y2="48.0" stroke="#1d1d1d" stroke-width="3"/>
+<line x1="750" y1="360" x2="750" y2="48.0" stroke="#1d1d1d" stroke-width="3"/>
+<path d="M 510 360 A 120 120 0 0 1 750 360" fill="none" stroke="#1d1d1d" stroke-width="3"/>
+<path d="M 630 240 A 169.706 169.706 0 0 1 750 190.294" fill="none" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="630" cy="240" r="5" fill="#c0392b"/><circle cx="750" cy="190.294" r="5" fill="#c0392b"/>
+<text x="618" y="262" fill="#1d1d1d">i</text>
+<text x="758" y="195.294" fill="#1d1d1d">(1, 1.414)</text>
+<text x="654.0" y="174.0" fill="#c0392b">0.881</text>
+<text x="505" y="380" fill="#1d1d1d">−1</text>
+<text x="625" y="380" fill="#1d1d1d">0</text>
+<text x="745" y="380" fill="#1d1d1d">1</text>
+<text x="758" y="60.0" fill="#1d1d1d">to ∞</text><text x="466" y="60.0" fill="#1d1d1d">to ∞</text>
+<text x="456.0" y="410" fill="#1d1d1d">Ideal triangle: slimness ln(1 + √2) = 0.881</text>
+</svg>

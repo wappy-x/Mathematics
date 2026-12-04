@@ -1,0 +1,283 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" width="480" height="240">
+<title>The Farey tessellation of the upper half-plane and its dual tree</title>
+<rect x="0" y="0" width="480" height="240" fill="#ffffff"/>
+<path d="M 40.00 205.00 A 6.25 6.25 0 0 1 52.50 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 40.00 205.00 A 7.14 7.14 0 0 1 54.29 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 40.00 205.00 A 8.33 8.33 0 0 1 56.67 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 40.00 205.00 A 10.00 10.00 0 0 1 60.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 40.00 205.00 A 12.50 12.50 0 0 1 65.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 40.00 205.00 A 16.67 16.67 0 0 1 73.33 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 40.00 205.00 A 25.00 25.00 0 0 1 90.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 40.00 205.00 A 50.00 50.00 0 0 1 140.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 56.67 205.00 A 1.67 1.67 0 0 1 60.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 60.00 205.00 A 2.50 2.50 0 0 1 65.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 65.00 205.00 A 1.79 1.79 0 0 1 68.57 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 65.00 205.00 A 4.17 4.17 0 0 1 73.33 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 68.57 205.00 A 2.38 2.38 0 0 1 73.33 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 73.33 205.00 A 2.08 2.08 0 0 1 77.50 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 73.33 205.00 A 3.33 3.33 0 0 1 80.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 73.33 205.00 A 8.33 8.33 0 0 1 90.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 77.50 205.00 A 1.25 1.25 0 0 1 80.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 80.00 205.00 A 1.43 1.43 0 0 1 82.86 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 80.00 205.00 A 5.00 5.00 0 0 1 90.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 82.86 205.00 A 3.57 3.57 0 0 1 90.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 90.00 205.00 A 3.57 3.57 0 0 1 97.14 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 90.00 205.00 A 5.00 5.00 0 0 1 100.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 90.00 205.00 A 8.33 8.33 0 0 1 106.67 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 90.00 205.00 A 25.00 25.00 0 0 1 140.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 97.14 205.00 A 1.43 1.43 0 0 1 100.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 100.00 205.00 A 1.25 1.25 0 0 1 102.50 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 100.00 205.00 A 3.33 3.33 0 0 1 106.67 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 102.50 205.00 A 2.08 2.08 0 0 1 106.67 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 106.67 205.00 A 2.38 2.38 0 0 1 111.43 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 106.67 205.00 A 4.17 4.17 0 0 1 115.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 106.67 205.00 A 16.67 16.67 0 0 1 140.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 111.43 205.00 A 1.79 1.79 0 0 1 115.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 115.00 205.00 A 2.50 2.50 0 0 1 120.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 115.00 205.00 A 12.50 12.50 0 0 1 140.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 120.00 205.00 A 1.67 1.67 0 0 1 123.33 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 120.00 205.00 A 10.00 10.00 0 0 1 140.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 123.33 205.00 A 8.33 8.33 0 0 1 140.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 125.71 205.00 A 7.14 7.14 0 0 1 140.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 127.50 205.00 A 6.25 6.25 0 0 1 140.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 140.00 205.00 A 6.25 6.25 0 0 1 152.50 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 140.00 205.00 A 7.14 7.14 0 0 1 154.29 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 140.00 205.00 A 8.33 8.33 0 0 1 156.67 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 140.00 205.00 A 10.00 10.00 0 0 1 160.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 140.00 205.00 A 12.50 12.50 0 0 1 165.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 140.00 205.00 A 16.67 16.67 0 0 1 173.33 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 140.00 205.00 A 25.00 25.00 0 0 1 190.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 140.00 205.00 A 50.00 50.00 0 0 1 240.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 156.67 205.00 A 1.67 1.67 0 0 1 160.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 160.00 205.00 A 2.50 2.50 0 0 1 165.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 165.00 205.00 A 1.79 1.79 0 0 1 168.57 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 165.00 205.00 A 4.17 4.17 0 0 1 173.33 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 168.57 205.00 A 2.38 2.38 0 0 1 173.33 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 173.33 205.00 A 2.08 2.08 0 0 1 177.50 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 173.33 205.00 A 3.33 3.33 0 0 1 180.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 173.33 205.00 A 8.33 8.33 0 0 1 190.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 177.50 205.00 A 1.25 1.25 0 0 1 180.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 180.00 205.00 A 1.43 1.43 0 0 1 182.86 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 180.00 205.00 A 5.00 5.00 0 0 1 190.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 182.86 205.00 A 3.57 3.57 0 0 1 190.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 190.00 205.00 A 3.57 3.57 0 0 1 197.14 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 190.00 205.00 A 5.00 5.00 0 0 1 200.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 190.00 205.00 A 8.33 8.33 0 0 1 206.67 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 190.00 205.00 A 25.00 25.00 0 0 1 240.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 197.14 205.00 A 1.43 1.43 0 0 1 200.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 200.00 205.00 A 1.25 1.25 0 0 1 202.50 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 200.00 205.00 A 3.33 3.33 0 0 1 206.67 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 202.50 205.00 A 2.08 2.08 0 0 1 206.67 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 206.67 205.00 A 2.38 2.38 0 0 1 211.43 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 206.67 205.00 A 4.17 4.17 0 0 1 215.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 206.67 205.00 A 16.67 16.67 0 0 1 240.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 211.43 205.00 A 1.79 1.79 0 0 1 215.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 215.00 205.00 A 2.50 2.50 0 0 1 220.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 215.00 205.00 A 12.50 12.50 0 0 1 240.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 220.00 205.00 A 1.67 1.67 0 0 1 223.33 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 220.00 205.00 A 10.00 10.00 0 0 1 240.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 223.33 205.00 A 8.33 8.33 0 0 1 240.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 225.71 205.00 A 7.14 7.14 0 0 1 240.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 227.50 205.00 A 6.25 6.25 0 0 1 240.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 240.00 205.00 A 6.25 6.25 0 0 1 252.50 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 240.00 205.00 A 7.14 7.14 0 0 1 254.29 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 240.00 205.00 A 8.33 8.33 0 0 1 256.67 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 240.00 205.00 A 10.00 10.00 0 0 1 260.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 240.00 205.00 A 12.50 12.50 0 0 1 265.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 240.00 205.00 A 16.67 16.67 0 0 1 273.33 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 240.00 205.00 A 25.00 25.00 0 0 1 290.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 240.00 205.00 A 50.00 50.00 0 0 1 340.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 256.67 205.00 A 1.67 1.67 0 0 1 260.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 260.00 205.00 A 2.50 2.50 0 0 1 265.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 265.00 205.00 A 1.79 1.79 0 0 1 268.57 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 265.00 205.00 A 4.17 4.17 0 0 1 273.33 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 268.57 205.00 A 2.38 2.38 0 0 1 273.33 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 273.33 205.00 A 2.08 2.08 0 0 1 277.50 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 273.33 205.00 A 3.33 3.33 0 0 1 280.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 273.33 205.00 A 8.33 8.33 0 0 1 290.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 277.50 205.00 A 1.25 1.25 0 0 1 280.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 280.00 205.00 A 1.43 1.43 0 0 1 282.86 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 280.00 205.00 A 5.00 5.00 0 0 1 290.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 282.86 205.00 A 3.57 3.57 0 0 1 290.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 290.00 205.00 A 3.57 3.57 0 0 1 297.14 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 290.00 205.00 A 5.00 5.00 0 0 1 300.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 290.00 205.00 A 8.33 8.33 0 0 1 306.67 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 290.00 205.00 A 25.00 25.00 0 0 1 340.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 297.14 205.00 A 1.43 1.43 0 0 1 300.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 300.00 205.00 A 1.25 1.25 0 0 1 302.50 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 300.00 205.00 A 3.33 3.33 0 0 1 306.67 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 302.50 205.00 A 2.08 2.08 0 0 1 306.67 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 306.67 205.00 A 2.38 2.38 0 0 1 311.43 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 306.67 205.00 A 4.17 4.17 0 0 1 315.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 306.67 205.00 A 16.67 16.67 0 0 1 340.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 311.43 205.00 A 1.79 1.79 0 0 1 315.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 315.00 205.00 A 2.50 2.50 0 0 1 320.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 315.00 205.00 A 12.50 12.50 0 0 1 340.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 320.00 205.00 A 1.67 1.67 0 0 1 323.33 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 320.00 205.00 A 10.00 10.00 0 0 1 340.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 323.33 205.00 A 8.33 8.33 0 0 1 340.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 325.71 205.00 A 7.14 7.14 0 0 1 340.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 327.50 205.00 A 6.25 6.25 0 0 1 340.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 340.00 205.00 A 6.25 6.25 0 0 1 352.50 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 340.00 205.00 A 7.14 7.14 0 0 1 354.29 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 340.00 205.00 A 8.33 8.33 0 0 1 356.67 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 340.00 205.00 A 10.00 10.00 0 0 1 360.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 340.00 205.00 A 12.50 12.50 0 0 1 365.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 340.00 205.00 A 16.67 16.67 0 0 1 373.33 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 340.00 205.00 A 25.00 25.00 0 0 1 390.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 340.00 205.00 A 50.00 50.00 0 0 1 440.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 356.67 205.00 A 1.67 1.67 0 0 1 360.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 360.00 205.00 A 2.50 2.50 0 0 1 365.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 365.00 205.00 A 1.79 1.79 0 0 1 368.57 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 365.00 205.00 A 4.17 4.17 0 0 1 373.33 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 368.57 205.00 A 2.38 2.38 0 0 1 373.33 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 373.33 205.00 A 2.08 2.08 0 0 1 377.50 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 373.33 205.00 A 3.33 3.33 0 0 1 380.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 373.33 205.00 A 8.33 8.33 0 0 1 390.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 377.50 205.00 A 1.25 1.25 0 0 1 380.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 380.00 205.00 A 1.43 1.43 0 0 1 382.86 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 380.00 205.00 A 5.00 5.00 0 0 1 390.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 382.86 205.00 A 3.57 3.57 0 0 1 390.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 390.00 205.00 A 3.57 3.57 0 0 1 397.14 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 390.00 205.00 A 5.00 5.00 0 0 1 400.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 390.00 205.00 A 8.33 8.33 0 0 1 406.67 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 390.00 205.00 A 25.00 25.00 0 0 1 440.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 397.14 205.00 A 1.43 1.43 0 0 1 400.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 400.00 205.00 A 1.25 1.25 0 0 1 402.50 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 400.00 205.00 A 3.33 3.33 0 0 1 406.67 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 402.50 205.00 A 2.08 2.08 0 0 1 406.67 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 406.67 205.00 A 2.38 2.38 0 0 1 411.43 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 406.67 205.00 A 4.17 4.17 0 0 1 415.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 406.67 205.00 A 16.67 16.67 0 0 1 440.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 411.43 205.00 A 1.79 1.79 0 0 1 415.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 415.00 205.00 A 2.50 2.50 0 0 1 420.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 415.00 205.00 A 12.50 12.50 0 0 1 440.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 420.00 205.00 A 1.67 1.67 0 0 1 423.33 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 420.00 205.00 A 10.00 10.00 0 0 1 440.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 423.33 205.00 A 8.33 8.33 0 0 1 440.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 425.71 205.00 A 7.14 7.14 0 0 1 440.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<path d="M 427.50 205.00 A 6.25 6.25 0 0 1 440.00 205.00" fill="none" stroke="#9a9a9a" stroke-width="0.8"/>
+<line x1="40" y1="205" x2="40" y2="8" stroke="#9a9a9a" stroke-width="0.8"/>
+<line x1="140" y1="205" x2="140" y2="8" stroke="#9a9a9a" stroke-width="0.8"/>
+<line x1="240" y1="205" x2="240" y2="8" stroke="#9a9a9a" stroke-width="0.8"/>
+<line x1="340" y1="205" x2="340" y2="8" stroke="#9a9a9a" stroke-width="0.8"/>
+<line x1="440" y1="205" x2="440" y2="8" stroke="#9a9a9a" stroke-width="0.8"/>
+<line x1="10.000000000000028" y1="205" x2="470.0" y2="205" stroke="#1d1d1d" stroke-width="1"/>
+<text x="40" y="220" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1d1d1d">-2</text>
+<text x="140" y="220" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1d1d1d">-1</text>
+<text x="240" y="220" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1d1d1d">0</text>
+<text x="340" y="220" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1d1d1d">1</text>
+<text x="440" y="220" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1d1d1d">2</text>
+<polyline points="140.00,105.00 145.23,105.14 150.45,105.55 155.64,106.23 160.79,107.19 165.88,108.41 170.90,109.89 175.84,111.64 180.67,113.65 185.40,115.90 190.00,118.40" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="240.00,105.00 234.77,105.14 229.55,105.55 224.36,106.23 219.21,107.19 214.12,108.41 209.10,109.89 204.16,111.64 199.33,113.65 194.60,115.90 190.00,118.40" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="190.00,155.00 190.00,152.31 190.00,149.47 190.00,146.46 190.00,143.26 190.00,139.84 190.00,136.18 190.00,132.25 190.00,128.01 190.00,123.41 190.00,118.40" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="190.00,155.00 190.00,157.55 190.00,159.98 190.00,162.30 190.00,164.51 190.00,166.63 190.00,168.67 190.00,170.64 190.00,172.53 190.00,174.36 190.00,176.13" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="200.00,185.00 199.34,184.15 198.63,183.29 197.85,182.42 197.01,181.53 196.08,180.64 195.07,179.73 193.97,178.82 192.76,177.92 191.45,177.02 190.00,176.13" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="180.00,185.00 180.66,184.15 181.37,183.29 182.15,182.42 182.99,181.53 183.92,180.64 184.93,179.73 186.03,178.82 187.24,177.92 188.55,177.02 190.00,176.13" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="40.00,105.00 45.23,105.14 50.45,105.55 55.64,106.23 60.79,107.19 65.88,108.41 70.90,109.89 75.84,111.64 80.67,113.65 85.40,115.90 90.00,118.40" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="140.00,105.00 134.77,105.14 129.55,105.55 124.36,106.23 119.21,107.19 114.12,108.41 109.10,109.89 104.16,111.64 99.33,113.65 94.60,115.90 90.00,118.40" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="90.00,155.00 90.00,152.31 90.00,149.47 90.00,146.46 90.00,143.26 90.00,139.84 90.00,136.18 90.00,132.25 90.00,128.01 90.00,123.41 90.00,118.40" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="240.00,105.00 245.23,105.14 250.45,105.55 255.64,106.23 260.79,107.19 265.88,108.41 270.90,109.89 275.84,111.64 280.67,113.65 285.40,115.90 290.00,118.40" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="340.00,105.00 334.77,105.14 329.55,105.55 324.36,106.23 319.21,107.19 314.12,108.41 309.10,109.89 304.16,111.64 299.33,113.65 294.60,115.90 290.00,118.40" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="290.00,155.00 290.00,152.31 290.00,149.47 290.00,146.46 290.00,143.26 290.00,139.84 290.00,136.18 290.00,132.25 290.00,128.01 290.00,123.41 290.00,118.40" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="170.00,195.00 170.43,194.69 170.89,194.39 171.38,194.10 171.90,193.82 172.45,193.56 173.03,193.32 173.65,193.11 174.30,192.92 174.99,192.75 175.71,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="180.00,185.00 179.40,185.83 178.84,186.64 178.33,187.44 177.86,188.23 177.43,189.00 177.03,189.75 176.66,190.49 176.32,191.21 176.00,191.93 175.71,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="178.46,197.31 178.30,196.93 178.12,196.53 177.92,196.12 177.70,195.69 177.46,195.24 177.18,194.76 176.88,194.27 176.53,193.75 176.15,193.20 175.71,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="200.00,185.00 200.60,185.83 201.16,186.64 201.67,187.44 202.14,188.23 202.57,189.00 202.97,189.75 203.34,190.49 203.68,191.21 204.00,191.93 204.29,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="210.00,195.00 209.57,194.69 209.11,194.39 208.62,194.10 208.10,193.82 207.55,193.56 206.97,193.32 206.35,193.11 205.70,192.92 205.01,192.75 204.29,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="201.54,197.31 201.70,196.93 201.88,196.53 202.08,196.12 202.30,195.69 202.54,195.24 202.82,194.76 203.12,194.27 203.47,193.75 203.85,193.20 204.29,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="80.00,185.00 80.66,184.15 81.37,183.29 82.15,182.42 82.99,181.53 83.92,180.64 84.93,179.73 86.03,178.82 87.24,177.92 88.55,177.02 90.00,176.13" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="90.00,155.00 90.00,157.55 90.00,159.98 90.00,162.30 90.00,164.51 90.00,166.63 90.00,168.67 90.00,170.64 90.00,172.53 90.00,174.36 90.00,176.13" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="100.00,185.00 99.34,184.15 98.63,183.29 97.85,182.42 97.01,181.53 96.08,180.64 95.07,179.73 93.97,178.82 92.76,177.92 91.45,177.02 90.00,176.13" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="290.00,155.00 290.00,157.55 290.00,159.98 290.00,162.30 290.00,164.51 290.00,166.63 290.00,168.67 290.00,170.64 290.00,172.53 290.00,174.36 290.00,176.13" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="300.00,185.00 299.34,184.15 298.63,183.29 297.85,182.42 297.01,181.53 296.08,180.64 295.07,179.73 293.97,178.82 292.76,177.92 291.45,177.02 290.00,176.13" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="280.00,185.00 280.66,184.15 281.37,183.29 282.15,182.42 282.99,181.53 283.92,180.64 284.93,179.73 286.03,178.82 287.24,177.92 288.55,177.02 290.00,176.13" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="440.00,105.00 434.77,105.14 429.55,105.55 424.36,106.23 419.21,107.19 414.12,108.41 409.10,109.89 404.16,111.64 399.33,113.65 394.60,115.90 390.00,118.40" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="390.00,155.00 390.00,152.31 390.00,149.47 390.00,146.46 390.00,143.26 390.00,139.84 390.00,136.18 390.00,132.25 390.00,128.01 390.00,123.41 390.00,118.40" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="340.00,105.00 345.23,105.14 350.45,105.55 355.64,106.23 360.79,107.19 365.88,108.41 370.90,109.89 375.84,111.64 380.67,113.65 385.40,115.90 390.00,118.40" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="170.00,195.00 169.59,195.32 169.21,195.64 168.86,195.97 168.52,196.30 168.21,196.64 167.91,196.98 167.64,197.32 167.38,197.66 167.15,198.00 166.92,198.34" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="210.00,195.00 210.41,195.32 210.79,195.64 211.14,195.97 211.48,196.30 211.79,196.64 212.09,196.98 212.36,197.32 212.62,197.66 212.85,198.00 213.08,198.34" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="70.00,195.00 70.43,194.69 70.89,194.39 71.38,194.10 71.90,193.82 72.45,193.56 73.03,193.32 73.65,193.11 74.30,192.92 74.99,192.75 75.71,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="80.00,185.00 79.40,185.83 78.84,186.64 78.33,187.44 77.86,188.23 77.43,189.00 77.03,189.75 76.66,190.49 76.32,191.21 76.00,191.93 75.71,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="78.46,197.31 78.30,196.93 78.12,196.53 77.92,196.12 77.70,195.69 77.46,195.24 77.18,194.76 76.88,194.27 76.53,193.75 76.15,193.20 75.71,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="101.54,197.31 101.70,196.93 101.88,196.53 102.08,196.12 102.30,195.69 102.54,195.24 102.82,194.76 103.12,194.27 103.47,193.75 103.85,193.20 104.29,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="100.00,185.00 100.60,185.83 101.16,186.64 101.67,187.44 102.14,188.23 102.57,189.00 102.97,189.75 103.34,190.49 103.68,191.21 104.00,191.93 104.29,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="110.00,195.00 109.57,194.69 109.11,194.39 108.62,194.10 108.10,193.82 107.55,193.56 106.97,193.32 106.35,193.11 105.70,192.92 105.01,192.75 104.29,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="280.00,185.00 279.40,185.83 278.84,186.64 278.33,187.44 277.86,188.23 277.43,189.00 277.03,189.75 276.66,190.49 276.32,191.21 276.00,191.93 275.71,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="278.46,197.31 278.30,196.93 278.12,196.53 277.92,196.12 277.70,195.69 277.46,195.24 277.18,194.76 276.88,194.27 276.53,193.75 276.15,193.20 275.71,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="270.00,195.00 270.43,194.69 270.89,194.39 271.38,194.10 271.90,193.82 272.45,193.56 273.03,193.32 273.65,193.11 274.30,192.92 274.99,192.75 275.71,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="310.00,195.00 309.57,194.69 309.11,194.39 308.62,194.10 308.10,193.82 307.55,193.56 306.97,193.32 306.35,193.11 305.70,192.92 305.01,192.75 304.29,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="301.54,197.31 301.70,196.93 301.88,196.53 302.08,196.12 302.30,195.69 302.54,195.24 302.82,194.76 303.12,194.27 303.47,193.75 303.85,193.20 304.29,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="300.00,185.00 300.60,185.83 301.16,186.64 301.67,187.44 302.14,188.23 302.57,189.00 302.97,189.75 303.34,190.49 303.68,191.21 304.00,191.93 304.29,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="390.00,155.00 390.00,157.55 390.00,159.98 390.00,162.30 390.00,164.51 390.00,166.63 390.00,168.67 390.00,170.64 390.00,172.53 390.00,174.36 390.00,176.13" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="400.00,185.00 399.34,184.15 398.63,183.29 397.85,182.42 397.01,181.53 396.08,180.64 395.07,179.73 393.97,178.82 392.76,177.92 391.45,177.02 390.00,176.13" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="380.00,185.00 380.66,184.15 381.37,183.29 382.15,182.42 382.99,181.53 383.92,180.64 384.93,179.73 386.03,178.82 387.24,177.92 388.55,177.02 390.00,176.13" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="70.00,195.00 69.59,195.32 69.21,195.64 68.86,195.97 68.52,196.30 68.21,196.64 67.91,196.98 67.64,197.32 67.38,197.66 67.15,198.00 66.92,198.34" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="110.00,195.00 110.41,195.32 110.79,195.64 111.14,195.97 111.48,196.30 111.79,196.64 112.09,196.98 112.36,197.32 112.62,197.66 112.85,198.00 113.08,198.34" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="270.00,195.00 269.59,195.32 269.21,195.64 268.86,195.97 268.52,196.30 268.21,196.64 267.91,196.98 267.64,197.32 267.38,197.66 267.15,198.00 266.92,198.34" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="310.00,195.00 310.41,195.32 310.79,195.64 311.14,195.97 311.48,196.30 311.79,196.64 312.09,196.98 312.36,197.32 312.62,197.66 312.85,198.00 313.08,198.34" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="380.00,185.00 379.40,185.83 378.84,186.64 378.33,187.44 377.86,188.23 377.43,189.00 377.03,189.75 376.66,190.49 376.32,191.21 376.00,191.93 375.71,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="378.46,197.31 378.30,196.93 378.12,196.53 377.92,196.12 377.70,195.69 377.46,195.24 377.18,194.76 376.88,194.27 376.53,193.75 376.15,193.20 375.71,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="370.00,195.00 370.43,194.69 370.89,194.39 371.38,194.10 371.90,193.82 372.45,193.56 373.03,193.32 373.65,193.11 374.30,192.92 374.99,192.75 375.71,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="410.00,195.00 409.57,194.69 409.11,194.39 408.62,194.10 408.10,193.82 407.55,193.56 406.97,193.32 406.35,193.11 405.70,192.92 405.01,192.75 404.29,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="401.54,197.31 401.70,196.93 401.88,196.53 402.08,196.12 402.30,195.69 402.54,195.24 402.82,194.76 403.12,194.27 403.47,193.75 403.85,193.20 404.29,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<polyline points="400.00,185.00 400.60,185.83 401.16,186.64 401.67,187.44 402.14,188.23 402.57,189.00 402.97,189.75 403.34,190.49 403.68,191.21 404.00,191.93 404.29,192.63" fill="none" stroke="#c4472d" stroke-width="1.6"/>
+<circle cx="140.00" cy="105.00" r="3.2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="190.00" cy="118.40" r="3.2" fill="#1d1d1d"/>
+<circle cx="240.00" cy="105.00" r="3.2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="190.00" cy="155.00" r="3.2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="190.00" cy="176.13" r="2" fill="#1d1d1d"/>
+<circle cx="200.00" cy="185.00" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="180.00" cy="185.00" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="40.00" cy="105.00" r="3.2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="90.00" cy="118.40" r="3.2" fill="#1d1d1d"/>
+<circle cx="90.00" cy="155.00" r="3.2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="290.00" cy="118.40" r="3.2" fill="#1d1d1d"/>
+<circle cx="340.00" cy="105.00" r="3.2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="290.00" cy="155.00" r="3.2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="170.00" cy="195.00" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="175.71" cy="192.63" r="2" fill="#1d1d1d"/>
+<circle cx="178.46" cy="197.31" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="204.29" cy="192.63" r="2" fill="#1d1d1d"/>
+<circle cx="210.00" cy="195.00" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="201.54" cy="197.31" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="80.00" cy="185.00" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="90.00" cy="176.13" r="2" fill="#1d1d1d"/>
+<circle cx="100.00" cy="185.00" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="290.00" cy="176.13" r="2" fill="#1d1d1d"/>
+<circle cx="300.00" cy="185.00" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="280.00" cy="185.00" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="440.00" cy="105.00" r="3.2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="390.00" cy="118.40" r="3.2" fill="#1d1d1d"/>
+<circle cx="390.00" cy="155.00" r="3.2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="166.92" cy="198.34" r="2" fill="#1d1d1d"/>
+<circle cx="213.08" cy="198.34" r="2" fill="#1d1d1d"/>
+<circle cx="70.00" cy="195.00" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="75.71" cy="192.63" r="2" fill="#1d1d1d"/>
+<circle cx="78.46" cy="197.31" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="101.54" cy="197.31" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="104.29" cy="192.63" r="2" fill="#1d1d1d"/>
+<circle cx="110.00" cy="195.00" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="275.71" cy="192.63" r="2" fill="#1d1d1d"/>
+<circle cx="278.46" cy="197.31" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="270.00" cy="195.00" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="310.00" cy="195.00" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="304.29" cy="192.63" r="2" fill="#1d1d1d"/>
+<circle cx="301.54" cy="197.31" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="390.00" cy="176.13" r="2" fill="#1d1d1d"/>
+<circle cx="400.00" cy="185.00" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="380.00" cy="185.00" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="66.92" cy="198.34" r="2" fill="#1d1d1d"/>
+<circle cx="113.08" cy="198.34" r="2" fill="#1d1d1d"/>
+<circle cx="266.92" cy="198.34" r="2" fill="#1d1d1d"/>
+<circle cx="313.08" cy="198.34" r="2" fill="#1d1d1d"/>
+<circle cx="375.71" cy="192.63" r="2" fill="#1d1d1d"/>
+<circle cx="378.46" cy="197.31" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="370.00" cy="195.00" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="410.00" cy="195.00" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<circle cx="404.29" cy="192.63" r="2" fill="#1d1d1d"/>
+<circle cx="401.54" cy="197.31" r="2" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.2"/>
+<text x="183.0" y="132.4" font-family="sans-serif" font-size="11" text-anchor="end" fill="#1d1d1d">t0</text>
+<text x="247" y="98" font-family="sans-serif" font-size="11" fill="#1d1d1d">e0</text>
+<text x="297.0" y="132.4" font-family="sans-serif" font-size="11" fill="#1d1d1d">t1</text>
+</svg>
