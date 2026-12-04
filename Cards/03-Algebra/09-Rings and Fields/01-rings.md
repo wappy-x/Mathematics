@@ -534,6 +534,9 @@ example : !![(1 : ℤ), 0; 0, 0] * !![0, 0; 0, 1] = 0 := by decide
 - [Domains, principal ideals and unique factorisation](../../22-Algebraic%20geometry/06-Schemes%20and%20Modern%20Language/01-integral-domains-pids-and-unique-factorisation.md): which integral domains let every nonzero non-unit factor uniquely into prime-like pieces.
 - [Modules over a noncommutative ring](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/01-bimodules-and-tensor-products-over-noncommutative-rings.md): left and right are different, bimodules carry both, and a right module tensored with a left one gives an abelian group.
 - [Two-sided ideals and simple rings](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/02-two-sided-ideals-simple-rings-and-primitive-ideals.md): a matrix ring over a field has no ideals but 0 and itself, and primitive ideals are the annihilators of simple modules.
+- [Units and idempotents](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/16-units-idempotents-and-dedekind-finite-rings.md): a one-sided inverse need not be two-sided, as for the shift on infinite sequences, and an idempotent splits a ring into four Peirce corners.
+- [Semirings](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/18-semirings-and-max-plus-algebra.md): rings without subtraction, from the natural numbers and true/false logic to max-plus arithmetic, where a square matrix's eigenvalue is its heaviest average cycle.
+- [Ore extensions](../../22-Algebraic%20geometry/13-Ring%20Constructions/01-ore-extensions-and-skew-polynomial-rings.md): polynomials whose variable moves past coefficients by a twist, x r = sigma(r) x + delta(r), which keep degree, domains and the Noetherian property.
 
 Dividing stays a privilege of the few here, which is the next card's question: what changes when every nonzero member has an undo.
 

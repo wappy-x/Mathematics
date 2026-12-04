@@ -954,6 +954,7 @@ end CharacterTables
 - [Commuting probability and random generation](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/09-commuting-probability-and-random-generation.md): two random elements of a finite nonabelian group commute with probability at most 5/8, and two random permutations generate A_n or S_n with probability tending to 1.
 - [Product-free sets and quasirandom groups](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/10-product-free-sets-and-quasirandom-groups.md): the cyclic group of order n has a sum-free set of about n/3 members, but in PSL(2, p) every product-free set is a vanishing fraction of the group.
 - [Semisimple rings and Artin-Wedderburn](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/03-semisimple-rings-and-artin-wedderburn.md): a ring over which every module splits into simple pieces is a finite product of matrix rings over division rings.
+- [Quasitriangular Hopf algebras](../../22-Algebraic%20geometry/14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/12-quasitriangular-hopf-algebras-and-the-drinfeld-double.md): a universal R-matrix R with R Delta(h) R^(-1) = Delta^op(h) makes V tensor W and W tensor V isomorphic and solves the Yang-Baxter equation, and Drinfeld's double of a finite group has one.
 
 Next topics: building a group's pieces from a subgroup's (induced representations), and extra data separating equal tables, such as where squares land.
 

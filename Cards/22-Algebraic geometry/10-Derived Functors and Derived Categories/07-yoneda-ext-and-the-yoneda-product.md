@@ -1025,6 +1025,7 @@ end
 - [Group extensions](12-group-extensions-and-second-cohomology.md): the degree-2 classes of a group, read as extensions of groups.
 - [Pullbacks and pushouts](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/05-pullbacks-pushouts-and-gluing.md): the two gluings inside the Baer sum, in the language of categories.
 - [Natural transformations and Yoneda](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/03-natural-transformations-and-yoneda.md): the Yoneda lemma, a separate result by the same mathematician: an object is known by the arrows into it.
+- [Hochschild cohomology](../13-Ring%20Constructions/09-hochschild-cohomology.md): Ext over A tensor A^op measures an algebra against itself, with HH^0 the centre, HH^1 the outer derivations and HH^2 the first-order deformations.
 
 Left open: when the Ext ring is not generated in degree 1, as over $`\mathbb{F}_2[x]/(x^3)`$, what do its new classes, such as u in degree 2, glue?
 

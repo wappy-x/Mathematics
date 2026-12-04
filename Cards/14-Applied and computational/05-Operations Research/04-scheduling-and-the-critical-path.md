@@ -1090,6 +1090,7 @@ example : ∀ k, (completion bake sptOrder k : ℤ) - (Function.update van 1 120
 ## Where this goes next
 
 - [The assignment problem](05-assignment-and-the-hungarian-algorithm.md): deciding which crew or machine takes which job, at least total cost.
+- [Semirings](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/18-semirings-and-max-plus-algebra.md): rings without subtraction, from the natural numbers and true/false logic to max-plus arithmetic, where a square matrix's eigenvalue is its heaviest average cycle.
 
 This card gives every job its own crew; how to share a few crews among the nine jobs with the least delay is the resource-constrained schedule, an integer program.
 

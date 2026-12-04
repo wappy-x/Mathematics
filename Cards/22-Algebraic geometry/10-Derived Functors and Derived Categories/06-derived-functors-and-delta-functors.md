@@ -118,7 +118,7 @@ For Ext in the first slot the arrows reverse, so map a projective onto M instead
 - **F is additive.** Additivity makes F send a chain homotopy to a chain homotopy, which is what makes the answer independent of the resolution. A functor that is not additive, such as $`M \mapsto M \otimes M`$, has no derived functors in this sense.
 - **There are enough injectives (or projectives).** Every module embeds in an injective one, which is what both the definition and effaceability need. In abelian categories without them, such as finite abelian groups, the recipe has nothing to resolve with.
 - **Dimension shifting needs a projective or injective middle.** Shift through $`\mathbb{F}_2 \oplus \mathbb{F}_2`$, which is neither over A, and Ext¹ reads 0 instead of $`\mathbb{F}_2`$.
-- **Finite length is a property of the ring, not of the recipe.** Over $`\mathbb{Z}`$ or $`\mathbb{F}_2[x]`$, Ext stops after degree 1. Over A it never does: A has infinite **global dimension** (the longest projective resolution a module needs).
+- **Finite length is a property of the ring, not of the recipe.** Over $`\mathbb{Z}`$ or $`\mathbb{F}_2[x]`$, Ext stops after degree 1. Over A it never does: A has infinite **global dimension** (the longest projective resolution a module needs; [Global dimension](../13-Ring%20Constructions/08-global-dimension-of-rings.md)).
 
 ---
 
@@ -766,6 +766,7 @@ example : ∀ a : ZMod 2, 2 * a = 0 := by decide
 - [The Grothendieck spectral sequence](14-grothendieck-spectral-sequence-and-lyndon-hochschild-serre.md): what the derived functor of a composite $`G \circ F`$ is.
 - [Universal properties](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/04-universal-properties-limits-and-colimits.md) and [Adjunctions](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/06-adjunctions.md): the category language used here in one sentence each, treated in full.
 - [Lie algebra cohomology](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/04-lie-algebra-cohomology-and-whitehead-lemmas.md): H^1 counts derivations that are not brackets, H^2 counts central extensions, and over the complex numbers both vanish for a semisimple algebra.
+- [Global dimension](../13-Ring%20Constructions/08-global-dimension-of-rings.md): the longest projective resolution a module over a ring needs, 0 exactly for semisimple rings, 1 for hereditary rings such as Z, n for polynomials in n variables over a field, and infinite for Z/4.
 
 This card measures what a functor loses on one object at a time; whether the derived functor can be made into a single object, with maps that see more than the gaps, is the question it leaves open.
 

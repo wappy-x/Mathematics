@@ -548,6 +548,7 @@ example : (2 * 3 : ZMod 6) = 0 := by decide
 - [Two algebra questions](../../25-Frontier/05-Analysis%20and%20Dynamics/05-sofic-groups-and-kothe.md): open problems asking whether every infinite group can be approximated by finite shuffle groups.
 - [Haar measure](../../20-Harmonic%20analysis/08-Harmonic%20Analysis%20on%20Groups/02-haar-measure.md): the one fair way to measure size on a group.
 - [Octonions](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/06-octonions-and-alternative-algebras.md): doubling the quaternions gives an 8-dimensional real algebra with division that is alternative but not associative.
+- [Near-rings](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/19-near-rings-and-near-fields.md): the maps of a group to itself under pointwise addition and composition keep only one distributive law, and the near-field of order 9 has the quaternion group Q8 as its group of units.
 
 The four turns alone pass all four rules, which is the next card's question: which parts of a group are groups, and what one member generates alone.
 

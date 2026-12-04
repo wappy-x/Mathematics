@@ -979,6 +979,7 @@ example : ((1 - 2 * Polynomial.X) * (1 + 2 * Polynomial.X + 4 * Polynomial.X ^ 2
 - [Noetherian rings without commutativity](11-noetherian-rings-and-hopkins-levitzki.md): Levitzki's theorem that nil one-sided ideals of a left Noetherian ring are nilpotent, so the two nilradicals agree there.
 - [Ore localisation and Goldie's theorem](12-ore-localisation-and-goldies-theorem.md): semiprime rings, those with prime radical 0, and their rings of fractions.
 - [Two algebra questions](../../25-Frontier/05-Analysis%20and%20Dynamics/05-sofic-groups-and-kothe.md): Köthe's question in its matrix form, with its status as of 2026.
+- [Kaplansky's and Posner's theorems](15-kaplansky-and-posner-theorems-for-pi-rings.md): a primitive ring with a polynomial identity of degree d is a central simple algebra of dimension at most (d/2)^2 over its centre, and a prime PI ring has one as its ring of fractions.
 
 The question this card leaves open: is every nil left ideal inside the largest nil two-sided ideal, so that the upper nilradical sees all nil one-sided ideals?
 

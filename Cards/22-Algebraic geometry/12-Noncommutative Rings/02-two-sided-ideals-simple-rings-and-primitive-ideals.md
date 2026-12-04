@@ -778,6 +778,11 @@ example : !![(-3 : ℚ), 4; -4, 5] *ᵥ ![1, 2] = ![5, 6] ∧ !![(-3 : ℚ), 4; 
 - [The Jacobson radical](07-jacobson-radical.md): the intersection of all primitive ideals, like $`J`$ = `[[0, b], [0, 0]]` in $`T_2(\mathbb{Q})`$.
 - [Nil and prime radicals](08-nil-and-prime-radicals.md): the intersection of the prime ideals, and when it agrees with the Jacobson radical.
 - [Division rings](04-division-rings-wedderburn-and-frobenius.md): the rings $`D`$ that Schur's lemma produces, and which ones exist.
+- [Rings with a polynomial identity](14-polynomial-identity-rings-and-amitsur-levitzki.md): every commutative ring satisfies xy - yx = 0, and the n by n matrices over a commutative ring satisfy the standard identity of degree 2n (Amitsur-Levitzki).
+- [Kaplansky's and Posner's theorems](15-kaplansky-and-posner-theorems-for-pi-rings.md): a primitive ring with a polynomial identity of degree d is a central simple algebra of dimension at most (d/2)^2 over its centre, and a prime PI ring has one as its ring of fractions.
+- [Units and idempotents](16-units-idempotents-and-dedekind-finite-rings.md): a one-sided inverse need not be two-sided, as for the shift on infinite sequences, and an idempotent splits a ring into four Peirce corners.
+- [The Weyl algebra](../13-Ring%20Constructions/02-weyl-algebras-and-differential-operators.md): polynomial differential operators, with d x - x d = 1, form a simple Noetherian domain that has no finite-dimensional representations over a field of characteristic 0.
+- [Noncommutative Groebner bases and Bergman's diamond lemma](../13-Ring%20Constructions/06-noncommutative-groebner-bases-and-the-diamond-lemma.md): rewrite words by rules, and if every overlap of two rules resolves, the irreducible words form a basis of the algebra.
 
 Density becomes equality when the faithful simple module has finite dimension over $`D`$ (Step 7); which rings have such a module?
 

@@ -560,6 +560,7 @@ example : ¬ Function.Bijective (![1, 1, 0] : Fin 3 → Fin 3) := by decide
 - [Primitive permutation groups](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/04-primitive-permutation-groups-and-blocks.md): a transitive group that keeps no nontrivial system of blocks, and Jordan's theorem that a primitive group with a 3-cycle contains A_n.
 - [The Schreier-Sims algorithm](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/05-schreier-sims-algorithm.md): the order of a permutation group from its generators, by a chain of point stabilisers.
 - [The Weyl group and the Bruhat decomposition](../../22-Algebraic%20geometry/11-Algebraic%20Groups/08-weyl-group-and-bruhat-decomposition.md): GL_n over a field is the disjoint union of the double cosets B w B, one for each permutation matrix w.
+- [Rings with a polynomial identity](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/14-polynomial-identity-rings-and-amitsur-levitzki.md): every commutative ring satisfies xy - yx = 0, and the n by n matrices over a commutative ring satisfy the standard identity of degree 2n (Amitsur-Levitzki).
 
 The 3 even shuffles sit inside the 6 of $`S_3`$, and the tile's 8 rigid moves inside the 24 corner shuffles: each subgroup's size divides the group's. Is that always so? The next card, [Cosets and Lagrange's theorem](04-cosets-and-lagranges-theorem.md), proves it is.
 

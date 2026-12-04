@@ -1618,7 +1618,12 @@ example : ∀ a b : ZMod 7, a ≠ 0 → b ≠ 0 → ∃ x y : ZMod 7, a * x ^ 2 
 - [The Jacobson radical](07-jacobson-radical.md): the next card; what remains of a ring like the house $`T`$ once its non-simple part $`J`$ is cut away.
 - [Ore localisation and Goldie's theorem](12-ore-localisation-and-goldies-theorem.md): a prime Noetherian ring has a ring of fractions $`M_n(D)`$, so central simple algebras reappear as fraction rings.
 - [Rotation group](../../23-Differential%20geometry%20and%20Lie%20groups/06-Lie%20Groups/04-rotations-so3-and-quaternions.md): the quaternions of norm 1 as the double cover of the turns of space.
-- Orders and quaternion algebras (planned): whole-number lattices inside $`(a, b)_{\mathbb{Q}}`$, and the classification of quaternion algebras over $`\mathbb{Q}`$ by their ramified places.
+- [Quaternion algebras over Q](../13-Ring%20Constructions/10-quaternion-algebras-over-the-rationals.md): the classification of quaternion algebras over $`\mathbb{Q}`$ by their ramified places.
+- [Orders in quaternion algebras](../13-Ring%20Constructions/11-quaternion-orders-and-the-hurwitz-integers.md): whole-number lattices inside $`(a, b)_{\mathbb{Q}}`$.
+- [Kaplansky's and Posner's theorems](15-kaplansky-and-posner-theorems-for-pi-rings.md): a primitive ring with a polynomial identity of degree d is a central simple algebra of dimension at most (d/2)^2 over its centre, and a prime PI ring has one as its ring of fractions.
+- [Skew group rings and crossed products](../13-Ring%20Constructions/03-skew-group-rings-and-crossed-products.md): let a group act on a ring and multiply g r = g(r) g, so that a Galois extension L/K with group G gives the full matrix ring M_n(K).
+- [Rings with involution](../13-Ring%20Constructions/05-rings-with-involution.md): an order-reversing map with (ab)* = b* a* and a** = a, as transpose on matrices and conjugation on quaternions, and the two kinds of involution on a central simple algebra.
+- [Quaternion algebras over Q](../13-Ring%20Constructions/10-quaternion-algebras-over-the-rationals.md): each one is told apart by the finite, even set of places where it stays a division algebra, read off from Hilbert symbols.
 
 The question this card leaves open: over $`\mathbb{Q}(t)`$, whose completions are not local fields with $`\mathrm{Br} = \mathbb{Q}/\mathbb{Z}`$, what replaces the sum of invariants as a test for splitting?
 

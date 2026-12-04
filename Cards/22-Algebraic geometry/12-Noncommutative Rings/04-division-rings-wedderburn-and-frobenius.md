@@ -1004,6 +1004,11 @@ example : (⟨1, 1, 1, 0⟩ : ℍ[ZMod 3]) * ⟨1, -1, -1, 0⟩ = 0 := by ext <;
 - [Rotation group](../../23-Differential%20geometry%20and%20Lie%20groups/06-Lie%20Groups/04-rotations-so3-and-quaternions.md): unit quaternions as turns in space.
 - [Octonions](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/06-octonions-and-alternative-algebras.md): what division looks like once associativity is dropped.
 - [Hurwitz's theorem](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/07-hurwitz-theorem-normed-division-algebras.md): the real algebras whose norm multiplies, associative or not.
+- [Kaplansky's and Posner's theorems](15-kaplansky-and-posner-theorems-for-pi-rings.md): a primitive ring with a polynomial identity of degree d is a central simple algebra of dimension at most (d/2)^2 over its centre, and a prime PI ring has one as its ring of fractions.
+- [Near-rings](19-near-rings-and-near-fields.md): the maps of a group to itself under pointwise addition and composition keep only one distributive law, and the near-field of order 9 has the quaternion group Q8 as its group of units.
+- [Ore extensions](../13-Ring%20Constructions/01-ore-extensions-and-skew-polynomial-rings.md): polynomials whose variable moves past coefficients by a twist, x r = sigma(r) x + delta(r), which keep degree, domains and the Noetherian property.
+- [Rings with involution](../13-Ring%20Constructions/05-rings-with-involution.md): an order-reversing map with (ab)* = b* a* and a** = a, as transpose on matrices and conjugation on quaternions, and the two kinds of involution on a central simple algebra.
+- [Quaternion algebras over Q](../13-Ring%20Constructions/10-quaternion-algebras-over-the-rationals.md): each one is told apart by the finite, even set of places where it stays a division algebra, read off from Hilbert symbols.
 
 Left open: over $`\mathbb{Q}`$, where neither theorem applies, which division rings exist and how are they told apart?
 

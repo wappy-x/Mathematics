@@ -6,7 +6,7 @@
 
 Compute with polynomial systems: choose a term order, run Buchberger's algorithm, eliminate variables, and count the solutions of a finite system. Read a variety in affine and projective space, work with a plane curve and its singularities, do arithmetic on an elliptic curve up to the statements of Mordell-Weil and Birch-Swinnerton-Dyer, and state the Hodge conjecture precisely.
 
-12 shelves · **120 of 120 cards ready to read**
+14 shelves · **149 of 149 cards ready to read**
 
 Click a shelf to jump to its cards, then click a card's title to read it.
 
@@ -23,7 +23,9 @@ Click a shelf to jump to its cards, then click a card's title to read it.
 | [09 · Intersection Theory and Surfaces](#s09) | 4 |
 | [10 · Derived Functors and Derived Categories](#s10) | 14 |
 | [11 · Algebraic Groups](#s11) | 10 |
-| [12 · Noncommutative Rings](#s12) | 13 |
+| [12 · Noncommutative Rings](#s12) | 19 |
+| [13 · Ring Constructions](#s13) | 11 |
+| [14 · Representations of Algebras and Hopf Algebras](#s14) | 12 |
 
 <a name="s01"></a>
 
@@ -233,7 +235,7 @@ Click a shelf to jump to its cards, then click a card's title to read it.
 
 <a name="s12"></a>
 
-## 12 · Noncommutative Rings · 13 cards
+## 12 · Noncommutative Rings · 19 cards
 
 *Rings where ab and ba differ: bimodules and two-sided ideals, Artin-Wedderburn and division rings, Morita equivalence and the Brauer group, the Jacobson and nil radicals, local and semiperfect rings, and Noetherian rings with Goldie's theorem and growth*
 
@@ -250,6 +252,53 @@ Click a shelf to jump to its cards, then click a card's title to read it.
 11. [Noetherian rings without commutativity: left and right chain conditions differ, and a left Artinian ring is always left Noetherian (Hopkins-Levitzki)](12-Noncommutative%20Rings/11-noetherian-rings-and-hopkins-levitzki.md)
 12. [Ore localisation and Goldie's theorem: when a noncommutative ring can be given fractions, and why a semiprime left Noetherian ring has a semisimple ring of fractions](12-Noncommutative%20Rings/12-ore-localisation-and-goldies-theorem.md)
 13. [Gelfand-Kirillov dimension: measuring a finitely generated algebra over a field by how fast its words grow, so a polynomial ring in n variables has dimension n](12-Noncommutative%20Rings/13-gelfand-kirillov-dimension.md)
+14. [Rings with a polynomial identity: every commutative ring satisfies xy - yx = 0, and the n by n matrices over a commutative ring satisfy the standard identity of degree 2n (Amitsur-Levitzki)](12-Noncommutative%20Rings/14-polynomial-identity-rings-and-amitsur-levitzki.md)
+15. [Kaplansky's and Posner's theorems: a primitive ring with a polynomial identity of degree d is a central simple algebra of dimension at most (d/2)^2 over its centre, and a prime PI ring has one as its ring of fractions](12-Noncommutative%20Rings/15-kaplansky-and-posner-theorems-for-pi-rings.md)
+16. [Units and idempotents: a one-sided inverse need not be two-sided, as for the shift on infinite sequences, and an idempotent splits a ring into four Peirce corners](12-Noncommutative%20Rings/16-units-idempotents-and-dedekind-finite-rings.md)
+17. [Von Neumann regular rings: every element a has a weak inverse y with aya = a, as in a matrix ring over a field, and these are exactly the rings over which every module is flat](12-Noncommutative%20Rings/17-von-neumann-regular-rings.md)
+18. [Semirings: rings without subtraction, from the natural numbers and true/false logic to max-plus arithmetic, where a square matrix's eigenvalue is its heaviest average cycle](12-Noncommutative%20Rings/18-semirings-and-max-plus-algebra.md)
+19. [Near-rings: the maps of a group to itself under pointwise addition and composition keep only one distributive law, and the near-field of order 9 has the quaternion group Q8 as its group of units](12-Noncommutative%20Rings/19-near-rings-and-near-fields.md)
+
+[↑ Back to the shelves](#top)
+
+<a name="s13"></a>
+
+## 13 · Ring Constructions · 11 cards
+
+*Building new rings from old: skew polynomial rings and the Weyl algebra, skew group rings and crossed products, gradings, filtrations and involutions, rewriting words to normal form, global dimension and Hochschild cohomology, then quaternion algebras over Q and their orders*
+
+1. [Ore extensions: polynomials whose variable moves past coefficients by a twist, x r = sigma(r) x + delta(r), which keep degree, domains and the Noetherian property](13-Ring%20Constructions/01-ore-extensions-and-skew-polynomial-rings.md)
+2. [The Weyl algebra: polynomial differential operators, with d x - x d = 1, form a simple Noetherian domain that has no finite-dimensional representations over a field of characteristic 0](13-Ring%20Constructions/02-weyl-algebras-and-differential-operators.md)
+3. [Skew group rings and crossed products: let a group act on a ring and multiply g r = g(r) g, so that a Galois extension L/K with group G gives the full matrix ring M_n(K)](13-Ring%20Constructions/03-skew-group-rings-and-crossed-products.md)
+4. [Graded and filtered rings: split a noncommutative ring by degree, or by a growing chain of pieces, and the associated graded ring passes back being a domain and being Noetherian](13-Ring%20Constructions/04-graded-and-filtered-rings.md)
+5. [Rings with involution: an order-reversing map with (ab)* = b* a* and a** = a, as transpose on matrices and conjugation on quaternions, and the two kinds of involution on a central simple algebra](13-Ring%20Constructions/05-rings-with-involution.md)
+6. [Noncommutative Groebner bases and Bergman's diamond lemma: rewrite words by rules, and if every overlap of two rules resolves, the irreducible words form a basis of the algebra](13-Ring%20Constructions/06-noncommutative-groebner-bases-and-the-diamond-lemma.md)
+7. [Completing a noncommutative Groebner basis: the Buchberger-Mora procedure, which can run forever, so that aba = bab in two letters needs infinitely many rules under the degree-lexicographic order](13-Ring%20Constructions/07-noncommutative-buchberger-and-infinite-groebner-bases.md)
+8. [Global dimension: the longest projective resolution a module over a ring needs, 0 exactly for semisimple rings, 1 for hereditary rings such as Z, n for polynomials in n variables over a field, and infinite for Z/4](13-Ring%20Constructions/08-global-dimension-of-rings.md)
+9. [Hochschild cohomology: Ext over A tensor A^op measures an algebra against itself, with HH^0 the centre, HH^1 the outer derivations and HH^2 the first-order deformations](13-Ring%20Constructions/09-hochschild-cohomology.md)
+10. [Quaternion algebras over Q: each one is told apart by the finite, even set of places where it stays a division algebra, read off from Hilbert symbols](13-Ring%20Constructions/10-quaternion-algebras-over-the-rationals.md)
+11. [Orders in quaternion algebras: the Hurwitz integers, with 24 units and a division algorithm, form a maximal order in Hamilton's quaternions over Q, and the Lipschitz quaternions with 8 units do not](13-Ring%20Constructions/11-quaternion-orders-and-the-hurwitz-integers.md)
+
+[↑ Back to the shelves](#top)
+
+<a name="s14"></a>
+
+## 14 · Representations of Algebras and Hopf Algebras · 12 cards
+
+*Modules over finite-dimensional algebras drawn as vector spaces on the vertices of a directed graph: path algebras, Gabriel's ADE theorem, the Kronecker problem, Auslander-Reiten sequences and tilting; then Hopf algebras, whose modules can be tensored, from group algebras to the quantum group U_q(sl_2) and the Drinfeld double*
+
+1. [Quivers and path algebras: a directed graph's paths, multiplied by joining end to start, form an algebra whose modules are exactly the ways of placing a vector space at each vertex and a linear map on each arrow](14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/01-quivers-and-path-algebras.md)
+2. [Bound quiver algebras: every basic finite-dimensional algebra over an algebraically closed field is a path algebra divided by relations, with one arrow from i to j for each independent extension between the simple modules](14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/02-bound-quiver-algebras-and-the-quiver-of-an-algebra.md)
+3. [Gabriel's theorem: a connected quiver has only finitely many indecomposable representations exactly when its underlying graph is one of the simply laced Dynkin diagrams A_n, D_n, E_6, E_7, E_8, and then they match the positive roots](14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/03-gabriels-theorem-and-finite-representation-type.md)
+4. [The Kronecker quiver: pairs of linear maps between two spaces, which are pencils of matrices, fall into families with one parameter from the projective line, the first example of tame representation type](14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/04-kronecker-quiver-and-tame-representation-type.md)
+5. [Auslander-Reiten theory: almost split sequences 0 -> tau M -> E -> M -> 0 exist over a finite-dimensional algebra and record its irreducible maps in a quiver of indecomposables, which for A_3 can be built by knitting](14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/05-auslander-reiten-sequences-and-the-ar-quiver.md)
+6. [Tilting in outline: a tilting module T over a finite-dimensional algebra A gives a new algebra End(T) with the same derived category, and turning one arrow of a quiver around is the simplest case](14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/06-tilting-modules-and-derived-equivalences-in-outline.md)
+7. [Hopf algebras: algebras with a coproduct, a counit and an antipode, so that their modules can be tensored and dualised, as for a group algebra k[G] and the functions on a finite group](14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/07-hopf-algebras-from-groups.md)
+8. [Universal enveloping algebras: every Lie algebra over a field sits inside an associative algebra U(g) with xy - yx = [x, y], which is a cocommutative Hopf algebra with basis the ordered monomials (Poincare-Birkhoff-Witt)](14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/08-universal-enveloping-algebras-and-primitive-elements.md)
+9. [Modules, comodules and integrals: over a Hopf algebra, modules can be tensored and dualised, comodules are representations of the dual group, and a finite-dimensional Hopf algebra is semisimple exactly when an integral has nonzero counit (Maschke for Hopf algebras)](14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/09-modules-comodules-and-integrals-of-hopf-algebras.md)
+10. [The quantum plane: when yx = qxy, (x + y)^n expands with q-binomial coefficients, which count subspaces of a vector space over a field with q elements, and O_q(SL_2) coacts on it](14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/10-quantum-plane-and-q-binomial-coefficients.md)
+11. [The quantum group U_q(sl_2): generators E, F, K with KEK^(-1) = q^2 E, KFK^(-1) = q^(-2) F and EF - FE = (K - K^(-1))/(q - q^(-1)), a Hopf algebra whose simple modules, for q not a root of unity, mirror those of sl_2](14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/11-quantum-group-uq-sl2.md)
+12. [Quasitriangular Hopf algebras: a universal R-matrix R with R Delta(h) R^(-1) = Delta^op(h) makes V tensor W and W tensor V isomorphic and solves the Yang-Baxter equation, and Drinfeld's double of a finite group has one](14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/12-quasitriangular-hopf-algebras-and-the-drinfeld-double.md)
 
 [↑ Back to the shelves](#top)
 

@@ -1383,6 +1383,9 @@ example : ((Finset.Icc (-2 : ℤ) 2 ×ˢ Finset.Icc (-2 : ℤ) 2 ×ˢ Finset.Icc
 
 - [Gelfand-Kirillov dimension](13-gelfand-kirillov-dimension.md): the growth rate of a ring; a domain of polynomial growth is always an Ore domain, while the free algebra grows exponentially and fails.
 - Weyl algebras and skew polynomial rings: the standard Ore domains, rings of differential operators, whose division rings of fractions this card's construction produces.
+- [Kaplansky's and Posner's theorems](15-kaplansky-and-posner-theorems-for-pi-rings.md): a primitive ring with a polynomial identity of degree d is a central simple algebra of dimension at most (d/2)^2 over its centre, and a prime PI ring has one as its ring of fractions.
+- [Ore extensions](../13-Ring%20Constructions/01-ore-extensions-and-skew-polynomial-rings.md): polynomials whose variable moves past coefficients by a twist, x r = sigma(r) x + delta(r), which keep degree, domains and the Noetherian property.
+- [The Weyl algebra](../13-Ring%20Constructions/02-weyl-algebras-and-differential-operators.md): polynomial differential operators, with d x - x d = 1, form a simple Noetherian domain that has no finite-dimensional representations over a field of characteristic 0.
 
 Goldie's theorem names the division rings $`D_i`$ but does not compute them; for a given Ore domain, which division ring is its ring of fractions, and when are two of them the same?
 

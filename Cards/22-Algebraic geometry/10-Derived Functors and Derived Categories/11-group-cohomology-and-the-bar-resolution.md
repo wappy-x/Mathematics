@@ -1016,6 +1016,7 @@ example : Nonempty (groupCohomology (Rep.trivial ℤ (Multiplicative (ZMod 12)) 
 - [Categories and functors](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/01-categories-and-functors.md): the general language of categories and functors, in which derived functors live.
 - [Lie algebra cohomology](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/04-lie-algebra-cohomology-and-whitehead-lemmas.md): H^1 counts derivations that are not brackets, H^2 counts central extensions, and over the complex numbers both vanish for a semisimple algebra.
 - [Central simple algebras and the Brauer group](../12-Noncommutative%20Rings/06-central-simple-algebras-and-the-brauer-group.md): algebras that become matrix rings over a larger field, multiplied by tensor product, with Br(R) = Z/2 and Br(F_q) = 0.
+- [Hochschild cohomology](../13-Ring%20Constructions/09-hochschild-cohomology.md): Ext over A tensor A^op measures an algebra against itself, with HH^0 the centre, HH^1 the outer derivations and HH^2 the first-order deformations.
 
 Left open: the Klein four group's cohomology is not 2-periodic; which finite groups have periodic cohomology, and with what period?
 

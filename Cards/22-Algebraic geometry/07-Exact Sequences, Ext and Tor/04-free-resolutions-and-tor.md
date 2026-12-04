@@ -866,6 +866,7 @@ example : ((X ^ 2 - 1 : ℚ[X]) = (X - 1) * (X + 1)) ∧ ((X ^ 2 - 3 * X + 2 : �
 - [Derived functors](../10-Derived%20Functors%20and%20Derived%20Categories/06-derived-functors-and-delta-functors.md): one recipe behind Ext, Tor and sheaf cohomology, and what makes the answer unique.
 - [The spectral sequence of a double complex](../10-Derived%20Functors%20and%20Derived%20Categories/08-spectral-sequence-of-a-double-complex.md): compute homology row by row or column by column, and why Tor is the same from either side.
 - [Group homology and the Schur multiplier](../10-Derived%20Functors%20and%20Derived%20Categories/13-group-homology-and-the-schur-multiplier.md): H_1 is the abelianisation, and H_2 is computed from a presentation by Hopf's formula.
+- [Global dimension](../13-Ring%20Constructions/08-global-dimension-of-rings.md): the longest projective resolution a module over a ring needs, 0 exactly for semisimple rings, 1 for hereditary rings such as Z, n for polynomials in n variables over a field, and infinite for Z/4.
 
 Over $`\mathbb{Z}`$ and $`k[x]`$ every Tor past number 1 is zero; how long resolutions get over a ring of several variables, and what that length says about the shape, is the question this card leaves open.
 

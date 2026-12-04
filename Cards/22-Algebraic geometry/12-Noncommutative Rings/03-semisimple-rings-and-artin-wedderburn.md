@@ -1152,7 +1152,14 @@ example : 2 + 1 = 3 := by norm_num
 - [Central simple algebras and the Brauer group](06-central-simple-algebras-and-the-brauer-group.md): the simple blocks over a field, grouped by their division ring, with $`\mathbb{H}`$ as the non-trivial class over $`\mathbb{R}`$.
 - [The Jacobson radical](07-jacobson-radical.md): the part of a ring, like $`J`$ in T, that stops it being semisimple; an Artinian ring with radical 0 is semisimple.
 - [Semiperfect rings and projective covers](10-semiperfect-rings-and-projective-covers.md): rings like T whose modules do not split but whose two columns still serve as building blocks.
-- Representations of algebras (planned): modules over finite-dimensional algebras that are not semisimple.
+- [Quivers and path algebras](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/01-quivers-and-path-algebras.md): the start of representations of algebras, modules over finite-dimensional algebras that are not semisimple.
+- [Rings with a polynomial identity](14-polynomial-identity-rings-and-amitsur-levitzki.md): every commutative ring satisfies xy - yx = 0, and the n by n matrices over a commutative ring satisfy the standard identity of degree 2n (Amitsur-Levitzki).
+- [Von Neumann regular rings](17-von-neumann-regular-rings.md): every element a has a weak inverse y with aya = a, as in a matrix ring over a field, and these are exactly the rings over which every module is flat.
+- [Skew group rings and crossed products](../13-Ring%20Constructions/03-skew-group-rings-and-crossed-products.md): let a group act on a ring and multiply g r = g(r) g, so that a Galois extension L/K with group G gives the full matrix ring M_n(K).
+- [Global dimension](../13-Ring%20Constructions/08-global-dimension-of-rings.md): the longest projective resolution a module over a ring needs, 0 exactly for semisimple rings, 1 for hereditary rings such as Z, n for polynomials in n variables over a field, and infinite for Z/4.
+- [Hochschild cohomology](../13-Ring%20Constructions/09-hochschild-cohomology.md): Ext over A tensor A^op measures an algebra against itself, with HH^0 the centre, HH^1 the outer derivations and HH^2 the first-order deformations.
+- [Hopf algebras](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/07-hopf-algebras-from-groups.md): algebras with a coproduct, a counit and an antipode, so that their modules can be tensored and dualised, as for a group algebra k[G] and the functions on a finite group.
+- [Modules, comodules and integrals](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/09-modules-comodules-and-integrals-of-hopf-algebras.md): over a Hopf algebra, modules can be tensored and dualised, comodules are representations of the dual group, and a finite-dimensional Hopf algebra is semisimple exactly when an integral has nonzero counit (Maschke for Hopf algebras).
 
 The question this card leaves open: when a ring is not semisimple, as T is not, how much of it is lost by dividing out its radical, and what structure is left?
 

@@ -887,6 +887,7 @@ example : ((Finset.Icc (-3 : ℤ) 3 ×ˢ Finset.Icc (-3 : ℤ) 3).filter
 - [Splitting and ramification](08-splitting-and-ramification.md): the primes dividing $`d_K`$ are exactly the ramified ones, so 2 is unramified in $`\mathbb{Q}(\sqrt5)`$ and ramified in $`\mathbb{Q}(\sqrt{-5})`$.
 - [The unit theorem](07-dirichlets-unit-theorem.md) and [Class groups](05-class-groups-and-the-minkowski-bound.md): units such as $`\varphi`$ and the class group are computed from the integral basis found here.
 - [Cubic reciprocity](12-cubic-reciprocity-and-jacobi-sums.md): Jacobi sums, primes in the Eisenstein integers, and when 2 is a cube.
+- [Orders in quaternion algebras](../../22-Algebraic%20geometry/13-Ring%20Constructions/11-quaternion-orders-and-the-hurwitz-integers.md): the Hurwitz integers, with 24 units and a division algorithm, form a maximal order in Hamilton's quaternions over Q, and the Lipschitz quaternions with 8 units do not.
 
 The question this card leaves open: in $`\mathbb{Z}[\sqrt{-5}]`$ the number 6 still factors two ways, so what object does factor uniquely?
 

@@ -1472,7 +1472,11 @@ example : Zsqrtd.norm (3 : ℤ√(-5)) = 9 ∧ Zsqrtd.norm (-2 : ℤ√(-5)) = 4
 ## Where this goes next
 
 - [Semiperfect rings and projective covers](10-semiperfect-rings-and-projective-covers.md): the next card. Rings whose identity splits into idempotents with local corners, so their projective modules obey Krull-Schmidt.
-- Quiver representations (planned): representations of a directed graph by matrices, sorted into indecomposables that Krull-Schmidt makes well defined.
+- [Quivers and path algebras](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/01-quivers-and-path-algebras.md): representations of a directed graph by matrices, sorted into indecomposables that Krull-Schmidt makes well defined.
+- [Orders in quaternion algebras](../13-Ring%20Constructions/11-quaternion-orders-and-the-hurwitz-integers.md): the Hurwitz integers, with 24 units and a division algorithm, form a maximal order in Hamilton's quaternions over Q, and the Lipschitz quaternions with 8 units do not.
+- [Quivers and path algebras](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/01-quivers-and-path-algebras.md): a directed graph's paths, multiplied by joining end to start, form an algebra whose modules are exactly the ways of placing a vector space at each vertex and a linear map on each arrow.
+- [Gabriel's theorem](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/03-gabriels-theorem-and-finite-representation-type.md): a connected quiver has only finitely many indecomposable representations exactly when its underlying graph is one of the simply laced Dynkin diagrams A_n, D_n, E_6, E_7, E_8, and then they match the positive roots.
+- [Auslander-Reiten theory](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/05-auslander-reiten-sequences-and-the-ar-quiver.md): almost split sequences 0 -> tau M -> E -> M -> 0 exist over a finite-dimensional algebra and record its irreducible maps in a quiver of indecomposables, which for A_3 can be built by knitting.
 
 The question this card leaves open: Krull-Schmidt says the indecomposable pieces are unique, but which indecomposable modules does a given ring have, and are there finitely many?
 

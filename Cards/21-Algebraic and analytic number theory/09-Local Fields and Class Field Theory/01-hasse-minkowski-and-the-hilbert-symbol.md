@@ -1093,6 +1093,7 @@ example : 29 = 3 ^ 2 + 5 * 2 ^ 2 ∧ 41 = 6 ^ 2 + 5 * 1 ^ 2 ∧ 61 = 4 ^ 2 + 5 *
 - [Conics](../../22-Algebraic%20geometry/03-Plane%20Curves/01-conics-and-rational-parametrisation.md): once Hasse-Minkowski gives one rational point on a conic, a line through it gives them all.
 - [Birch and Swinnerton-Dyer](../../22-Algebraic%20geometry/04-Elliptic%20Curves/08-birch-and-swinnerton-dyer-statement.md): for cubic curves the local-global gap is measured by the Tate-Shafarevich group, which appears in its formula.
 - [Central simple algebras and the Brauer group](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/06-central-simple-algebras-and-the-brauer-group.md): algebras that become matrix rings over a larger field, multiplied by tensor product, with Br(R) = Z/2 and Br(F_q) = 0.
+- [Quaternion algebras over Q](../../22-Algebraic%20geometry/13-Ring%20Constructions/10-quaternion-algebras-over-the-rationals.md): each one is told apart by the finite, even set of places where it stays a division algebra, read off from Hilbert symbols.
 
 The question this card leaves open: for cubic equations local tests are not enough, so how large can the gap between local and rational solutions be?
 

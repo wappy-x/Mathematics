@@ -759,6 +759,7 @@ example : (Finset.univ.filter fun q : ZMod 5 × ZMod 5 => q.1 ^ 2 + q.2 ^ 2 = 1)
 - [Projective varieties](04-projective-varieties-and-closure.md): equations of one degree in $`\mathbb{P}^n`$, and how to complete an affine curve such as the wall's hyperbola by adding its points at infinity.
 - [Sphere, torus and projective plane](../../23-Differential%20geometry%20and%20Lie%20groups/03-Manifolds/02-example-manifolds-sphere-torus-and-projective-space.md): the real projective plane as a surface, built by gluing.
 - [Degree](09-degree-and-the-hilbert-polynomial.md): counts of intersection points, which come out the same every time only in projective space.
+- [The Kronecker quiver](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/04-kronecker-quiver-and-tame-representation-type.md): pairs of linear maps between two spaces, which are pencils of matrices, fall into families with one parameter from the projective line, the first example of tame representation type.
 
 This card adds the points at infinity; which equations still make sense once they are added, and how to find a curve's points there, is the open question.
 

@@ -840,6 +840,7 @@ See also [Splitting and ramification](08-splitting-and-ramification.md), earlier
 - [Arithmetic groups](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/15-arithmetic-groups-and-congruence-subgroups.md): SL(n, Z) is a lattice in SL(n, R), the congruence subgroup Gamma(N) has index N^3 x product over p | N of (1 - 1/p^2) in SL(2, Z), and Margulis's arithmeticity theorem (stated).
 - [Divisible abelian groups](../10-Finite%20and%20Abelian%20Groups%20in%20Depth/07-divisible-abelian-groups.md): each one is a direct sum of copies of Q and of Prufer groups, and it splits off from any abelian group that contains it.
 - [Semiperfect rings and projective covers](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/10-semiperfect-rings-and-projective-covers.md): rings in which idempotents lift modulo the Jacobson radical, so every finitely generated module has a smallest projective mapping onto it.
+- [Quaternion algebras over Q](../../22-Algebraic%20geometry/13-Ring%20Constructions/10-quaternion-algebras-over-the-rationals.md): each one is told apart by the finite, even set of places where it stays a division algebra, read off from Hilbert symbols.
 
 The lemma lifts a root once it exists mod $`p`$, but it leaves open which $`p`$ give a starting root, a question about primes that the splitting laws answer.
 

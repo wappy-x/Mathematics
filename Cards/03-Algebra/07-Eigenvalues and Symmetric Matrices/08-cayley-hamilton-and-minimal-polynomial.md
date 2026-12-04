@@ -633,6 +633,7 @@ example : let F : Matrix (Fin 2) (Fin 2) ℤ := !![8, 3; 2, 7]
 - [Smith normal form](../../22-Algebraic%20geometry/06-Schemes%20and%20Modern%20Language/06-smith-normal-form-and-canonical-forms.md): another road, with no roots: reduce $`xI - A`$ to a polynomial diagonal; its last entry is $`m_A`$.
 - [Polynomials behave like integers](../09-Rings%20and%20Fields/03-polynomials-behave-like-integers.md): division with remainder, borrowed in Step 4, and Euclid's algorithm, proved in full.
 - [Nakayama's lemma](../../22-Algebraic%20geometry/07-Exact%20Sequences%2C%20Ext%20and%20Tor/03-nakayamas-lemma.md): uses Cayley-Hamilton's determinant trick to show a spanning set can be checked at one point.
+- [Rings with a polynomial identity](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/14-polynomial-identity-rings-and-amitsur-levitzki.md): every commutative ring satisfies xy - yx = 0, and the n by n matrices over a commutative ring satisfy the standard identity of degree 2n (Amitsur-Levitzki).
 
 Here $`(A - 2I)^2`$ kills a direction that $`A - 2I`$ misses. Which vectors fill that gap, and how do they split the space? That is the next card's question.
 

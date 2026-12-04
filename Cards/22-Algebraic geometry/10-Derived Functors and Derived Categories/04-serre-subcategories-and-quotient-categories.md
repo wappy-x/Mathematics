@@ -752,7 +752,7 @@ example : (2 + 1) * 3 = 9 ∧ 2 * (2 + 2) = 8 := by decide
 ## Where you meet it in real life
 
 - **Computer algebra.** Systems such as Macaulay2 and Singular store a projective scheme as a homogeneous ideal. To compare two of them they saturate first: the ideal $`\mathfrak{m}^2`$ saturates to the whole ring, exactly the $`\Gamma_*`$ of Step 5.
-- **Noncommutative geometry.** Artin and Zhang (1994) define the "projective scheme" of a noncommutative graded ring as $`\mathrm{qgr}`$ of its graded modules, with no space underneath. Quantum planes, where $`yx = qxy`$, are studied this way.
+- **Noncommutative geometry.** Artin and Zhang (1994) define the "projective scheme" of a noncommutative graded ring as $`\mathrm{qgr}`$ of its graded modules, with no space underneath. Quantum planes, where $`yx = qxy`$, are studied this way ([The quantum plane](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/10-quantum-plane-and-q-binomial-coefficients.md)).
 - **Rebuilding a space from its sheaves.** Gabriel (1962) proved that a Noetherian scheme can be rebuilt from its abelian category of quasi-coherent sheaves. Serre quotients are how open subsets appear: removing a closed set is a quotient by the sheaves supported on it.
 - **Homotopy groups of spheres.** Serre (1953) computed homotopy groups "modulo a class" of abelian groups, such as the finite ones. Working modulo finite groups showed that $`\pi_i(S^n)`$ is finite except for $`i = n`$, and $`i = 2n - 1`$ with $`n`$ even.
 

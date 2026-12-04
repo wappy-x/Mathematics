@@ -568,6 +568,8 @@ example : (2 : ZMod 4) ≠ 0 ∧ ∀ x : ZMod 4, 2 * x ≠ 1 := by decide
 - [The efficient frontier](../../12-Financial%20mathematics/37-Portfolio%20Theory/02-efficient-frontier-and-minimum-variance.md): finding lowest-risk portfolio weights by inverting the table of how assets move together.
 - [Matrix norms and the condition number](../../16-Numerical%20analysis/03-Numerical%20Linear%20Algebra/01-matrix-norms-and-the-condition-number.md): how far an almost-flat matrix magnifies an error.
 - [Cramer's rule](06-cramers-rule-and-the-adjugate.md): a determinant formula for each unknown and for the whole inverse matrix at any size.
+- [Units and idempotents](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/16-units-idempotents-and-dedekind-finite-rings.md): a one-sided inverse need not be two-sided, as for the shift on infinite sequences, and an idempotent splits a ring into four Peirce corners.
+- [Rings with involution](../../22-Algebraic%20geometry/13-Ring%20Constructions/05-rings-with-involution.md): an order-reversing map with (ab)* = b* a* and a** = a, as transpose on matrices and conjugation on quaternions, and the two kinds of involution on a central simple algebra.
 
 The determinant has been only a number that must not be zero; what it measures, and why zero flattens, is [Determinants](04-determinants.md).
 

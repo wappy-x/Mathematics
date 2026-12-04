@@ -768,6 +768,8 @@ example : (Finset.univ.image fun x : ZMod 6 => 4 * x).card = 3 := by decide
 - [Modules over a noncommutative ring](../12-Noncommutative%20Rings/01-bimodules-and-tensor-products-over-noncommutative-rings.md): left and right are different, bimodules carry both, and a right module tensored with a left one gives an abelian group.
 - [Morita equivalence](../12-Noncommutative%20Rings/05-morita-equivalence.md): a ring and its n by n matrix ring have the same modules, and every such equivalence comes from a finitely generated projective generator.
 - [Semiperfect rings and projective covers](../12-Noncommutative%20Rings/10-semiperfect-rings-and-projective-covers.md): rings in which idempotents lift modulo the Jacobson radical, so every finitely generated module has a smallest projective mapping onto it.
+- [Von Neumann regular rings](../12-Noncommutative%20Rings/17-von-neumann-regular-rings.md): every element a has a weak inverse y with aya = a, as in a matrix ring over a field, and these are exactly the rings over which every module is flat.
+- [Global dimension](../13-Ring%20Constructions/08-global-dimension-of-rings.md): the longest projective resolution a module over a ring needs, 0 exactly for semisimple rings, 1 for hereditary rings such as Z, n for polynomials in n variables over a field, and infinite for Z/4.
 
 The projective modules over a ring form a group under direct sum once differences are allowed, called $`K_0`$, which this card leaves open: how far is each projective from free?
 

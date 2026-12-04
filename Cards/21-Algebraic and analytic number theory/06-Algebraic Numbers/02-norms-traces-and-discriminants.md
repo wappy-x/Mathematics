@@ -833,6 +833,7 @@ example (θ : ℝ) (h : θ ^ 3 = 2) : (1 + θ) * (1 - θ + θ ^ 2) = 3 := by
 - [The unit theorem](07-dirichlets-unit-theorem.md): counts the members of norm $`\pm 1`$.
 - [Gelfond-Schneider](../07-Diophantine%20and%20Modular/14-gelfond-schneider-theorem.md): 2 to the power root 2 is transcendental, Hilbert's seventh problem.
 - [Local fields](../09-Local%20Fields%20and%20Class%20Field%20Theory/03-local-fields-and-the-different.md): completing a number field at one prime, and the different that measures ramification.
+- [Orders in quaternion algebras](../../22-Algebraic%20geometry/13-Ring%20Constructions/11-quaternion-orders-and-the-hurwitz-integers.md): the Hurwitz integers, with 24 units and a division algorithm, form a maximal order in Hamilton's quaternions over Q, and the Lipschitz quaternions with 8 units do not.
 
 The norm proves that 6 has two factorisations, but it cannot say what single factorisation lies underneath them.
 

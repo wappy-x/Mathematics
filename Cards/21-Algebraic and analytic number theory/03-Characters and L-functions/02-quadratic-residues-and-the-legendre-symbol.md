@@ -698,6 +698,7 @@ example : (5 : ZMod 13) * 5 = -1 := by decide
 - [Infinite Galois theory](../05-Fields%20and%20Galois%20Theory/12-infinite-galois-theory-and-the-krull-topology.md): the symmetries of all algebraic numbers at once, and why only closed subgroups count.
 - [The circle method](../08-Additive%20Combinatorics%20and%20Probabilistic%20Number%20Theory/09-hardy-littlewood-circle-method.md): count solutions as an integral round the circle, split into major and minor arcs.
 - [Hasse-Minkowski](../09-Local%20Fields%20and%20Class%20Field%20Theory/01-hasse-minkowski-and-the-hilbert-symbol.md): a quadratic equation has a rational solution exactly when it has one in every completion.
+- [Quaternion algebras over Q](../../22-Algebraic%20geometry/13-Ring%20Constructions/10-quaternion-algebras-over-the-rationals.md): each one is told apart by the finite, even set of places where it stays a division algebra, read off from Hilbert symbols.
 
 The shelf's other cards build on the symbol too: [Dirichlet L-functions](03-dirichlet-l-functions.md) attach a series to it, and [Gauss sums](06-gauss-sums.md) weight roots of unity by it.
 

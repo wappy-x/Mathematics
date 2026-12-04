@@ -546,6 +546,7 @@ example : (10 : ℕ) ^ 4 + 1 ^ 4 = 10001 ∧ (10 + 1 : ℕ) ^ 4 ≠ 10 ^ 4 + 1 ^
 - [Generating functions](../07-Generating%20Functions/01-ordinary-generating-functions.md): (1 + b)^n as a machine carrying a whole row.
 - [The binomial series and the number e](../../06-Calculus%20and%20analysis/06-Series/06-binomial-series-and-e.md): the same sum when the power is a half or a minus.
 - [Binomial](../../09-Probability%20and%20statistics/03-Discrete%20Distributions/01-bernoulli-and-binomial.md): these pieces, with a and b as the chances of a miss and a hit.
+- [The quantum plane](../../22-Algebraic%20geometry/14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/10-quantum-plane-and-q-binomial-coefficients.md): when yx = qxy, (x + y)^n expands with q-binomial coefficients, which count subspaces of a vector space over a field with q elements, and O_q(SL_2) coacts on it.
 
 Expanding one bracket gave a single row; multiplying two expanded brackets together splits a choice across two groups, which is [Vandermonde's identity](03-vandermonde-identity.md).
 

@@ -1082,6 +1082,7 @@ end DegreeCard
 - [Flat, smooth and etale](../08-Sheaf%20Cohomology%20and%20Differentials/03-flat-smooth-and-etale-morphisms.md): families without jumps, and maps that look locally like isomorphisms.
 - [Serre quotients](../10-Derived%20Functors%20and%20Derived%20Categories/04-serre-subcategories-and-quotient-categories.md): declare a class of objects to be zero, and graded modules become sheaves on projective space.
 - [Gelfand-Kirillov dimension](../12-Noncommutative%20Rings/13-gelfand-kirillov-dimension.md): measuring a finitely generated algebra over a field by how fast its words grow, so a polynomial ring in n variables has dimension n.
+- [Graded and filtered rings](../13-Ring%20Constructions/04-graded-and-filtered-rings.md): split a noncommutative ring by degree, or by a growing chain of pieces, and the associated graded ring passes back being a domain and being Noetherian.
 
 This card counts how a variety meets a plane; how two curves of given degrees meet each other, and why the answer is a product, is the open question.
 

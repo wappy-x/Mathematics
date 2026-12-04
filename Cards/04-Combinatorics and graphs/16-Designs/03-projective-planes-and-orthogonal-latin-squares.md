@@ -920,6 +920,7 @@ example : pairCount (fun i j : ZMod 6 => i + j) (fun i j => i + 5 * j) = 18 := b
 - [Hadamard matrices](04-hadamard-matrices.md): another design whose existence is open.
 - [Perspective](../../05-Geometry%20and%20trig/05-Vectors%20in%20Space/05-perspective-and-projective-coordinates.md): points at infinity and coordinates up to scaling, over the real numbers.
 - [Blocking and factorial designs](../../09-Probability%20and%20statistics/13-Survival%2C%20Design%20and%20Causality/05-blocking-and-factorial-designs.md): Latin squares at work in an experiment.
+- [Near-rings](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/19-near-rings-and-near-fields.md): the maps of a group to itself under pointwise addition and composition keep only one distributive law, and the near-field of order 9 has the quaternion group Q8 as its group of units.
 
 Open: is every finite plane's order a prime power? Is there a plane of order 12?
 

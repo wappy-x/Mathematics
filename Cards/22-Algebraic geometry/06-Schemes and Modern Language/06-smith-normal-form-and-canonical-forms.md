@@ -1572,6 +1572,7 @@ example : ((!![2, 1, 0; 0, 2, 1; 0, 0, 3] : Matrix (Fin 3) (Fin 3) ℤ) ^ 5) 0 =
 - [Tropical geometry and computation](09-tropical-and-computational-geometry-in-outline.md): what exact algorithms such as this one cost, and what computation can decide.
 - [Exact sequences of modules](../07-Exact%20Sequences%2C%20Ext%20and%20Tor/01-exact-sequences-and-the-snake-lemma.md): what one map hits the next one kills, and the snake lemma's connecting map.
 - [Tor](../07-Exact%20Sequences%2C%20Ext%20and%20Tor/04-free-resolutions-and-tor.md): resolve one module by free ones, tensor, and measure the exactness that was lost.
+- [The Kronecker quiver](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/04-kronecker-quiver-and-tame-representation-type.md): pairs of linear maps between two spaces, which are pencils of matrices, fall into families with one parameter from the projective line, the first example of tame representation type.
 
 Two commuting matrices at once make a module over k[x, y], where ideals need several generators and no diagonal exists; how to classify such pairs is the question this card leaves open.
 

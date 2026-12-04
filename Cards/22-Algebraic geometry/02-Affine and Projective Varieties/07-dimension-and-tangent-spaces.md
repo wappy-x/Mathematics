@@ -1181,6 +1181,7 @@ example : Matrix.det !![(3 : ℤ), 4, 5; 4, 3, 5; -3, 4, 5] = -30 := by
 - [Kahler differentials](../08-Sheaf%20Cohomology%20and%20Differentials/01-kahler-differentials.md): derivatives built from algebra alone.
 - [The Lie algebra of an algebraic group](../11-Algebraic%20Groups/03-lie-algebra-of-an-algebraic-group.md): tangent vectors at the identity found with dual numbers, so the Lie algebra of SL_n is the matrices of trace zero.
 - [Gelfand-Kirillov dimension](../12-Noncommutative%20Rings/13-gelfand-kirillov-dimension.md): measuring a finitely generated algebra over a field by how fast its words grow, so a polynomial ring in n variables has dimension n.
+- [Gabriel's theorem](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/03-gabriels-theorem-and-finite-representation-type.md): a connected quiver has only finitely many indecomposable representations exactly when its underlying graph is one of the simply laced Dynkin diagrams A_n, D_n, E_6, E_7, E_8, and then they match the positive roots.
 
 The question this card leaves open: the apex has one extra tangent direction, but how bad is it, and can a change of the variety smooth it away?
 

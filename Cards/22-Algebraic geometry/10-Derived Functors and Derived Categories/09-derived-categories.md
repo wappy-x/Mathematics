@@ -849,6 +849,7 @@ example : Matrix.det !![(1 : ℤ), 1; 1, 0] = -1 := by
 - [Universal properties](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/04-universal-properties-limits-and-colimits.md): the general form of the property that defines D in Step 1.
 - [Adjunctions](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/06-adjunctions.md): the language in which derived functors and duality are stated in full.
 - [Equivalence of categories](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/10-equivalence-of-categories.md): the sense in which two derived categories are "the same".
+- [Tilting in outline](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/06-tilting-modules-and-derived-equivalences-in-outline.md): a tilting module T over a finite-dimensional algebra A gives a new algebra End(T) with the same derived category, and turning one arrow of a quiver around is the simplest case.
 
 The card leaves open how to describe D itself without roofs: which triangles exist, and which complexes over a given ring are glued.
 

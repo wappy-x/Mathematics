@@ -518,6 +518,7 @@ example : ((Finset.univ : Finset (ZMod 9)).filter (fun a => a ≠ 0 ∧ ∃ b, a
 - [Two algebra questions](../../25-Frontier/05-Analysis%20and%20Dynamics/05-sofic-groups-and-kothe.md): one-sided absorbing sets, and groups approximated by finite shuffles ("sofic"); both have unrefereed 2026 "no" claims.
 - [Two-sided ideals and simple rings](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/02-two-sided-ideals-simple-rings-and-primitive-ideals.md): a matrix ring over a field has no ideals but 0 and itself, and primitive ideals are the annihilators of simple modules.
 - [Noetherian rings without commutativity](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/11-noetherian-rings-and-hopkins-levitzki.md): left and right chain conditions differ, and a left Artinian ring is always left Noetherian (Hopkins-Levitzki).
+- [Von Neumann regular rings](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/17-von-neumann-regular-rings.md): every element a has a weak inverse y with aya = a, as in a matrix ring over a field, and these are exactly the rings over which every module is flat.
 
 This collapse kept addition and multiplication and lost division. Which ideals leave a world where division works? The next card.
 

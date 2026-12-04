@@ -922,6 +922,7 @@ example : (1 : MvPolynomial (Fin 2) ℚ) =
 ## Where this goes next
 
 - [Grobner bases](03-grobner-bases-and-buchberger.md): a list of divisors for which the remainder no longer depends on the list order, built by Buchberger's algorithm.
+- [Noncommutative Groebner bases and Bergman's diamond lemma](../13-Ring%20Constructions/06-noncommutative-groebner-bases-and-the-diamond-lemma.md): rewrite words by rules, and if every overlap of two rules resolves, the irreducible words form a basis of the algebra.
 
 Division gives a remainder, but two lists for the same ideal can give different ones; which list makes the remainder unique, and how to find it, is the question left open.
 

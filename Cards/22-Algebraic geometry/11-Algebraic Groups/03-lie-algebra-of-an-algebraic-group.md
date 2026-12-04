@@ -870,6 +870,7 @@ example : (Finset.univ.filter (fun x : ZMod 2 => x ^ 2 = 1)).card = 1 ∧
 - [Representations of sl(2)](../../23-Differential%20geometry%20and%20Lie%20groups/08-Roots%2C%20Weights%20and%20Representations/01-representations-of-sl2.md): the bracket table [h, e] = 2e, [h, f] = −2f, [e, f] = h turned into ladders of weights, the states of quantum spin.
 - [The Killing form and roots](../../23-Differential%20geometry%20and%20Lie%20groups/08-Roots%2C%20Weights%20and%20Representations/02-killing-form-and-root-decomposition.md): a Lie algebra split into the directions a torus scales.
 - [Lie's theorems](../../23-Differential%20geometry%20and%20Lie%20groups/06-Lie%20Groups/11-lies-theorems-and-covering-groups.md): over ℝ and ℂ the Lie algebra decides the group up to a covering, the statement that fails in characteristic p.
+- [Universal enveloping algebras](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/08-universal-enveloping-algebras-and-primitive-elements.md): every Lie algebra over a field sits inside an associative algebra U(g) with xy - yx = [x, y], which is a cocommutative Hopf algebra with basis the ordered monomials (Poincare-Birkhoff-Witt).
 
 The question this card leaves open: over ℂ the exponential series carries a direction X back to a group element, but over $`\mathbb{F}_p`$ that series cannot be written, so what replaces it?
 

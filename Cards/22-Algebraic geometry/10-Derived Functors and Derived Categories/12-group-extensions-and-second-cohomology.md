@@ -1489,6 +1489,7 @@ example : (Finset.univ.image (fun a : ZMod 3 =>
 - [Hall subgroups and Schur-Zassenhaus](../../21-Algebraic%20and%20analytic%20number%20theory/10-Finite%20and%20Abelian%20Groups%20in%20Depth/02-hall-subgroups-and-schur-zassenhaus.md): Schur–Zassenhaus in full, including the case where the normal subgroup is not abelian.
 - [Lie algebra cohomology](../../23-Differential%20geometry%20and%20Lie%20groups/09-Lie%20and%20Nonassociative%20Algebras/04-lie-algebra-cohomology-and-whitehead-lemmas.md): H^1 counts derivations that are not brackets, H^2 counts central extensions, and over the complex numbers both vanish for a semisimple algebra.
 - [Central simple algebras and the Brauer group](../12-Noncommutative%20Rings/06-central-simple-algebras-and-the-brauer-group.md): algebras that become matrix rings over a larger field, multiplied by tensor product, with Br(R) = Z/2 and Br(F_q) = 0.
+- [Skew group rings and crossed products](../13-Ring%20Constructions/03-skew-group-rings-and-crossed-products.md): let a group act on a ring and multiply g r = g(r) g, so that a Galois extension L/K with group G gives the full matrix ring M_n(K).
 
 Open: when A is not abelian, there is no single action and no $`H^2`$ to count with. How are those extensions classified?
 

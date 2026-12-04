@@ -889,7 +889,9 @@ example : (Finset.univ.filter fun M : Matrix (Fin 2) (Fin 2) (DualNumber (ZMod 3
 - [Tori](06-tori-characters-and-cocharacters.md): products of $`\mathbb{G}_m`$, studied through their characters, the grouplike elements of Step 4.
 - [The Weyl group and the Bruhat decomposition](08-weyl-group-and-bruhat-decomposition.md): the split $`48 = 12 + 36`$ of $`\mathrm{GL}_2(\mathbb{F}_3)`$, explained for every reductive group.
 - [Natural transformations and Yoneda](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/03-natural-transformations-and-yoneda.md): the general reason Step 1 works, that a functor of this kind is determined by one universal point.
-- Hopf algebras (planned): the three structure maps as axioms in general, with quantum groups as examples.
+- [Hopf algebras](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/07-hopf-algebras-from-groups.md): the three structure maps as axioms in general, with quantum groups as examples.
+- [Hopf algebras](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/07-hopf-algebras-from-groups.md): algebras with a coproduct, a counit and an antipode, so that their modules can be tensored and dualised, as for a group algebra k[G] and the functions on a finite group.
+- [Modules, comodules and integrals](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/09-modules-comodules-and-integrals-of-hopf-algebras.md): over a Hopf algebra, modules can be tensored and dualised, comodules are representations of the dual group, and a finite-dimensional Hopf algebra is semisimple exactly when an integral has nonzero counit (Maschke for Hopf algebras).
 
 The question this card leaves open: the tangent space of a smooth group is a vector space, so what extra structure does the group law put on it?
 

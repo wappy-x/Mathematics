@@ -941,6 +941,8 @@ example : (Finset.univ.filter fun A : Matrix (Fin 2) (Fin 2) (ZMod 3) => Aᵀ * 
 - [The Weyl group and the Bruhat decomposition](08-weyl-group-and-bruhat-decomposition.md): why $`\mathrm{GL}_2(\mathbb{F}_3)`$ is $`B`$ together with $`BsB`$, 12 + 36 = 48.
 - [Root data](09-root-data-and-reductive-groups.md) and [Reductive groups and invariant theory](10-reductive-groups-and-invariant-theory.md): the classification of the connected reductive groups, and the polynomials they fix.
 - [Lie group](../../23-Differential%20geometry%20and%20Lie%20groups/06-Lie%20Groups/01-lie-groups-and-matrix-groups.md): the same matrix groups read as smooth manifolds, where the circle over $`\mathbb{R}`$ is a compact Lie group.
+- [Gabriel's theorem](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/03-gabriels-theorem-and-finite-representation-type.md): a connected quiver has only finitely many indecomposable representations exactly when its underlying graph is one of the simply laced Dynkin diagrams A_n, D_n, E_6, E_7, E_8, and then they match the positive roots.
+- [Modules, comodules and integrals](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/09-modules-comodules-and-integrals-of-hopf-algebras.md): over a Hopf algebra, modules can be tensored and dualised, comodules are representations of the dual group, and a finite-dimensional Hopf algebra is semisimple exactly when an integral has nonzero counit (Maschke for Hopf algebras).
 
 This card embeds every affine group in some $`\mathrm{GL}_n`$; which connected groups exist at all, up to isomorphism, is the question it leaves open.
 

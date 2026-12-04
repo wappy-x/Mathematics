@@ -790,6 +790,9 @@ example : (1 + 1 : ZMod 2) = 0 := by decide
 - [Nil and prime radicals](08-nil-and-prime-radicals.md): smaller radicals built from nilpotent elements and prime ideals, and when they equal $`J`$.
 - [Local rings and Krull-Schmidt](09-noncommutative-local-rings-and-krull-schmidt.md): rings with $`R/J`$ a division ring, and unique splitting of modules into indecomposable pieces.
 - [Two algebra questions](../../25-Frontier/05-Analysis%20and%20Dynamics/05-sofic-groups-and-kothe.md): Köthe's problem on nil left ideals, with a 2026 claimed counterexample not yet refereed.
+- [Kaplansky's and Posner's theorems](15-kaplansky-and-posner-theorems-for-pi-rings.md): a primitive ring with a polynomial identity of degree d is a central simple algebra of dimension at most (d/2)^2 over its centre, and a prime PI ring has one as its ring of fractions.
+- [Von Neumann regular rings](17-von-neumann-regular-rings.md): every element a has a weak inverse y with aya = a, as in a matrix ring over a field, and these are exactly the rings over which every module is flat.
+- [Bound quiver algebras](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/02-bound-quiver-algebras-and-the-quiver-of-an-algebra.md): every basic finite-dimensional algebra over an algebraically closed field is a path algebra divided by relations, with one arrow from i to j for each independent extension between the simple modules.
 
 The radical is nilpotent for Artinian rings, and for a Noetherian ring it can fail to be; which ideals inside $`J`$ are nil, and whether two nil left ideals always add up to a nil one, is the question this card leaves open.
 

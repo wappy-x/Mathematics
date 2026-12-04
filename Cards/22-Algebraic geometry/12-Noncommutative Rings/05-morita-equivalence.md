@@ -1014,6 +1014,9 @@ example : (⟨2, 2⟩ : ℤ√(-5)) - ⟨-4, 2⟩ - 4 = 2 := by
 - [Equivalence of categories](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/10-equivalence-of-categories.md): the general notion of "the same category" used here.
 - [Adjunctions](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/06-adjunctions.md): the pair $`P \otimes_S -`$ and $`\mathrm{Hom}_R(P, -)`$ as an adjunction.
 - [2-categories](../../24-Computability%20and%20complexity/08-Categories%20in%20Depth/09-two-categories-and-bicategories.md): rings, bimodules and bimodule maps form a bicategory, and Morita equivalence is equivalence inside it.
+- [Global dimension](../13-Ring%20Constructions/08-global-dimension-of-rings.md): the longest projective resolution a module over a ring needs, 0 exactly for semisimple rings, 1 for hereditary rings such as Z, n for polynomials in n variables over a field, and infinite for Z/4.
+- [Bound quiver algebras](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/02-bound-quiver-algebras-and-the-quiver-of-an-algebra.md): every basic finite-dimensional algebra over an algebraically closed field is a path algebra divided by relations, with one arrow from i to j for each independent extension between the simple modules.
+- [Tilting in outline](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/06-tilting-modules-and-derived-equivalences-in-outline.md): a tilting module T over a finite-dimensional algebra A gives a new algebra End(T) with the same derived category, and turning one arrow of a quiver around is the simplest case.
 
 The card matches module categories exactly; it leaves open what survives under the weaker derived equivalence, where only complexes of modules are matched, as in [Derived categories](../10-Derived%20Functors%20and%20Derived%20Categories/09-derived-categories.md).
 

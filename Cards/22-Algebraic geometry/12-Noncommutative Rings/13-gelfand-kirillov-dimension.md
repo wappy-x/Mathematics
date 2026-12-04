@@ -1061,9 +1061,13 @@ example : (10 + 1) * (3 * 10 + 2) / 2 = 176 := by norm_num
 
 ## Where this goes next
 
-- The Weyl algebra (planned): the differential operators on a line, dimension 2, and Bernstein's inequality for its modules.
-- PI algebras (planned): algebras satisfying a polynomial identity, such as $`xy - yx = 0`$ in a commutative ring; a finitely generated one has finite Gelfand-Kirillov dimension (Berele, 1982), a whole number when the algebra is prime, though values of 2 or more that are not whole numbers still occur (Borho and Kraft).
+- [The Weyl algebra](../13-Ring%20Constructions/02-weyl-algebras-and-differential-operators.md): the differential operators on a line, dimension 2, and Bernstein's inequality for its modules.
+- [Rings with a polynomial identity](14-polynomial-identity-rings-and-amitsur-levitzki.md): algebras satisfying a polynomial identity, such as $`xy - yx = 0`$ in a commutative ring; a finitely generated one has finite Gelfand-Kirillov dimension (Berele, 1982), a whole number when the algebra is prime, though values of 2 or more that are not whole numbers still occur (Borho and Kraft).
 - [Growth of groups](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/07-growth-of-groups.md): the same counting done on a group's elements, and Gromov's theorem that a finitely generated group has polynomial growth exactly when it has a nilpotent subgroup of finite index (nilpotent: commutators of commutators, taken deep enough, are all trivial).
+- [Kaplansky's and Posner's theorems](15-kaplansky-and-posner-theorems-for-pi-rings.md): a primitive ring with a polynomial identity of degree d is a central simple algebra of dimension at most (d/2)^2 over its centre, and a prime PI ring has one as its ring of fractions.
+- [The Weyl algebra](../13-Ring%20Constructions/02-weyl-algebras-and-differential-operators.md): polynomial differential operators, with d x - x d = 1, form a simple Noetherian domain that has no finite-dimensional representations over a field of characteristic 0.
+- [Graded and filtered rings](../13-Ring%20Constructions/04-graded-and-filtered-rings.md): split a noncommutative ring by degree, or by a growing chain of pieces, and the associated graded ring passes back being a domain and being Noetherian.
+- [Completing a noncommutative Groebner basis](../13-Ring%20Constructions/07-noncommutative-buchberger-and-infinite-groebner-bases.md): the Buchberger-Mora procedure, which can run forever, so that aba = bab in two letters needs infinitely many rules under the degree-lexicographic order.
 
 The question this card leaves open: which real numbers above 2 occur for algebras with good structure, such as Noetherian domains, where every known example has a whole-number dimension?
 

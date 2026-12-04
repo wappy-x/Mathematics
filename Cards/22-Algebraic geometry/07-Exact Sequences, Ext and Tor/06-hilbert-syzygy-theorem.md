@@ -1543,6 +1543,7 @@ example : (Finset.univ.filter (fun a : ZMod 4 => 2 * a = 0)) = {0, 2} ∧
 ## Where this goes next
 
 - [Chern classes and Hirzebruch-Riemann-Roch](../09-Intersection%20Theory%20and%20Surfaces/02-chern-classes-and-hirzebruch-riemann-roch.md): this theorem gives every vector bundle on a projective plane a finite resolution by line bundles, which carries a formula proved for line bundles to every bundle. Each $`S(-a)`$ becomes the line bundle $`\mathcal{O}(-a)`$ of [Quasi-coherent sheaves](../06-Schemes%20and%20Modern%20Language/11-quasi-coherent-and-coherent-sheaves.md), so a resolution of a graded module becomes a resolution of a sheaf by line bundles.
+- [Global dimension](../13-Ring%20Constructions/08-global-dimension-of-rings.md): the longest projective resolution a module over a ring needs, 0 exactly for semisimple rings, 1 for hereditary rings such as Z, n for polynomials in n variables over a field, and infinite for Z/4.
 
 Which tables of Betti numbers can occur at all, and what a table says about the shape of a curve, is the question this card leaves open.
 

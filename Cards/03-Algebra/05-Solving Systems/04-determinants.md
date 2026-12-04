@@ -524,6 +524,8 @@ example : Matrix.det !![(4 : ℤ), 2, 2; 0, 1, 1; 1, 0, 4] = 16 := by
 - [Change of variables for Lebesgue measure](../../10-Measure%20and%20integration/06-Product%20Measures%20and%20Fubini/08-lebesgue-change-of-variables-and-polar-coordinates.md): a linear map scales every volume by |det A|, a smooth map does so point by point, and polar coordinates follow.
 - [The area and coarea formulas](../../10-Measure%20and%20integration/11-Derivatives%20Meet%20the%20Lebesgue%20Integral/08-area-and-coarea-formulas.md): the square root of a determinant measures how a curved map stretches area, even between different dimensions.
 - [The Lie algebra of an algebraic group](../../22-Algebraic%20geometry/11-Algebraic%20Groups/03-lie-algebra-of-an-algebraic-group.md): tangent vectors at the identity found with dual numbers, so the Lie algebra of SL_n is the matrices of trace zero.
+- [Rings with a polynomial identity](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/14-polynomial-identity-rings-and-amitsur-levitzki.md): every commutative ring satisfies xy - yx = 0, and the n by n matrices over a commutative ring satisfy the standard identity of degree 2n (Amitsur-Levitzki).
+- [Units and idempotents](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/16-units-idempotents-and-dedekind-finite-rings.md): a one-sided inverse need not be two-sided, as for the shift on infinite sequences, and an idempotent splits a ring into four Peirce corners.
 
 A zero determinant says some direction was squashed flat, but not how many survived, and a matrix that is not square has no determinant at all. Counting both is [Rank and nullity](05-rank-nullity.md).
 

@@ -788,7 +788,10 @@ example : (3 * 1 - 2 * 1 : ℤ) = 1 := by norm_num
 ## Where this goes next
 
 - [Noetherian rings without commutativity](11-noetherian-rings-and-hopkins-levitzki.md): left artinian rings, which are left perfect and so semiperfect, are also left noetherian.
-- Quivers and path algebras (planned): a basic finite-dimensional algebra is a quotient of a path algebra; $`T`$ is the path algebra of the arrow from vertex 1 to vertex 2.
+- [Quivers and path algebras](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/01-quivers-and-path-algebras.md) and [Bound quiver algebras](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/02-bound-quiver-algebras-and-the-quiver-of-an-algebra.md): a basic finite-dimensional algebra is a quotient of a path algebra; $`T`$ is the path algebra of the arrow from vertex 1 to vertex 2.
+- [Units and idempotents](16-units-idempotents-and-dedekind-finite-rings.md): a one-sided inverse need not be two-sided, as for the shift on infinite sequences, and an idempotent splits a ring into four Peirce corners.
+- [Quivers and path algebras](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/01-quivers-and-path-algebras.md): a directed graph's paths, multiplied by joining end to start, form an algebra whose modules are exactly the ways of placing a vector space at each vertex and a linear map on each arrow.
+- [Bound quiver algebras](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/02-bound-quiver-algebras-and-the-quiver-of-an-algebra.md): every basic finite-dimensional algebra over an algebraically closed field is a path algebra divided by relations, with one arrow from i to j for each independent extension between the simple modules.
 
 When idempotents do not lift, as in $`\mathbb{Z}_{(6)}`$, what structure is left to sort the modules?
 

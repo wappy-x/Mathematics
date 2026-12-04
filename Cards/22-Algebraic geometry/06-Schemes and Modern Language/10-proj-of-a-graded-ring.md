@@ -864,6 +864,7 @@ example : (3 : ZMod 7) * 5 = 1 ∧ (5 : ZMod 7) * 5 = 4 := by decide
 - [Toric varieties](13-toric-varieties.md): weighted projective spaces are the first toric varieties beyond $`\mathbb{P}^n`$.
 - [Quotients by group actions](14-geometric-invariant-theory-in-outline.md): the quotient of a projective variety by a group is built as Proj of its ring of invariants.
 - [Serre quotients](../10-Derived%20Functors%20and%20Derived%20Categories/04-serre-subcategories-and-quotient-categories.md): declare a class of objects to be zero, and graded modules become sheaves on projective space.
+- [Graded and filtered rings](../13-Ring%20Constructions/04-graded-and-filtered-rings.md): split a noncommutative ring by degree, or by a growing chain of pieces, and the associated graded ring passes back being a domain and being Noetherian.
 
 The graded ring builds Proj but Proj forgets it. Which extra data on Proj recovers the ring?
 

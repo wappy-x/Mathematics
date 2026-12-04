@@ -984,6 +984,7 @@ example : (0 : ℤ) ^ 10 * 1 + 1 ^ 10 * 6 + 0 ^ 10 * 1 = 6 ∧ (2 : ℕ) ^ 10 + 
 - [The matrix exponential](../../08-Differential%20equations%20and%20dynamics/04-Systems%20and%20the%20Matrix%20Exponential/04-the-matrix-exponential.md): $`e^{At}`$ of a Jordan block, by the same binomial step.
 - [Smith normal form](../../22-Algebraic%20geometry/06-Schemes%20and%20Modern%20Language/06-smith-normal-form-and-canonical-forms.md): builds a block form over any number system without needing complex eigenvalues.
 - [Jordan decomposition in an algebraic group](../../22-Algebraic%20geometry/11-Algebraic%20Groups/05-jordan-decomposition-and-unipotent-groups.md): every element is a commuting product of a semisimple and a unipotent element, and Kolchin's theorem puts a unipotent group in upper unitriangular form.
+- [The Kronecker quiver](../../22-Algebraic%20geometry/14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/04-kronecker-quiver-and-tame-representation-type.md): pairs of linear maps between two spaces, which are pencils of matrices, fall into families with one parameter from the projective line, the first example of tame representation type.
 
 Jordan form handles matrices that will not diagonalise; the opposite extreme — all blocks of size 1 with perpendicular eigenvectors — is the next card's question.
 

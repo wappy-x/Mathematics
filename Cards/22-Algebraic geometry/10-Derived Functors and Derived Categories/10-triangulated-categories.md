@@ -806,6 +806,7 @@ example : ∀ p : ZMod 2 × ZMod 2, p + p = 0 := by decide
 - [The Grothendieck spectral sequence](14-grothendieck-spectral-sequence-and-lyndon-hochschild-serre.md): the derived functor of a composite, built from derived functors that are exact functors between triangulated categories.
 - [Categories and functors](../../24-Computability%20and%20complexity/07-Category%20Theory%20in%20Outline/01-categories-and-functors.md): the category language used here in one line, set out in full.
 - [Stable infinity-categories in outline](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/12-stable-infinity-categories-in-outline.md): a setting where the cone is canonical, so fill-ins are unique up to a contractible choice.
+- [Tilting in outline](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/06-tilting-modules-and-derived-equivalences-in-outline.md): a tilting module T over a finite-dimensional algebra A gives a new algebra End(T) with the same derived category, and turning one arrow of a quiver around is the simplest case.
 
 The question this card leaves open: what extra structure makes cones functorial while keeping the long exact sequences?
 

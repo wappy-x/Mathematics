@@ -109,13 +109,13 @@ The idea and the first theorems are in [Gromov's 1999 paper](https://doi.org/10.
 
 - Residually finite groups and amenable groups are sofic.
 - Subgroups and direct products of sofic groups are sofic.
-- For sofic groups, two older conjectures hold. Gottschalk's surjunctivity: a one-to-one cellular automaton over the group is also onto. Kaplansky's direct finiteness: in the group's ring over a field, $`ab = 1`$ forces $`ba = 1`$ ([Elek and Szabó, 2004](https://doi.org/10.1016/j.jalgebra.2004.06.023)).
+- For sofic groups, two older conjectures hold. Gottschalk's surjunctivity: a one-to-one cellular automaton over the group is also onto. Kaplansky's direct finiteness ([Units and idempotents](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/16-units-idempotents-and-dedekind-finite-rings.md)): in the group's ring over a field, $`ab = 1`$ forces $`ba = 1`$ ([Elek and Szabó, 2004](https://doi.org/10.1016/j.jalgebra.2004.06.023)).
 
 So a proof that every group is sofic would have settled both conjectures. A non-sofic group settles neither: it only removes one route.
 
 ### Step 4: what is known about Köthe's question
 
-The commutative case is the binomial theorem. If $`a^j = 0`$ and $`b^k = 0`$ and $`ab = ba`$, every term of $`(a + b)^{j + k - 1}`$ holds $`a^j`$ or $`b^k`$, so the sum is nilpotent. In Z/72 the nilpotent remainders are exactly the 12 multiples of 6, and they are closed under addition. Köthe's statement is also known to hold for Noetherian rings (every growing chain of left ideals stops) and for rings satisfying a polynomial identity (one fixed polynomial expression in several letters vanishes for every choice of elements), as the first 2026 preprint recalls.
+The commutative case is the binomial theorem. If $`a^j = 0`$ and $`b^k = 0`$ and $`ab = ba`$, every term of $`(a + b)^{j + k - 1}`$ holds $`a^j`$ or $`b^k`$, so the sum is nilpotent. In Z/72 the nilpotent remainders are exactly the 12 multiples of 6, and they are closed under addition. Köthe's statement is also known to hold for Noetherian rings (every growing chain of left ideals stops) and for rings satisfying a polynomial identity ([Rings with a polynomial identity](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/14-polynomial-identity-rings-and-amitsur-levitzki.md); one fixed polynomial expression in several letters vanishes for every choice of elements), as the first 2026 preprint recalls.
 
 Without commuting, single elements fail at once: `[[0, 1], [0, 0]]` and `[[0, 0], [1, 0]]` both square to 0, but their sum squares to the identity. Köthe's question is about ideals, which is much stronger than elements.
 

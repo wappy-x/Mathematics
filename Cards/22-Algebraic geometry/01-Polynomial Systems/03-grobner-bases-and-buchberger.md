@@ -1033,6 +1033,8 @@ The ideal and its points come from [Ideals and varieties](01-ideals-and-varietie
 - [Tropical geometry and computation](../06-Schemes%20and%20Modern%20Language/09-tropical-and-computational-geometry-in-outline.md): how hard these computations get, and the piecewise-linear shadow of a polynomial system.
 - [Invariants of a finite group](10-invariant-theory-and-molien-series.md): the Reynolds average, Hilbert's finiteness, and Molien's count.
 - [Hilbert's syzygy theorem](../07-Exact%20Sequences%2C%20Ext%20and%20Tor/06-hilbert-syzygy-theorem.md): every module over a polynomial ring has a free resolution of length at most the number of variables.
+- [Noncommutative Groebner bases and Bergman's diamond lemma](../13-Ring%20Constructions/06-noncommutative-groebner-bases-and-the-diamond-lemma.md): rewrite words by rules, and if every overlap of two rules resolves, the irreducible words form a basis of the algebra.
+- [Completing a noncommutative Groebner basis](../13-Ring%20Constructions/07-noncommutative-buchberger-and-infinite-groebner-bases.md): the Buchberger-Mora procedure, which can run forever, so that aba = bab in two letters needs infinitely many rules under the degree-lexicographic order.
 
 The basis here still carries $`f_1`$ and $`f_2`$, which the new members make redundant; which list is the tidy one, and is it unique for each order?
 

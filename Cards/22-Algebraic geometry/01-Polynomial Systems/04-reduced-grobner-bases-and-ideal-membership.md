@@ -875,6 +875,7 @@ end Beacons
 ## Where this goes next
 
 - [Elimination](05-elimination-and-implicitisation.md): the lex reduced basis has a member in $`y`$ alone, $`y^2 - y - 12`$; elimination reads such members off to solve a system variable by variable.
+- [Noncommutative Groebner bases and Bergman's diamond lemma](../13-Ring%20Constructions/06-noncommutative-groebner-bases-and-the-diamond-lemma.md): rewrite words by rules, and if every overlap of two rules resolves, the irreducible words form a basis of the algebra.
 
 The test decides membership in an ideal, but when does "zero at every common point" force membership after all? That is [The Nullstellensatz](09-nullstellensatz.md).
 

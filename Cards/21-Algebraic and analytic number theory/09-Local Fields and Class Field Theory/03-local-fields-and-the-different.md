@@ -986,6 +986,7 @@ example : Zsqrtd.norm (⟨0, 2⟩ : ℤ√5) = -20 := by decide
 - [Artin reciprocity](05-artin-reciprocity-and-the-hilbert-class-field.md): abelian extensions classified by their ramification; the Hilbert class field is the largest one unramified everywhere, real places included, so its different over the base field is the whole ring (over Q it is not).
 - [Adeles and ideles](06-adeles-and-ideles.md): all the completions of a number field held together in one ring.
 - [Central simple algebras and the Brauer group](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/06-central-simple-algebras-and-the-brauer-group.md): algebras that become matrix rings over a larger field, multiplied by tensor product, with Br(R) = Z/2 and Br(F_q) = 0.
+- [Quaternion algebras over Q](../../22-Algebraic%20geometry/13-Ring%20Constructions/10-quaternion-algebras-over-the-rationals.md): each one is told apart by the finite, even set of places where it stays a division algebra, read off from Hilbert symbols.
 
 The card measures ramification but does not yet say which local fields have an abelian Galois group over $`\mathbb{Q}_p`$, or how to list them all: that is local class field theory.
 

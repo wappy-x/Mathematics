@@ -550,6 +550,7 @@ example : ¬ ∃ c ∈ Nat.divisors 12, Nat.gcd 6 c = 1 ∧ Nat.lcm 6 c = 12 := 
 - [Cook-Levin](../../24-Computability%20and%20complexity/03-Time%20Complexity/04-cook-levin-theorem.md): whether some row of a formula comes out true — one question standing in for every problem with quickly checked answers.
 - [Boolean circuits](../../24-Computability%20and%20complexity/05-Algebraic%2C%20Interactive%20and%20Quantum/01-boolean-circuits-and-formulas.md): the gates a network needs, a formula as cost rather than truth.
 - [Elementary toposes](../../24-Computability%20and%20complexity/09-Toposes%20and%20Higher%20Categories/02-elementary-toposes-and-intuitionistic-logic.md): universes of sets in which the law of excluded middle can fail.
+- [Semirings](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/18-semirings-and-max-plus-algebra.md): rings without subtraction, from the natural numbers and true/false logic to max-plus arithmetic, where a square matrix's eigenvalue is its heaviest average cycle.
 
 Eight rows can be read by hand. The laws say nothing about the cost of finding whether some row of a large rule comes out true. That is the question of [Cook-Levin](../../24-Computability%20and%20complexity/03-Time%20Complexity/04-cook-levin-theorem.md).
 

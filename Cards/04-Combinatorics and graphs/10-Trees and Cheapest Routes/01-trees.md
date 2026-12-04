@@ -533,6 +533,7 @@ example : 2 ^ Nat.choose 5 2 = 1024 ∧ Nat.choose 10 4 = 210 ∧ 210 - 125 = 85
 - [Treewidth](../12-Planarity%20and%20Colouring/10-treewidth.md): how close a graph is to a tree, measured by the thinnest tree of overlapping bags, and why hard problems turn easy on tree-like graphs.
 - [CAT(0) spaces](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/02-cat0-spaces-and-the-bruhat-tits-fixed-point-theorem.md): triangles at least as thin as flat ones, so shortest paths are unique and a finite group of isometries of a complete CAT(0) space fixes a point (Bruhat-Tits).
 - [Bass-Serre theory](../../23-Differential%20geometry%20and%20Lie%20groups/11-Geometric%20Group%20Theory/10-bass-serre-trees.md): a group acting on a tree without flipping an edge is assembled from its vertex and edge stabilisers by amalgams and HNN extensions.
+- [Gabriel's theorem](../../22-Algebraic%20geometry/14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/03-gabriels-theorem-and-finite-representation-type.md): a connected quiver has only finitely many indecomposable representations exactly when its underlying graph is one of the simply laced Dynkin diagrams A_n, D_n, E_6, E_7, E_8, and then they match the positive roots.
 
 A tree has no top until you pick one: naming one house the root gives every other a parent and a depth, which is where [Rooted trees](02-rooted-and-binary-trees.md) begins.
 

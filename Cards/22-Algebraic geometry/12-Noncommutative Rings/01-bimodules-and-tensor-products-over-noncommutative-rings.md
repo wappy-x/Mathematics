@@ -773,6 +773,9 @@ example : (!![3, 6; 4, 8] : Matrix (Fin 2) (Fin 2) ℚ).trace = 11 := by
 - [Morita equivalence](05-morita-equivalence.md): the columns as a bimodule, tensored on each side, match the modules of $`M_2(\mathbb{Q})`$ with those of $`\mathbb{Q}`$.
 - [Central simple algebras and the Brauer group](06-central-simple-algebras-and-the-brauer-group.md): tensoring algebras over a field, where $`S \otimes_k R^{\mathrm{op}}`$ from Step 2 becomes a group law.
 - [The Jacobson radical](07-jacobson-radical.md): the house example T again, whose strictly upper triangular part J is its radical.
+- [Semirings](18-semirings-and-max-plus-algebra.md): rings without subtraction, from the natural numbers and true/false logic to max-plus arithmetic, where a square matrix's eigenvalue is its heaviest average cycle.
+- [Hochschild cohomology](../13-Ring%20Constructions/09-hochschild-cohomology.md): Ext over A tensor A^op measures an algebra against itself, with HH^0 the centre, HH^1 the outer derivations and HH^2 the first-order deformations.
+- [Hopf algebras](../14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/07-hopf-algebras-from-groups.md): algebras with a coproduct, a counit and an antipode, so that their modules can be tensored and dualised, as for a group algebra k[G] and the functions on a finite group.
 
 The question this card leaves open: rows tensored with columns turned $`M_2(\mathbb{Q})`$-modules into $`\mathbb{Q}`$-modules with nothing lost, so when do two different rings have the same modules?
 

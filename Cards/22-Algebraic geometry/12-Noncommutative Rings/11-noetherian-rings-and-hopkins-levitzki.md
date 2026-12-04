@@ -1051,6 +1051,9 @@ example : !![(0 : ℚ), 0; 1, 0] * !![0, 1; 0, 0] = !![0, 0; 0, 1] := by
 
 - [Ore localisation and Goldie's theorem](12-ore-localisation-and-goldies-theorem.md): a semiprime left Noetherian ring has a ring of fractions that is semisimple. Levitzki's theorem from this card is one of its inputs.
 - [Gelfand-Kirillov dimension](13-gelfand-kirillov-dimension.md): measures the growth of a finitely generated algebra, a finer size than "Noetherian or not".
+- [Units and idempotents](16-units-idempotents-and-dedekind-finite-rings.md): a one-sided inverse need not be two-sided, as for the shift on infinite sequences, and an idempotent splits a ring into four Peirce corners.
+- [Ore extensions](../13-Ring%20Constructions/01-ore-extensions-and-skew-polynomial-rings.md): polynomials whose variable moves past coefficients by a twist, x r = sigma(r) x + delta(r), which keep degree, domains and the Noetherian property.
+- [Graded and filtered rings](../13-Ring%20Constructions/04-graded-and-filtered-rings.md): split a noncommutative ring by degree, or by a growing chain of pieces, and the associated graded ring passes back being a domain and being Noetherian.
 
 The question this card leaves open: a Noetherian domain need not be a division ring, so when can its elements be inverted to build a ring of fractions?
 

@@ -509,6 +509,7 @@ example : ∑ k ∈ range 5, Nat.choose 4 k = 16 := by decide
 - [Lattice paths](../06-Lattice%20Paths%20and%20Catalan%20Numbers/01-lattice-paths.md): the triangle drawn as a grid of routes.
 - [Set partitions and Bell numbers](../08-Partitions/03-set-partitions-and-bell-numbers.md): the in-or-out split applied to breaking a set into groups.
 - [Ramsey numbers](../14-Ramsey%20and%20Extremal%2C%20in%20Outline/02-ramsey-numbers.md): row entries used as bounds on when order must appear.
+- [The quantum plane](../../22-Algebraic%20geometry/14-Representations%20of%20Algebras%20and%20Hopf%20Algebras/10-quantum-plane-and-q-binomial-coefficients.md): when yx = qxy, (x + y)^n expands with q-binomial coefficients, which count subspaces of a vector space over a field with q elements, and O_q(SL_2) coacts on it.
 
 The rule fills the triangle but says nothing about what the rows are for; they turn out to be the coefficients of a two-term power, which is [The binomial theorem](02-binomial-theorem.md).
 

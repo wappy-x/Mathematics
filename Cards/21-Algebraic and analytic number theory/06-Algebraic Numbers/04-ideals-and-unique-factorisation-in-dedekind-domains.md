@@ -912,6 +912,7 @@ example : (3 : ℤ√(-5)) * 7 = 21 ∧ (⟨1, 2⟩ : ℤ√(-5)) * ⟨1, -2⟩ 
 - [Domains, principal ideals and unique factorisation](../../22-Algebraic%20geometry/06-Schemes%20and%20Modern%20Language/01-integral-domains-pids-and-unique-factorisation.md): the general links between principal ideals and unique factorisation of numbers.
 - [Composition and genus](11-gauss-composition-and-genus-theory.md): multiplying binary quadratic forms is multiplying ideal classes.
 - [Local rings and Krull-Schmidt](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/09-noncommutative-local-rings-and-krull-schmidt.md): a module of finite length splits into indecomposable pieces that are unique up to order, because each piece has a local endomorphism ring.
+- [Orders in quaternion algebras](../../22-Algebraic%20geometry/13-Ring%20Constructions/11-quaternion-orders-and-the-hurwitz-integers.md): the Hurwitz integers, with 24 units and a division algorithm, form a maximal order in Hamilton's quaternions over Q, and the Lipschitz quaternions with 8 units do not.
 
 The rest of the shelf: [Norm, trace and discriminant](02-norms-traces-and-discriminants.md) supplies the norm, and [The class number formula](06-class-number-formula-and-the-dedekind-zeta-function.md), [The unit theorem](07-dirichlets-unit-theorem.md), [Chebotarev](09-chebotarev-density-and-splitting-statistics.md) and [The p-adic numbers](10-p-adic-numbers-and-hensels-lemma.md) study the same ring from other sides.
 

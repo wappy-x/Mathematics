@@ -854,6 +854,7 @@ example : 2 ^ 8 - 1 = 255 := by norm_num
 - [Cubic reciprocity](../06-Algebraic%20Numbers/12-cubic-reciprocity-and-jacobi-sums.md): Jacobi sums, primes in the Eisenstein integers, and when 2 is a cube.
 - [Decomposition and inertia groups](../09-Local%20Fields%20and%20Class%20Field%20Theory/02-decomposition-and-inertia-groups.md): how one prime's splitting sits inside the Galois group.
 - [Finite simple groups in outline](../10-Finite%20and%20Abelian%20Groups%20in%20Depth/06-finite-simple-groups-in-outline.md): cyclic, alternating, Lie type and 26 sporadic, with Iwasawa's proof that PSL(2, q) is simple for q at least 4.
+- [Near-rings](../../22-Algebraic%20geometry/12-Noncommutative%20Rings/19-near-rings-and-near-fields.md): the maps of a group to itself under pointwise addition and composition keep only one distributive law, and the near-field of order 9 has the quaternion group Q8 as its group of units.
 
 Step 7 proves an irreducible polynomial of every degree exists, but whether a method with no random choices can always find one in time polynomial in the degree and in the number of digits of p is open as of 2026-11-15, known only when p is small or if GRH, the generalized Riemann hypothesis, holds.
 
